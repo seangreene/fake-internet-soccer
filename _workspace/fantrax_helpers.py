@@ -10,7 +10,8 @@ from functools import lru_cache
 import pandas as pd
 import requests
 
-FANTRAX_VERSION = '185.0.1'
+# Override without editing: FANTRAX_VERSION=186.0.0 make update
+FANTRAX_VERSION = os.environ.get('FANTRAX_VERSION', '').strip() or '189.0.2'
 FANTRAX_URL = 'https://www.fantrax.com/fxpa/req'
 USER_AGENT = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36'
 MAX_GW = 38
@@ -59,8 +60,24 @@ def get_standings(league_id, period):
         'referer': ref,
     }
     r = _session(league_id).post(f'{FANTRAX_URL}?leagueId={league_id}', headers=headers, json=payload, timeout=30)
-    r.raise_for_status()
-    return r.json()['responses'][0]['data']
+    if r.status_code >= 400:
+        raise RuntimeError(f'Fantrax said {r.status_code} for period {period}: {r.text[:500]}')
+    if '"STALE_CLIENT"' in r.text:
+        raise RuntimeError(
+            f'Fantrax rejected FANTRAX_VERSION={FANTRAX_VERSION!r} as out of date. Get the current '
+            'one from your browser: open the league standings page on fantrax.com, DevTools > Network, '
+            'click a "req?leagueId=..." request > Payload, copy "v". Then update FANTRAX_VERSION at the '
+            'top of _workspace/fantrax_helpers.py.'
+        )
+    try:
+        return r.json()['responses'][0]['data']
+    except (ValueError, KeyError, IndexError, TypeError):
+        # Fantrax answers 200 with an error object when it rejects a request,
+        # e.g. when FANTRAX_VERSION is out of date or it wants a login.
+        raise RuntimeError(
+            f'Fantrax returned no standings for period {period} (FANTRAX_VERSION={FANTRAX_VERSION!r}). '
+            f'Its response: {r.text[:500]}'
+        ) from None
 
 
 def to_number(values):
@@ -153,9 +170,13 @@ def latest_completed_gw(league_id):
     for period in range(1, MAX_GW + 1):
         try:
             gp = games_played(get_standings(league_id, period))
-        except (requests.RequestException, KeyError, IndexError, ValueError):
+        except (requests.RequestException, RuntimeError):
+            if period == 1:
+                raise  # Fantrax isn't answering at all; show why instead of "no gameweeks"
             gp = None
         if gp is None:
+            if period == 1:
+                raise RuntimeError('Fantrax answered, but period 1 has no "Standings" table.')
             break
         if gp > prev:
             latest = period
