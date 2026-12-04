@@ -9,7 +9,7 @@ The website for the Fake Internet Soccer fantasy league: a bump chart of the sta
 3. **Site:** Baker builds the page. Before every build, `_workspace/datawrapper-versions.mjs` looks up each chart's newest published version so the page never shows a stale one.
 4. **Hosting:** the built `_dist` folder is uploaded to S3.
 
-On GitHub, steps 1–4 run on their own: **Update charts** runs the notebooks Sunday, Monday and Tuesday at 4 p.m. Pacific (5 p.m. during daylight time), commits the data and then starts **Deploy to production**.
+On GitHub, steps 1–4 run on their own: **Update charts** runs the notebooks every day at 4:20 p.m. Pacific (5:20 p.m. during daylight time), commits the data and then starts **Deploy to production**.
 
 ## Setup
 
