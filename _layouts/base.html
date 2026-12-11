@@ -9,6 +9,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% endblock viewport %}
 
+  <link rel="icon" href="{% static 'assets/favicon/favicon.ico' %}" sizes="32x32">
+  <link rel="icon" href="{% static 'assets/favicon/favicon.png' %}" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="{% static 'assets/favicon/apple-touch-icon.png' %}">
+
   {% block canonical_url %}<link rel="canonical" href="{{ page.absoluteUrl }}">{% endblock canonical_url %}
 
   {% block meta %}
