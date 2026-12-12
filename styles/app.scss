@@ -203,6 +203,7 @@ span.red-card {
     p {
       font-family: 'Nunito Sans', Arial, sans-serif;
       line-height: 1.4;
+      color: #181818;
       em {
         font-weight: 200; // Nunito Sans' lightest; the italic 200 must be in the page's font link
       }
@@ -429,6 +430,7 @@ figure {
   display: flex;
   flex-direction: row; 
   flex-wrap: wrap;
+  color: #181818;
   .legend-item {
     // margin-right: 8px;
     font-size: 0.8em;

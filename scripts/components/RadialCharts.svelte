@@ -141,11 +141,13 @@
         display: flex;
         justify-content: space-between;
         gap: 0.5rem;
+        color: #181818;
     }
     .rank {
         display: inline-block;
         min-width: 1.4em;
         font-variant-numeric: tabular-nums;
+        color: #181818;
     }
     .score {
         font-weight: 400;
@@ -153,6 +155,7 @@
         /* underlined in the sorted position's color; transparent for total points */
         border-bottom: 3px solid transparent;
         transition: border-color 0.3s;
+        color: #3a3a3a;
     }
     .chart-inner {
         width: 100%;
