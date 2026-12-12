@@ -4,6 +4,7 @@
 #   make update LATEST_GW=10    # force a gameweek instead of auto-detecting it
 #   make standings / make scores
 #   make update SEASON=16       # a specific season
+#   make players                # every player's stats by gameweek (not part of make update)
 #   make recolor                # re-apply team-colors.json to every season's line chart and republish
 #
 # New season: add its Fantrax league ID to _workspace/seasons.json. The first run
@@ -28,7 +29,7 @@ NBCONVERT := $(PYTHON) -m jupyter nbconvert --to notebook --execute \
 
 export LATEST_GW SEASON
 
-.PHONY: update standings scores recolor install
+.PHONY: update standings scores players recolor install
 
 update: standings scores
 
@@ -39,6 +40,10 @@ standings:
 scores:
 	@mkdir -p $(RUNS)
 	$(NBCONVERT) $(WORKSPACE)/scores.ipynb
+
+players:
+	@mkdir -p $(RUNS)
+	$(NBCONVERT) $(WORKSPACE)/player-stats.ipynb
 
 recolor:
 	cd $(WORKSPACE) && $(PYTHON) recolor_charts.py

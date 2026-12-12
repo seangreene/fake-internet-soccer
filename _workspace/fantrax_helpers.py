@@ -11,7 +11,7 @@ import pandas as pd
 import requests
 
 # Override without editing: FANTRAX_VERSION=186.0.0 make update
-FANTRAX_VERSION = os.environ.get('FANTRAX_VERSION', '').strip() or '189.0.2'
+FANTRAX_VERSION = os.environ.get('FANTRAX_VERSION', '').strip() or '189.1.16'
 FANTRAX_URL = 'https://www.fantrax.com/fxpa/req'
 USER_AGENT = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36'
 MAX_GW = 38
@@ -29,27 +29,10 @@ def _session(league_id):
     return _sessions[league_id]
 
 
-@lru_cache(maxsize=None)
-def get_standings(league_id, period):
-    """Raw getStandings response data for one gameweek.
-
-    The response holds both the cumulative standings ("Standings" table) and that
-    gameweek's matchups ("Gameweek N" table). Cached, so detecting the latest
-    gameweek and then fetching the data doesn't request anything twice.
-    """
-    ref = (f'https://www.fantrax.com/fantasy/league/{league_id}/standings;'
-           f'view=REGULAR_SEASON;timeframeType=BY_PERIOD;timeStartType=FROM_SEASON_START;period={period}')
+def _request(league_id, method, data, ref):
+    """POST one Fantrax API call (the same kind the website makes) and return its data."""
     payload = {
-        'msgs': [{
-            'method': 'getStandings',
-            'data': {
-                'leagueId': league_id,
-                'view': 'REGULAR_SEASON',
-                'timeframeType': 'BY_PERIOD',
-                'timeStartType': 'FROM_SEASON_START',
-                'period': str(period),
-            },
-        }],
+        'msgs': [{'method': method, 'data': {'leagueId': league_id, **data}}],
         'uiv': 3, 'refUrl': ref, 'dt': 1, 'at': 0, 'av': '0.0',
         'tz': 'America/Los_Angeles', 'v': FANTRAX_VERSION,
     }
@@ -61,7 +44,7 @@ def get_standings(league_id, period):
     }
     r = _session(league_id).post(f'{FANTRAX_URL}?leagueId={league_id}', headers=headers, json=payload, timeout=30)
     if r.status_code >= 400:
-        raise RuntimeError(f'Fantrax said {r.status_code} for period {period}: {r.text[:500]}')
+        raise RuntimeError(f'Fantrax said {r.status_code} for {method} {data}: {r.text[:500]}')
     if '"STALE_CLIENT"' in r.text:
         raise RuntimeError(
             f'Fantrax rejected FANTRAX_VERSION={FANTRAX_VERSION!r} as out of date. Get the current '
@@ -75,9 +58,79 @@ def get_standings(league_id, period):
         # Fantrax answers 200 with an error object when it rejects a request,
         # e.g. when FANTRAX_VERSION is out of date or it wants a login.
         raise RuntimeError(
-            f'Fantrax returned no standings for period {period} (FANTRAX_VERSION={FANTRAX_VERSION!r}). '
+            f'Fantrax returned no data for {method} {data} (FANTRAX_VERSION={FANTRAX_VERSION!r}). '
             f'Its response: {r.text[:500]}'
         ) from None
+
+
+@lru_cache(maxsize=None)
+def get_standings(league_id, period):
+    """Raw getStandings response data for one gameweek.
+
+    The response holds both the cumulative standings ("Standings" table) and that
+    gameweek's matchups ("Gameweek N" table). Cached, so detecting the latest
+    gameweek and then fetching the data doesn't request anything twice.
+    """
+    ref = (f'https://www.fantrax.com/fantasy/league/{league_id}/standings;'
+           f'view=REGULAR_SEASON;timeframeType=BY_PERIOD;timeStartType=FROM_SEASON_START;period={period}')
+    return _request(league_id, 'getStandings', {
+        'view': 'REGULAR_SEASON',
+        'timeframeType': 'BY_PERIOD',
+        'timeStartType': 'FROM_SEASON_START',
+        'period': str(period),
+    }, ref)
+
+
+def get_player_stats(league_id, period, season, page=1, per_page=500, method='getPlayerStats'):
+    """Raw player stats for one gameweek, as the league's Players page loads them.
+
+    `season` is the seasons.json entry, which holds the Players page settings:
+    players_season_code (seasonOrProjection), season_start and season_end.
+    The gameweek goes in transactionPeriod; Fantrax ignores a plain "period" here.
+    """
+    code, start, end = season['players_season_code'], season['season_start'], season['season_end']
+    ref = (f'https://www.fantrax.com/fantasy/league/{league_id}/players;'
+           f'seasonOrProjection={code};timeframeTypeCode=BY_PERIOD;startDate={start};endDate={end};'
+           f'transactionPeriod={period};scoringCategoryType=5?statusOrTeamFilter=ALL')
+    return _request(league_id, method, {
+        'seasonOrProjection': code,
+        'timeframeTypeCode': 'BY_PERIOD',
+        'startDate': start,
+        'endDate': end,
+        'transactionPeriod': str(period),
+        'scoringCategoryType': '5',  # the stats view (G, A, Min ...) as on the Players page
+        'statusOrTeamFilter': 'ALL',
+        'pageNumber': str(page),
+        'maxResultsPerPage': str(per_page),
+    }, ref)
+
+
+def fetch_player_stats(league_id, period, season):
+    """Every player's stats for one gameweek, all pages. Returns a DataFrame."""
+    rows, page, pages = [], 1, 1
+    while page <= pages:
+        data = get_player_stats(league_id, period, season, page)
+        if 'statsTable' not in data:
+            raise RuntimeError(
+                'getPlayerStats answered, but not in the shape this code expects. '
+                f'Top-level keys: {sorted(data)}. Paste this message to fix the parser.'
+            )
+        header = [c.get('shortName') or c.get('name') for c in data.get('tableHeader', {}).get('cells', [])]
+        for row in data['statsTable']:
+            scorer = row.get('scorer', {})
+            rec = {
+                'gw': period,
+                'player_id': scorer.get('scorerId'),
+                'player': scorer.get('name'),
+                'team': scorer.get('teamShortName'),
+                'pos': scorer.get('posShortNames'),
+            }
+            for name, cell in zip(header, row.get('cells', [])):
+                rec[name] = cell.get('content')
+            rows.append(rec)
+        pages = int(data.get('paginatedResultSet', {}).get('totalNumPages', 1) or 1)
+        page += 1
+    return pd.DataFrame(rows)
 
 
 def to_number(values):
@@ -192,3 +245,48 @@ def resolve_latest_gw(league_id):
         raise RuntimeError('No completed gameweeks found in Fantrax yet.')
     print(f'latest_gw = {gw}' + (' (from LATEST_GW)' if override else ' (auto-detected)'))
     return gw
+
+
+def get_team_roster(league_id, team_id, period):
+    """Raw roster for one fantasy team as it stood in one gameweek (Team Roster page)."""
+    ref = f'https://www.fantrax.com/fantasy/league/{league_id}/team/roster;teamId={team_id};period={period}'
+    return _request(league_id, 'getTeamRosterInfo', {'teamId': team_id, 'period': str(period)}, ref)
+
+
+def _scorer_rows(obj):
+    """Every dict in a Fantrax response that describes a player row (has a 'scorer')."""
+    if isinstance(obj, dict):
+        if isinstance(obj.get('scorer'), dict) and obj['scorer'].get('scorerId'):
+            yield obj
+        else:
+            for v in obj.values():
+                yield from _scorer_rows(v)
+    elif isinstance(obj, list):
+        for v in obj:
+            yield from _scorer_rows(v)
+
+
+ROSTER_STATUS = {'1': 'Active', '2': 'Reserve', '3': 'Injured reserve', '9': 'Minors'}
+
+
+def fetch_rosters(league_id, period):
+    """Who was on each fantasy team in one gameweek. One row per rostered player."""
+    teams = get_standings(league_id, period).get('fantasyTeamInfo', {})
+    rows = []
+    for team_id, info in teams.items():
+        data = get_team_roster(league_id, team_id, period)
+        for row in _scorer_rows(data):
+            status = str(row.get('statusId', ''))
+            rows.append({
+                'gw': period,
+                'player_id': row['scorer']['scorerId'],
+                'fantasy_team': info.get('name'),
+                'fantasy_team_short': info.get('shortName'),
+                'roster_status': ROSTER_STATUS.get(status, status or None),
+            })
+    if teams and not rows:
+        raise RuntimeError(
+            'getTeamRosterInfo answered, but no player rows were found in it. '
+            f'Top-level keys: {sorted(data)}. Paste this message to fix the parser.'
+        )
+    return pd.DataFrame(rows).drop_duplicates(['gw', 'player_id'])

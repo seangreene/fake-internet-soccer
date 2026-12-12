@@ -194,6 +194,26 @@ span.red-card {
     border: 5px outset rgb(228, 250, 115, .8);
     background-clip: padding-box; 
 
+    h2 {
+      color:#968f35;
+      font-weight: 700;
+      font-size: 22px;
+    }
+
+    p {
+      font-family: 'Nunito Sans', Arial, sans-serif;
+      line-height: 1.4;
+      em {
+        font-weight: 200; // Nunito Sans' lightest; the italic 200 must be in the page's font link
+      }
+      &.label {
+        font-weight: 800;
+        color: #181818;
+        font-size: 1em;
+        margin: 0;
+      }
+    }
+
     #h2h-chart, #form-chart, #thumpings-chart {
       max-width: 420px;
       margin: 0 auto;
@@ -390,5 +410,32 @@ figure {
   }
   img {
     width: 100%;
+  }
+}
+
+#radar-charts {
+  position: relative;
+  .legend-sticky {
+    padding: 12px 0;
+    margin-bottom: 12px;
+    position: sticky;
+    top: 0;
+    background: white;
+    z-index: 10;
+    border-bottom: 1px outset var(--accentyellow);
+  }
+}
+.legend {
+  display: flex;
+  flex-direction: row; 
+  flex-wrap: wrap;
+  .legend-item {
+    // margin-right: 8px;
+    font-size: 0.8em;
+    .legend-chip {
+      width: 12px;
+      height: 12px;
+      display: inline-block;
+    }
   }
 }
