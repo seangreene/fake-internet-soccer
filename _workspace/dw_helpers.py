@@ -110,10 +110,18 @@ def ensure_season_charts(season, template_season):
 
 
 def publish(chart_id, season=None, kind=None):
-    """Publish a chart and return its new public version.
+    """Hide the chart's Datawrapper title, publish it and return its new public version.
 
     With season and kind, also records the version in charts.json.
     """
+    # Our HTML shows the chart titles (index.html), so hide Datawrapper's own.
+    # Done here so every chart the notebooks publish, including a new season's
+    # copies, comes out the same way. The footer (source, download links) stays.
+    check(requests.patch(
+        f'{BASE_URL}/{chart_id}',
+        json={'metadata': {'describe': {'hide-title': True}}},
+        headers=headers(),
+    ))
     r = requests.post(f'{BASE_URL}/{chart_id}/publish', headers=headers())
     check(r)
     version = r.json()['data']['publicVersion']

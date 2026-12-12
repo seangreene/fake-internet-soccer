@@ -13,7 +13,7 @@ export let renderDatawrapper = function (el, chartId, version) {
         target,
         // optionally include flags (e.g dark, fitchart) here
         // see https://developer.datawrapper.de/docs/render-flags
-        flags: { plain: true},
+        flags: {},
       });
     });
 };
