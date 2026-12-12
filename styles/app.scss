@@ -144,7 +144,9 @@ span.red-card {
         font-weight: 800;
         color: #181818;
         font-size: 1em;
-        margin: 0;
+        // top/bottom only, so it doesn't cancel the centering (auto) left/right margins
+        margin-top: 0;
+        margin-bottom: 0;
       }
     }
 

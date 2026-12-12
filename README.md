@@ -1,15 +1,37 @@
 # Fake Internet Soccer
 
-The website for the Fake Internet Soccer fantasy league: a bump chart of the standings race, a head-to-head grid and a current-form table for each season, built with the LA Times' [Baker](https://github.com/datadesk/baker) and charted in Datawrapper.
+The website for the Fake Internet Soccer fantasy league, built with the LA Times' [Baker](https://github.com/datadesk/baker):
+
+- **Home** (`index.html`): a bump chart of the standings race, a head-to-head grid, a current-form table and the season's biggest thumpings, charted in Datawrapper.
+- **Park the bus** (`bus.html`): each team's points by player position, as sortable radial charts built in Svelte and Layer Cake.
 
 ## How it works
 
-1. **Data:** `_workspace/standings.ipynb` and `_workspace/scores.ipynb` pull each gameweek from Fantrax.
-2. **Charts:** the same notebooks upload the data to Datawrapper and publish the charts.
-3. **Site:** Baker builds the page. Before every build, `_workspace/datawrapper-versions.mjs` looks up each chart's newest published version so the page never shows a stale one.
+1. **Data:** notebooks in `_workspace/` pull each gameweek from Fantrax's (unofficial) API.
+2. **Charts:** the Datawrapper notebooks upload their data and republish the charts. The bus page's data is a JSON file the site reads directly.
+3. **Site:** Baker builds the pages. Before every build, `_workspace/datawrapper-versions.mjs` looks up each chart's newest published version so the page never shows a stale one.
 4. **Hosting:** the built `_dist` folder is uploaded to S3.
 
-On GitHub, steps 1–4 run on their own: **Update charts** runs the notebooks every day at 4:20 p.m. Pacific (5:20 p.m. during daylight time), commits the data and then starts **Deploy to production**.
+On GitHub, steps 1–4 run on their own: **Update charts** runs `make update` and `make players` every day at 4:20 p.m. Pacific (5:20 p.m. during daylight time), commits everything they wrote and then starts **Deploy to production**.
+
+## The data process
+
+Every notebook works out the season (`SEASON`, default the newest in `_workspace/seasons.json`) and the latest finished gameweek (`LATEST_GW`, default: the last gameweek Fantrax has counted in the standings).
+
+| Notebook | Run by | From Fantrax | Writes |
+|---|---|---|---|
+| `standings.ipynb` | `make update` | standings after every gameweek | `data/output/standings/`, `data/output/datawrapper/` CSVs; bump chart; version in `_data/charts.json` |
+| `scores.ipynb` | `make update` | every head-to-head matchup | `data/output/h2h/` and `data/output/scores/` CSVs; head-to-head grid, form table and thumpings charts; versions in `_data/charts.json`, `_data/form.json` (plus the form table's gameweek range) and `_data/thumpings.json` |
+| `player-stats.ipynb` | `make players` | every player's stats per gameweek, and each fantasy team's roster per gameweek | `data/output/players/player-stats-season-N.csv`; `_data/points_by_position.json` for the bus page |
+
+(CSV paths are under `_workspace/`.)
+
+A few things worth knowing:
+
+- **Who owned a player when.** The Players page's `Sta` column is a player's *current* status, so `player-stats.ipynb` downloads every team's roster for every gameweek and joins on player and gameweek. `roster_status` says whether he was in the lineup (`Active`) or on the bench (`Reserve`, `Injured reserve`).
+- **Only lineup points count.** The bus page sums `Active` players only. That's checked against the standings: each team's lineup points equal its head-to-head score every gameweek, and its season total equals `FPtsF`.
+- **Numbers over 1,000.** Fantrax sends display text like `"1,012.5"`; `to_number()` in `fantrax_helpers.py` strips the commas. Without it those values silently become blanks.
+- **Requests are cached within a run**, so detecting the latest gameweek and downloading it don't ask Fantrax twice.
 
 ## Setup
 
@@ -35,6 +57,7 @@ DATAWRAPPER_API_TOKEN=your-token
 | `make update LATEST_GW=10` | Force the gameweek instead of auto-detecting it |
 | `make update SEASON=15` | Run a specific season |
 | `make standings` / `make scores` | Run one notebook |
+| `make players` | Player stats by gameweek + the bus page's data |
 | `make recolor` | Re-apply `team-colors.json` to every season's bump chart and republish |
 
 The executed notebooks land in `_workspace/runs/`. Open one to see which cell failed.
@@ -72,7 +95,9 @@ The site is uploaded to the bucket root because `slug` in `meta.aml` is empty.
 | Path | What's in it |
 |---|---|
 | `_data/charts.json` | Datawrapper chart IDs and versions per season |
-| `_data/form.json` | The form table's chart ID and version |
+| `_data/form.json` | The form table's chart ID, version and gameweek range |
+| `_data/thumpings.json` | The thumpings chart's ID and version |
+| `_data/points_by_position.json` | Bus page data: `latest_gw` and each team's lineup points by position |
 | `_workspace/seasons.json` | Fantrax league ID per season |
 | `_workspace/dw_helpers.py` | Datawrapper: token, chart copying, publishing |
 | `_workspace/fantrax_helpers.py` | All Fantrax requests, latest-gameweek detection |

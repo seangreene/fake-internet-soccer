@@ -5,7 +5,7 @@
 <link rel="stylesheet" href="{% static 'styles/bus.scss' %}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,500;1,700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200;0,6..12,400;0,6..12,600;0,6..12,700;0,6..12,800;0,6..12,900;0,6..12,1000;1,6..12,200;1,6..12,700;1,6..12,800;1,6..12,900;1,6..12,1000&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,400;0,600;0,700;0,800;1,200;1,1000&display=swap" rel="stylesheet">
 {% endblock styles %}
 
 {% block scripts %}
@@ -21,7 +21,7 @@
         <div class="chart-container wide">
             <h2>{{meta.points_by_position.headline}}</h2>
             <p class="description">{{meta.points_by_position.description}}</p>
-            <p class="label">{{meta.points_by_position.label}}</p>
+            <p class="label">{{meta.points_by_position.label}}{% if points_by_position.latest_gw %} as of GW{{ points_by_position.latest_gw }}{% endif %}</p>
                         
             <div class="chart">
                 <div id="radar-charts"></div>
