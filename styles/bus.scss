@@ -1,0 +1,60 @@
+// Styles for bus.html ("Park the bus") only. Shared site styles live in app.scss;
+// the legend's own styles live in scripts/components/Legend.svelte.
+
+#radar-charts {
+  position: relative;
+
+  // legend + sort label stay pinned while scrolling through the charts
+  .legend-sticky {
+    padding: 12px 0;
+    margin-bottom: 12px;
+    position: sticky;
+    top: 0;
+    background: white;
+    z-index: 10;
+    border-bottom: 1px outset var(--accentyellow);
+  }
+
+  // RadialCharts.svelte: one radial chart per team
+  .small-multiples {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .team h3 {
+    margin: 0 0 0.25rem;
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+    color: #181818;
+  }
+
+  .rank {
+    display: inline-block;
+    min-width: 1.4em;
+    font-variant-numeric: tabular-nums;
+    color: #181818;
+  }
+
+  .score {
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+    // underlined in the sorted position's color; transparent for total points
+    border-bottom: 3px solid transparent;
+    transition: border-color 0.3s;
+    color: #3a3a3a;
+  }
+
+  .chart-inner {
+    width: 100%;
+    aspect-ratio: 1;
+  }
+}
+
+// "Fantasy points by player position" label under the description.
+// (Direct child only, so the "Click to sort teams by" label in the legend isn't affected.)
+.main .chart-container.wide > p.label {
+  margin-top: 0.5rem;
+}

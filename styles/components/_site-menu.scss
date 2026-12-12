@@ -1,0 +1,35 @@
+// Site menu: _layouts/components/site-menu.html
+// A compact, centered row of links; the current page is underlined.
+
+.site-menu {
+  margin: 1.5rem auto;
+  padding: 0 15px;
+
+  ul {
+    display: flex;
+    flex-wrap: wrap; // wraps onto a second line on small screens instead of overflowing
+    justify-content: center;
+    gap: 0.5rem 1.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  a {
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    font-weight: 600; // a weight every page loads
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accentyellow);
+    text-decoration: none;
+    padding-bottom: 2px;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.2s;
+
+    &:hover,
+    &:focus-visible,
+    &[aria-current='page'] {
+      border-bottom-color: currentColor;
+    }
+  }
+}

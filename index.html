@@ -14,15 +14,10 @@
 {% endblock scripts %}
 
 {% block content %}
+{% import '_layouts/components/pitch.html' as pitch %}
 <article class="main">
   <header>
-    <div class="pitch">
-      <div class="inner"></div>
-      <div class="penalty-spot">
-        {% include '_layouts/emoji.html' %}
-      </div>
-      <div class="semi-circle"></div>
-    </div>
+    {{ pitch.top() }}
     <div class="headline-container">
       <h1 class="headline">{{ meta.headline|widont }}</h1>
       
@@ -32,13 +27,11 @@
     </div>
   </header>
 
+  {% include '_layouts/components/site-menu.html' %}
   <div class="outfield">
-    <div class="center">
-      <div class="line"></div>
-      <div class="circle"></div>
-    </div>
+    {{ pitch.halfway() }}
 
-    <div class="container chart-container">
+    <div class="chart-container">
       <div class="chart">
         <select id="season-select">
           {% for season, chartsInSeason in charts %}
@@ -47,29 +40,30 @@
             </option>
           {% endfor %}
         </select>
+        <h2>Race to the bottom</h2>
         <div id="bump-chart" class="datawrapper-embed"></div>
       </div>
       <div class="spacer"></div>
-      <div class="chart">
+      <div class="chart narrow">
+        <h2>Head-to-head</h2>
         <div id="h2h-chart" class="datawrapper-embed"></div>
       </div>
       <div class="spacer"></div>
-      <div class="chart">
+      <div class="chart narrow">
+        <h2>Form</h2>
+        {% if form.first_gw %}<p class="description">Gameweeks {{ form.first_gw }}–{{ form.last_gw }}</p>{% endif %}
         <div id="form-chart" class="datawrapper-embed"></div>
-
+        
         <div class="spacer"></div>
 
+        <h2>Thumpings</h2>
         <div id="thumpings-chart" class="datawrapper-embed"></div>
       </div>
     </div>
   </div>
 
   <footer>
-    <div class="pitch">
-      <div class="semi-circle"></div>
-      <div class="penalty-spot"></div>
-      <div class="inner"></div>
-    </div>
+    {{ pitch.bottom() }}
   </footer>
 </article>
 {% endblock content %}

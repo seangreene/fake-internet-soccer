@@ -21,8 +21,16 @@ social_description: Bants, brews, ball.
 
 social_image: assets/images/thumb.png
 
+[pages]
+title: Home
+url: /
+
+title: Park the bus
+url: /bus/
+[]
+
 {points_by_position}
-headline: DEFCON XI
-description: “The best offense is a stacked defense.”<br/><em>&ndash;Mikel Arteta, probably</em>
+headline: Park the bus
+description: These charts break down each fantasy team’s total points by the player position that scored them. Each wedge represents a position. The bigger the wedge, the more points that position contributed. Find the secret Arsenal fan.
 label: Fantasy points by player position
 {}

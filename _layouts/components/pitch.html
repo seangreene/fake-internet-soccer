@@ -1,0 +1,34 @@
+{#
+  Decorative pitch markings. Import once per page, then call where needed:
+
+    {% import '_layouts/components/pitch.html' as pitch %}
+    {{ pitch.top() }}       top penalty box, with the flaming ball on the spot
+    {{ pitch.halfway() }}   halfway line and center circle (put inside .outfield)
+    {{ pitch.bottom() }}    bottom penalty box
+
+  Styles: styles/components/_pitch.scss
+#}
+{% macro top() %}
+<div class="pitch top" aria-hidden="true">
+  <div class="inner"></div>
+  <div class="penalty-spot">
+    {% include '_layouts/emoji.html' %}
+  </div>
+  <div class="semi-circle"></div>
+</div>
+{% endmacro %}
+
+{% macro halfway() %}
+<div class="halfway" aria-hidden="true">
+  <div class="line"></div>
+  <div class="circle"></div>
+</div>
+{% endmacro %}
+
+{% macro bottom() %}
+<div class="pitch bottom" aria-hidden="true">
+  <div class="semi-circle"></div>
+  <div class="penalty-spot"></div>
+  <div class="inner"></div>
+</div>
+{% endmacro %}

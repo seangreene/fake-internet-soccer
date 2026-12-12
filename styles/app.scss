@@ -2,16 +2,19 @@
 // Smooths out the rough edges across browsers
 @use './tools/normalize';
 
-// VARIABLES
-// Reusable settings
-@use './variables/colors';
-@use './variables/fonts';
+// COMPONENTS
+// Each pairs with a template in _layouts/components/
+@use './components/pitch';
+@use './components/site-menu';
+// Each pairs with a Svelte component in scripts/components/
+@use './components/legend';
+@use './components/radial-arcs';
 
 @use 'emoji.scss';
 
 :root {
-  --green: #5d9634;
-  --altgreen: #5d9634;
+  --green: #5d9634;    // grass stripe
+  --altgreen: #538c2b; // darker grass stripe
   --darkyellow: #968f35;
   --accentyellow: #e4fa73;
   --red: #fa7f73;
@@ -20,18 +23,7 @@
 
 // YOUR CODE
 // Starting writing your stuff below here
-body {
-  // background: #057a2637;
-  background: linear-gradient(
-    to bottom,
-    #5d9634,
-    #5d9634 50%,
-    #538c2b 50%,
-    #538c2b
-  );
-  background-size: 100% 60px;
-}
-h1 {
+h1, h1 a {
   font-family: 'Nunito Sans', 'Roboto', Arial, sans-serif;
   font-weight: 1000;
   font-style: italic;
@@ -41,6 +33,11 @@ h1 {
   margin-bottom: 8px;
   text-transform: uppercase;
   color: var(--accentyellow);
+  text-decoration: none;
+  a:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+  }
   @media (max-width: 600px) {
     font-size: 1.8rem;
   }
@@ -77,50 +74,6 @@ span.red-card {
   header {
     margin-bottom: 5em;
 
-    .pitch {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      margin: 0 auto;
-      border: 2px solid white;
-      border-top: none;
-      padding: 0 15px 15px 15px;
-      aspect-ratio: 44 / 18;
-      position: relative;
-      max-width: 630px;
-      @media (max-width: 600px) {
-        max-width: 90%;
-      }
-
-      .inner {
-        position: absolute;
-        width: 60%;
-        height: 33%;
-        margin-top: 0 !important;
-        border-top: none !important;
-        border: 2px solid white;
-      }
-
-      .penalty-spot {
-        position: absolute;
-        top: 58%;
-        @media (max-width: 480px) {
-          top: 48%;
-        }
-      }
-
-      .semi-circle {
-        position: absolute;
-        bottom: -40px;
-        height: 100px;
-        width: 200px;
-        border-radius: 0 0 150px 150px;
-        border: 2px solid white;
-        margin-top: -2px;
-        clip-path: inset(60px 0 0 0);
-      }
-    }
-
     .headline-container {
       display: flex;
       justify-content: center;
@@ -130,51 +83,12 @@ span.red-card {
         margin: 2.4rem auto 0 auto;
       }
 
-      h1 {
-        font-family: 'Nunito Sans', Arial, sans-serif;
-        font-weight: 1000;
-        font-style: italic;
-        font-size: 2rem;
-        text-align: center;
-        align-self: center;
-        margin-bottom: 8px;
-        text-transform: uppercase;
-        color: var(--accentyellow);
-        @media (max-width: 600px) {
-          font-size: 1.8rem;
-        }
-      }
-
-      .subhead {
-        flex: 0 0 100%;
-        h2 {
-          font-family: 'Lora', Times, serif;
-          font-weight: 400;
-          font-style: italic;
-          text-align: center;
-          margin: 0 auto 1rem auto;
-          font-size: 1.4rem;
-          color: var(--accentyellow);
-          @media (max-width: 600px) {
-            font-size: 1.2rem;
-          }
-        }
-      }
-    }
-  }
-
-  .container {
-    max-width: 630px;
-    margin: 30px auto;
-    line-height: 1.4;
-    @media (max-width: 767px) {
-      padding: 0 15px;
     }
   }
 
   p {
     font-family: 'Lora', Times, serif;
-    font-weight: fonts.$font-weight-body;
+    font-weight: 400;
     &.byline {
       text-transform: uppercase;
       font-size: 14px;
@@ -193,22 +107,38 @@ span.red-card {
     padding: 15px;
     border: 5px outset rgb(228, 250, 115, .8);
     background-clip: padding-box; 
-    &.radials {
+    // wider box for pages that need it (bus.html's 5-across charts)
+    &.wide {
       max-width: 1200px;
     }
 
+    // intro text above a chart: a readable width, centered in the box
+    > h2,
+    > p {
+      max-width: 630px;
+      margin-left: auto;
+      margin-right: auto;
+      margin-bottom: 0.5rem;
+    }
+
     h2 {
-      color:#968f35;
+      color: var(--darkyellow);
       font-weight: 700;
       font-size: 22px;
+      margin-bottom: 0.5rem;
     }
 
     p {
       font-family: 'Nunito Sans', Arial, sans-serif;
       line-height: 1.4;
       color: #181818;
+
       em {
         font-weight: 200; // Nunito Sans' lightest; the italic 200 must be in the page's font link
+      }
+      &.description {
+        margin-top: 0;
+        margin-bottom: 0;
       }
       &.label {
         font-weight: 800;
@@ -218,192 +148,42 @@ span.red-card {
       }
     }
 
-    #h2h-chart, #form-chart, #thumpings-chart {
+    // narrow charts (head-to-head, form, thumpings): the chart and its headings
+    // share one centered 420px column, so the headings line up with the chart
+    .chart.narrow > * {
       max-width: 420px;
-      margin: 0 auto;
+      margin-left: auto;
+      margin-right: auto;
     }
 
     .spacer {
       margin-top: 1.75em;
     }
 
-    h2 {
-      margin-bottom: 8px;
-    }
-
     .chart {
       font-weight: 600;
 
-      .chart-settings {
-        max-width: 630px;
-        margin: 0 auto;
-      }
+      // season picker
       select {
-        // -webkit-appearance: none;
-        // -moz-appearance: none;
-        // appearance: none;
-        /* Remove default arrow */
         border: 1px solid var(--darkyellow);
         background: var(--darkyellow);
         color: var(--accentyellow);
         font-weight: 600;
-        /* Add custom arrow */
       }
 
       .datawrapper-embed {
         margin-top: 15px;
       }
-
-      input[type='number'] {
-        border: 1px solid var(--darkyellow);
-        background: var(--darkyellow);
-        color: var(--accentyellow);
-        font-weight: 600;
-      }
-
-      input[type='range']::-webkit-slider-runnable-track {
-        background: var(--darkyellow);
-      }
-
-      /* For Firefox */
-      input[type='range']::-moz-range-track {
-        background: var(--darkyellow);
-      }
-
-      input[type='range'] {
-        accent-color: var(--accentyellow);
-      }
-
-      input[type='radio'] {
-        -webkit-appearance: none;
-      }
-
-      input[type='radio']:after {
-        width: 15px;
-        height: 15px;
-        border-radius: 15px;
-        top: -2px;
-        left: -1px;
-        position: relative;
-        background-color: var(--accentyellow);
-        content: '';
-        display: inline-block;
-        visibility: visible;
-        border: 2px solid var(--accentyellow);
-      }
-
-      input[type='radio']:checked:after {
-        width: 15px;
-        height: 15px;
-        border-radius: 15px;
-        top: -2px;
-        left: -1px;
-        position: relative;
-        background-color: var(--darkyellow);
-        content: '';
-        display: inline-block;
-        visibility: visible;
-        border: 2px solid var(--accentyellow);
-      }
-
-      .label {
-        text {
-          font-size: 11px;
-        }
-      }
-      *[id^='observablehq-leaguestandings-'] {
-        background: white;
-        border: 2px solid var(--darkyellow);
-        margin: 12px auto;
-        padding: 5px;
-      }
-      svg {
-        // font-size: 0.9em !important;
-
-        .g[aria-label='x-axis'] {
-          text {
-            display: none;
-          }
-        }
-      }
     }
   }
 
   .outfield {
-    position: relative;
-
-    .center {
-      .circle {
-        position: absolute;
-        top: 50%;
-        left: 50%;
-        transform: translate(-50%, -50%);
-
-        height: 200px;
-        width: 200px;
-        border-radius: 150px 150px 150px 150px;
-        border: 2px solid white;
-        margin-top: -2px;
-        z-index: -999;
-      }
-      .line {
-        border-top: 2px solid white;
-        width: 100%;
-        margin-bottom: -100px;
-        position: absolute;
-        top: 50%;
-        z-index: -999;
-      }
-    }
+    position: relative; // the halfway line and circle are positioned inside it
   }
 
   footer {
     margin-top: 5em;
 
-    .pitch {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      margin: 0 auto;
-      border: 2px solid white;
-      border-bottom: none;
-      padding: 15px 15px 0 15px;
-      aspect-ratio: 44 / 18;
-      position: relative;
-      max-width: 630px;
-      @media (max-width: 600px) {
-        max-width: 90%;
-      }
-
-      .inner {
-        position: absolute;
-        bottom: 0;
-        width: 60%;
-        height: 33%;
-        margin-bottom: 0 !important;
-        border-bottom: none !important;
-        border: 2px solid white;
-      }
-
-      .penalty-spot {
-        position: absolute;
-        top: 58%;
-        @media (max-width: 480px) {
-          top: 48%;
-        }
-      }
-
-      .semi-circle {
-        position: absolute;
-        top: -40px;
-        height: 100px;
-        width: 200px;
-        border-radius: 150px 150px 0 0;
-        border: 2px solid white;
-        margin-top: -2px;
-        clip-path: inset(0 0 60px 0);
-      }
-    }
   }
 }
 
@@ -417,30 +197,14 @@ figure {
   }
 }
 
-#radar-charts {
-  position: relative;
-  .legend-sticky {
-    padding: 12px 0;
-    margin-bottom: 12px;
-    position: sticky;
-    top: 0;
-    background: white;
-    z-index: 10;
-    border-bottom: 1px outset var(--accentyellow);
-  }
+// "Click" on desktop, "Tap" on touchscreens: <span class="action-word"></span>
+.action-word::after {
+  content: 'Click';
 }
-.legend {
-  display: flex;
-  flex-direction: row; 
-  flex-wrap: wrap;
-  color: #181818;
-  .legend-item {
-    // margin-right: 8px;
-    font-size: 0.8em;
-    .legend-chip {
-      width: 12px;
-      height: 12px;
-      display: inline-block;
-    }
+
+/* Override for touchscreens */
+@media (pointer: coarse) {
+  .action-word::after {
+    content: 'Tap';
   }
 }

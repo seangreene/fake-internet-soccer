@@ -4,6 +4,7 @@
     import { flip } from 'svelte/animate';
     
     import RadialArcs from './RadialArcs.svelte';
+    import Legend from './Legend.svelte';
 
     export let data;
 
@@ -66,6 +67,18 @@
         ])
     );
 
+    // Legend items: "All positions" (no chip) first, then one per position
+    $: legendItems = [
+        { key: 'total', label: 'All positions' },
+        ...positions.map((p) => ({ key: p, label: positionDict[p], color: colors[p] })),
+    ];
+
+    // Clicking the selected position again goes back to all positions
+    function onLegendSelect(e) {
+        const key = e.detail;
+        setSort(key === sortBy && key !== 'total' ? 'total' : key);
+    }
+
     // 3. One shared max, so wedges are comparable across teams
     $: maxPoints = max(chartData, (d) => d.points);
 </script>
@@ -73,31 +86,14 @@
 <div class="legend-sticky">
     <!-- The legend doubles as the sort control: click a position to rank teams by it,
          click it again (or "All positions") to go back to total points. -->
-    <p class="label">Sort teams:</p>
-    <div class="legend" role="group" aria-label="Sort teams by position">
-        <button
-            type="button"
-            class="legend-item"
-            class:active={sortBy === 'total'}
-            aria-pressed={sortBy === 'total'}
-            on:click={() => setSort('total')}
-        >
-            All positions
-        </button>
-        {#each positions as p}
-            <button
-                type="button"
-                class="legend-item"
-                class:active={sortBy === p}
-                class:faded={sortBy !== 'total' && sortBy !== p}
-                aria-pressed={sortBy === p}
-                on:click={() => setSort(sortBy === p ? 'total' : p)}
-            >
-                <span class="legend-chip" style="background-color: {colors[p]}"></span>
-                {positionDict[p]}
-            </button>
-        {/each}
-    </div>
+    <p class="label"><span class="action-word"></span> to sort teams by:</p>
+    <Legend
+        items={legendItems}
+        interactive
+        selected={sortBy}
+        label="Sort teams by position"
+        on:select={onLegendSelect}
+    />
 </div>
 
 <div class="small-multiples">
@@ -128,60 +124,3 @@
         </div>
     {/each}
 </div>
-
-<style>
-    .small-multiples {
-        display: grid;
-        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-        gap: 1.5rem;
-    }
-    h3 {
-        margin: 0 0 0.25rem;
-        font-size: 0.9rem;
-        display: flex;
-        justify-content: space-between;
-        gap: 0.5rem;
-        color: #181818;
-    }
-    .rank {
-        display: inline-block;
-        min-width: 1.4em;
-        font-variant-numeric: tabular-nums;
-        color: #181818;
-    }
-    .score {
-        font-weight: 400;
-        font-variant-numeric: tabular-nums;
-        /* underlined in the sorted position's color; transparent for total points */
-        border-bottom: 3px solid transparent;
-        transition: border-color 0.3s;
-        color: #3a3a3a;
-    }
-    .chart-inner {
-        width: 100%;
-        aspect-ratio: 1;
-    }
-    /* legend chips as buttons */
-    .legend-item {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.35em;
-        font: inherit;
-        color: inherit;
-        background: none;
-        border: none;
-        padding: 0.2em 0.6em;
-        cursor: pointer;
-        transition: opacity 0.3s;
-    }
-    .legend-item:hover {
-        opacity: 1;
-        text-decoration: underline;
-    }
-    .legend-item.active {
-        font-weight: 800;
-    }
-    .legend-item.faded {
-        opacity: 0.4;
-    }
-</style>

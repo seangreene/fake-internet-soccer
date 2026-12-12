@@ -53,7 +53,7 @@
   };
 </script>
 
-<g transform="translate({$width / 2}, {$height / 2})">
+<g class="radial-arcs" transform="translate({$width / 2}, {$height / 2})">
   {#each slices as s}
     <path
       d={wedge(s)}
@@ -72,14 +72,3 @@
     {/if}
   {/each}
 </g>
-
-<style>
-  path,
-  text {
-    transition: fill-opacity 0.3s, opacity 0.3s;
-  }
-  text {
-    font-size: 11px;
-    fill: #333;
-  }
-</style>

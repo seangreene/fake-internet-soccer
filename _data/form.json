@@ -1,4 +1,6 @@
 {
   "chart_id": "JePAw",
-  "version": 26
+  "version": 26,
+  "first_gw": 10,
+  "last_gw": 14
 }

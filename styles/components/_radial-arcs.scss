@@ -1,0 +1,15 @@
+// Radial (polar area) charts: scripts/components/RadialArcs.svelte
+
+.radial-arcs {
+  // wedges and labels fade smoothly when a position is highlighted
+  path,
+  text {
+    transition: fill-opacity 0.3s, opacity 0.3s;
+  }
+
+  // value labels just past the end of each wedge
+  text {
+    font-size: 11px;
+    fill: #333;
+  }
+}

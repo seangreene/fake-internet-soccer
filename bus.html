@@ -2,13 +2,10 @@
 
 {% block styles %}
 <link rel="stylesheet" href="{% static 'styles/app.scss' %}">
+<link rel="stylesheet" href="{% static 'styles/bus.scss' %}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,500;1,700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200;0,6..12,400;0,6..12,700;0,6..12,800;0,6..12,900;0,6..12,1000;1,6..12,200;1,6..12,700;1,6..12,800;1,6..12,900;1,6..12,1000&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,500;1,700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200;0,6..12,400;0,6..12,600;0,6..12,700;0,6..12,800;0,6..12,900;0,6..12,1000;1,6..12,200;1,6..12,700;1,6..12,800;1,6..12,900;1,6..12,1000&display=swap" rel="stylesheet">
 {% endblock styles %}
 
 {% block scripts %}
@@ -17,10 +14,11 @@
 
 {% block content %}
 <article class="main">
-    <h1 class="headline">{{meta.headline|widont}}</h1>
+    <h1 class="headline"><a href="/">{{meta.headline|widont}}</a></h1>
 
+    {% include '_layouts/components/site-menu.html' %}
     <div class="outfield">
-        <div class="chart-container container radials">
+        <div class="chart-container wide">
             <h2>{{meta.points_by_position.headline}}</h2>
             <p class="description">{{meta.points_by_position.description}}</p>
             <p class="label">{{meta.points_by_position.label}}</p>
@@ -30,7 +28,5 @@
             </div>
         </div>
     </div>
-  </div>
-
 </article>
 {% endblock content %}

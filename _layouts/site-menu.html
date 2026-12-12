@@ -1,0 +1,12 @@
+{#
+  Site menu, shared by every page: {% include '_layouts/site-menu.html' %}
+  Links come from [pages] in _data/meta.aml. The current page is marked with
+  aria-current, which styles/app.scss uses to underline it.
+#}
+<nav class="site-menu" aria-label="Site">
+  <ul>
+    {% for p in meta.pages %}
+    <li><a href="{{ p.url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title }}</a></li>
+    {% endfor %}
+  </ul>
+</nav>
