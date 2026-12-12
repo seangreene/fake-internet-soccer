@@ -102,14 +102,14 @@
 
 <div class="small-multiples">
     <!-- keyed by team so each chart keeps its place and slides when the order changes -->
-    {#each sortedTeams as [team, rows] (team)}
+    {#each sortedTeams as [team, rows], i (team)}
         <div class="team" animate:flip={{ duration: 400 }}>
             <h3>
                 <span class="name"><span class="rank">{ranks.get(team)}</span> {team}</span>
                 <span
                     class="score"
                     style="border-bottom-color: {sortBy === 'total' ? 'transparent' : colors[sortBy]}"
-                >{Math.round(teamScore(rows, sortBy)).toLocaleString()} FPts</span>
+                >{Math.round(teamScore(rows, sortBy)).toLocaleString()}</span>
             </h3>
             <div class="chart-inner">
                 <!-- 4. Each team's own rows go in as `data` -->
