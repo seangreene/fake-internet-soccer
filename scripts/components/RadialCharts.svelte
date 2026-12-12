@@ -73,7 +73,7 @@
 <div class="legend-sticky">
     <!-- The legend doubles as the sort control: click a position to rank teams by it,
          click it again (or "All positions") to go back to total points. -->
-    <p class="label">Sort teams by position:</p>
+    <p class="label">Sort teams:</p>
     <div class="legend" role="group" aria-label="Sort teams by position">
         <button
             type="button"
