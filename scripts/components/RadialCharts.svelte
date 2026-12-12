@@ -24,6 +24,7 @@
         team: d.team,
         pos: d.pos,
         points: +d.points,
+        avgStarters: +d.avg_starters, // average starters at this position per gameweek
     }));
 
     // 2. Split them by team: [['Benford FC', [rows...]], ['Cheasle FC', [rows...]], ...]
@@ -47,6 +48,19 @@
     function scrollToTop() {
         const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    }
+
+    // Average formation, written defenders-midfielders-forwards (keeper left out), e.g. "4.8-2.9-2.3"
+    function formation(rows) {
+        return ['D', 'M', 'F']
+            .map((pos) => (rows.find((r) => r.pos === pos)?.avgStarters ?? 0).toFixed(1))
+            .join('-');
+    }
+
+    // A position's share of the team's total points, as a whole-number percent
+    function share(rows, key) {
+        const total = sum(rows, (r) => r.points);
+        return total ? Math.round((teamScore(rows, key) / total) * 100) : 0;
     }
 
     function teamScore(rows, key) {
@@ -105,8 +119,9 @@
                 <span
                     class="score"
                     style="border-bottom-color: {sortBy === 'total' ? 'transparent' : colors[sortBy]}"
-                >{Math.round(teamScore(rows, sortBy)).toLocaleString()}</span>
+                >{Math.round(teamScore(rows, sortBy)).toLocaleString()}{#if sortBy !== 'total'} · {share(rows, sortBy)}%{/if}</span>
             </h3>
+            <p class="formation">Avg. formation {formation(rows)}</p>
             <div class="chart-inner">
                 <!-- 4. Each team's own rows go in as `data` -->
                 <LayerCake data={rows}>

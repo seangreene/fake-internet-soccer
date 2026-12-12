@@ -4,202 +4,242 @@
     {
       "team": "Benford FC",
       "pos": "G",
-      "points": 195.0
+      "points": 195.0,
+      "avg_starters": 1.0
     },
     {
       "team": "Benford FC",
       "pos": "D",
-      "points": 674.0
+      "points": 674.0,
+      "avg_starters": 3.71
     },
     {
       "team": "Benford FC",
       "pos": "M",
-      "points": 680.5
+      "points": 680.5,
+      "avg_starters": 3.57
     },
     {
       "team": "Benford FC",
       "pos": "F",
-      "points": 437.0
+      "points": 437.0,
+      "avg_starters": 2.71
     },
     {
       "team": "Cheasle FC",
       "pos": "G",
-      "points": 142.5
+      "points": 142.5,
+      "avg_starters": 1.0
     },
     {
       "team": "Cheasle FC",
       "pos": "D",
-      "points": 842.5
+      "points": 842.5,
+      "avg_starters": 4.64
     },
     {
       "team": "Cheasle FC",
       "pos": "M",
-      "points": 687.0
+      "points": 687.0,
+      "avg_starters": 3.5
     },
     {
       "team": "Cheasle FC",
       "pos": "F",
-      "points": 205.5
+      "points": 205.5,
+      "avg_starters": 1.86
     },
     {
       "team": "Mattchester United",
       "pos": "G",
-      "points": 195.5
+      "points": 195.5,
+      "avg_starters": 1.0
     },
     {
       "team": "Mattchester United",
       "pos": "D",
-      "points": 1024.0
+      "points": 1024.0,
+      "avg_starters": 4.79
     },
     {
       "team": "Mattchester United",
       "pos": "M",
-      "points": 561.5
+      "points": 561.5,
+      "avg_starters": 2.93
     },
     {
       "team": "Mattchester United",
       "pos": "F",
-      "points": 401.0
+      "points": 401.0,
+      "avg_starters": 2.29
     },
     {
       "team": "Newcastle UN-HINGED",
       "pos": "G",
-      "points": 163.0
+      "points": 163.0,
+      "avg_starters": 1.0
     },
     {
       "team": "Newcastle UN-HINGED",
       "pos": "D",
-      "points": 576.5
+      "points": 576.5,
+      "avg_starters": 3.64
     },
     {
       "team": "Newcastle UN-HINGED",
       "pos": "M",
-      "points": 867.0
+      "points": 867.0,
+      "avg_starters": 4.36
     },
     {
       "team": "Newcastle UN-HINGED",
       "pos": "F",
-      "points": 357.5
+      "points": 357.5,
+      "avg_starters": 2.0
     },
     {
       "team": "NikkiPSG FC",
       "pos": "G",
-      "points": 201.5
+      "points": 201.5,
+      "avg_starters": 1.0
     },
     {
       "team": "NikkiPSG FC",
       "pos": "D",
-      "points": 963.5
+      "points": 963.5,
+      "avg_starters": 4.5
     },
     {
       "team": "NikkiPSG FC",
       "pos": "M",
-      "points": 455.5
+      "points": 455.5,
+      "avg_starters": 3.29
     },
     {
       "team": "NikkiPSG FC",
       "pos": "F",
-      "points": 359.5
+      "points": 359.5,
+      "avg_starters": 2.21
     },
     {
       "team": "Schadenasty's (Rafa)",
       "pos": "G",
-      "points": 162.5
+      "points": 162.5,
+      "avg_starters": 1.0
     },
     {
       "team": "Schadenasty's (Rafa)",
       "pos": "D",
-      "points": 623.0
+      "points": 623.0,
+      "avg_starters": 3.79
     },
     {
       "team": "Schadenasty's (Rafa)",
       "pos": "M",
-      "points": 586.5
+      "points": 586.5,
+      "avg_starters": 4.14
     },
     {
       "team": "Schadenasty's (Rafa)",
       "pos": "F",
-      "points": 288.5
+      "points": 288.5,
+      "avg_starters": 2.07
     },
     {
       "team": "Seanhampton FC",
       "pos": "G",
-      "points": 182.0
+      "points": 182.0,
+      "avg_starters": 1.0
     },
     {
       "team": "Seanhampton FC",
       "pos": "D",
-      "points": 622.5
+      "points": 622.5,
+      "avg_starters": 3.71
     },
     {
       "team": "Seanhampton FC",
       "pos": "M",
-      "points": 740.5
+      "points": 740.5,
+      "avg_starters": 4.43
     },
     {
       "team": "Seanhampton FC",
       "pos": "F",
-      "points": 273.0
+      "points": 273.0,
+      "avg_starters": 1.86
     },
     {
       "team": "Thottenham Hotsluts",
       "pos": "G",
-      "points": 154.0
+      "points": 154.0,
+      "avg_starters": 1.0
     },
     {
       "team": "Thottenham Hotsluts",
       "pos": "D",
-      "points": 533.0
+      "points": 533.0,
+      "avg_starters": 3.5
     },
     {
       "team": "Thottenham Hotsluts",
       "pos": "M",
-      "points": 593.0
+      "points": 593.0,
+      "avg_starters": 4.07
     },
     {
       "team": "Thottenham Hotsluts",
       "pos": "F",
-      "points": 441.0
+      "points": 441.0,
+      "avg_starters": 2.43
     },
     {
       "team": "West Thom United",
       "pos": "G",
-      "points": 231.0
+      "points": 231.0,
+      "avg_starters": 1.0
     },
     {
       "team": "West Thom United",
       "pos": "D",
-      "points": 811.0
+      "points": 811.0,
+      "avg_starters": 4.29
     },
     {
       "team": "West Thom United",
       "pos": "M",
-      "points": 870.5
+      "points": 870.5,
+      "avg_starters": 4.07
     },
     {
       "team": "West Thom United",
       "pos": "F",
-      "points": 306.5
+      "points": 306.5,
+      "avg_starters": 1.64
     },
     {
       "team": "ZacBurn Rovers FC",
       "pos": "G",
-      "points": 150.0
+      "points": 150.0,
+      "avg_starters": 1.0
     },
     {
       "team": "ZacBurn Rovers FC",
       "pos": "D",
-      "points": 730.0
+      "points": 730.0,
+      "avg_starters": 4.43
     },
     {
       "team": "ZacBurn Rovers FC",
       "pos": "M",
-      "points": 639.5
+      "points": 639.5,
+      "avg_starters": 3.64
     },
     {
       "team": "ZacBurn Rovers FC",
       "pos": "F",
-      "points": 261.0
+      "points": 261.0,
+      "avg_starters": 1.93
     }
   ]
 }

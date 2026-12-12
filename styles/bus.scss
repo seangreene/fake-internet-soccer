@@ -47,6 +47,15 @@
     color: #3a3a3a;
   }
 
+  // "Avg. formation 4.8-2.9-2.3" under each team's name
+  .formation {
+    margin: 0 0 0.25rem;
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: #5a5a5a;
+    font-variant-numeric: tabular-nums;
+  }
+
   .chart-inner {
     width: 100%;
     aspect-ratio: 1;
