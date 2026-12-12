@@ -6,7 +6,7 @@
   Use inside <LayerCake data={rows}> with <Svg>.
  -->
 <script>
-  import { getContext } from 'svelte';
+  import { getContext, createEventDispatcher } from 'svelte';
   import { pie, arc } from 'd3-shape';
   import { scaleSqrt } from 'd3-scale';
 
@@ -28,6 +28,10 @@
   export let highlight = null;
   /** Opacity of the faded wedges */
   export let fadedOpacity = 0.4;
+
+  // on:hover fires with { row, x, y } (x/y in chart pixels) when a wedge is pointed
+  // at, tapped or focused with the keyboard; on:hover with null when it's left.
+  const dispatch = createEventDispatcher();
 
   $: opacityOf = (cat) => (highlight && cat !== highlight ? fadedOpacity : 1);
 
@@ -51,18 +55,56 @@
     const r = rScale(s.data[value]) + 10;
     return [r * Math.cos(mid), r * Math.sin(mid)];
   };
+
+  // pointer position inside the chart, from a mouse or touch event on a wedge
+  function pointerPos(e) {
+    const box = e.currentTarget.ownerSVGElement.getBoundingClientRect();
+    return { x: e.clientX - box.left, y: e.clientY - box.top };
+  }
+
+  // the middle of a wedge, in chart pixels (for keyboard focus, which has no pointer)
+  function wedgeCenter(s) {
+    const [cx, cy] = wedge.centroid(s);
+    return { x: $width / 2 + cx, y: $height / 2 + cy };
+  }
+
+  // the wedge being pointed at or focused; outlined on top of the others
+  let active = null;
+
+  function show(s, pos) {
+    active = s;
+    dispatch('hover', { row: s.data, ...pos });
+  }
+  function hide() {
+    active = null;
+    dispatch('hover', null);
+  }
 </script>
 
 <g class="radial-arcs" transform="translate({$width / 2}, {$height / 2})">
   {#each slices as s}
     <path
+      class="wedge"
       d={wedge(s)}
       fill={colors[s.data[category]] || '#ccc'}
       fill-opacity={opacityOf(s.data[category])}
       stroke="#fff"
       stroke-width="1"
+      tabindex="0"
+      role="button"
+      aria-label="{s.data[category]}: {Math.round(s.data[value])} points"
+      on:mousemove={(e) => show(s, pointerPos(e))}
+      on:click={(e) => show(s, pointerPos(e))}
+      on:mouseleave={hide}
+      on:focus={() => show(s, wedgeCenter(s))}
+      on:keydown={(e) => (e.key === 'Enter' || e.key === ' ') && show(s, wedgeCenter(s))}
+      on:blur={hide}
     />
   {/each}
+  <!-- SVG draws in document order, so the outline comes after every wedge to sit on top -->
+  {#if active}
+    <path class="wedge-outline" d={wedge(active)} />
+  {/if}
   {#each slices as s}
     {@const [lx, ly] = labelPos(s)}
     {#if s.data[value] > 0}

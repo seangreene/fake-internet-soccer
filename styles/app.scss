@@ -9,6 +9,7 @@
 // Each pairs with a Svelte component in scripts/components/
 @use './components/legend';
 @use './components/radial-arcs';
+@use './components/tooltip';
 
 @use 'emoji.scss';
 

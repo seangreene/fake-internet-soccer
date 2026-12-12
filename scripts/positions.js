@@ -12,7 +12,10 @@ async function main() {
 
   const chartContainer = document.getElementById('radar-charts');
 
-  // { latest_gw, points: [{ team, pos, points }, ...] }
-  renderSvelteComponent(RadialChart, chartContainer, { data: data.points });
+  // { latest_gw, points: [{ team, pos, points, avg_starters }, ...] }
+  renderSvelteComponent(RadialChart, chartContainer, {
+    data: data.points,
+    latestGw: data.latest_gw, // for points per start in the tooltips
+  });
 }
 main().catch(console.error);

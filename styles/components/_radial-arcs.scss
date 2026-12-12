@@ -7,6 +7,20 @@
     transition: fill-opacity 0.3s, opacity 0.3s;
   }
 
+  .wedge {
+    cursor: pointer;
+    outline: none; // keyboard focus is shown by .wedge-outline instead
+  }
+
+  // outline of the wedge being pointed at or focused, drawn after all the
+  // wedges (see RadialArcs.svelte) so neighbouring wedges can't cover it
+  .wedge-outline {
+    fill: none;
+    stroke: #000;
+    stroke-width: 2px;
+    pointer-events: none; // let the pointer through to the wedge underneath
+  }
+
   // value labels just past the end of each wedge
   text {
     font-size: 11px;

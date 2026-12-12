@@ -1,5 +1,6 @@
 _workspace/old
-Claude outputs/\
+Claude outputs/*
+
 # Logs
 logs
 *.log

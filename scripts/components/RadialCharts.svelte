@@ -1,23 +1,19 @@
 <script>
-    import { LayerCake, Svg } from 'layercake';
+    import { LayerCake, Svg, Html } from 'layercake';
     import { groups, max, sum } from 'd3-array';
     import { flip } from 'svelte/animate';
     
     import RadialArcs from './RadialArcs.svelte';
     import Legend from './Legend.svelte';
+    import Tooltip from './Tooltip.svelte';
+    import { positions, colors, positionNames } from '../utils/positions.js';
 
     export let data;
+    /** Gameweeks the data covers (points_by_position.json's latest_gw), for points per start */
+    export let latestGw;
 
-    const positions = ['G', 'D', 'M', 'F'];
-    // placeholder colors, one per position
-    const colors = { G: '#61CD85', D: '#CCB760', M: '#DB9290', F: '#9093DB' };
-
-    const positionDict = {
-        G: 'Goalkeeper',
-        D: 'Defenders',
-        M: 'Midfielders',
-        F: 'Forwards'
-    }
+    // positions, their colors and names: scripts/utils/positions.js
+    const positionDict = positionNames;
 
     // 1. Clean up the rows (one row per team + position)
     $: chartData = data.map((d) => ({
@@ -42,7 +38,7 @@
     function setSort(key) {
         if (key === sortBy) return;
         sortBy = key;
-        scrollToTop();
+        // scrollToTop();
     }
 
     function scrollToTop() {
@@ -95,6 +91,16 @@
 
     // 3. One shared max, so wedges are comparable across teams
     $: maxPoints = max(chartData, (d) => d.points);
+
+ 
+    // Tooltip: the wedge being pointed at, tapped or focused, and where.
+    // Only one at a time across all the charts: { row, x, y } or null.
+    let tip = null;
+
+    // average points each start at this position scored
+    function perStart(row) {
+        return row.avgStarters ? row.points / (row.avgStarters * latestGw) : 0;
+    }
 </script>
 
 <div class="legend-sticky">
@@ -119,7 +125,7 @@
                 <span
                     class="score"
                     style="border-bottom-color: {sortBy === 'total' ? 'transparent' : colors[sortBy]}"
-                >{Math.round(teamScore(rows, sortBy)).toLocaleString()}{#if sortBy !== 'total'} · {share(rows, sortBy)}%{/if}</span>
+                >{Math.round(teamScore(rows, sortBy)).toLocaleString()}{#if sortBy !== 'total'}&nbsp;<span class="share">{share(rows, sortBy)}%</span>{/if}</span>
             </h3>
             <p class="formation">Avg. formation {formation(rows)}</p>
             <div class="chart-inner">
@@ -132,8 +138,20 @@
                             maxValue={maxPoints}
                             {colors}
                             highlight={sortBy === 'total' ? null : sortBy}
+                            on:hover={(e) => (tip = e.detail)}
                         />
                     </Svg>
+
+                    <Html pointerEvents={false}>
+                        {#if tip && tip.row.team === team}
+                            <Tooltip x={tip.x} y={tip.y}>
+                                <strong>{positionDict[tip.row.pos]}</strong><br />
+                                {tip.row.points.toLocaleString()} FPts · {share(rows, tip.row.pos)}% of total<br />
+                                {parseFloat(tip.row.avgStarters.toFixed(1))} starters per week<br />
+                                {parseFloat(perStart(tip.row).toFixed(1))} FPts per start
+                            </Tooltip>
+                        {/if}
+                    </Html>                    
                 </LayerCake>
             </div>
         </div>
