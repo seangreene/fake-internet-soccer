@@ -109,7 +109,7 @@
                 <span
                     class="score"
                     style="border-bottom-color: {sortBy === 'total' ? 'transparent' : colors[sortBy]}"
-                >{Math.round(teamScore(rows, sortBy)).toLocaleString()}</span>
+                >{Math.round(teamScore(rows, sortBy)).toLocaleString()} FPts</span>
             </h3>
             <div class="chart-inner">
                 <!-- 4. Each team's own rows go in as `data` -->
