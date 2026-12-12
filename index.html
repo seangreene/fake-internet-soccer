@@ -44,18 +44,19 @@
         <div id="bump-chart" class="datawrapper-embed"></div>
       </div>
       <div class="spacer"></div>
+      <!-- current form: only shown for the newest season -->
+      <div class="chart narrow">
+        <h2>Form</h2>
+        {% if form.first_gw %}<p class="description">Gameweeks {{ form.first_gw }}–{{ form.last_gw }}</p>{% endif %}
+        <div id="form-chart" class="datawrapper-embed"></div>
+      </div>
+      <div class="spacer"></div>
       <div class="chart narrow">
         <h2>Head-to-head</h2>
         <div id="h2h-chart" class="datawrapper-embed"></div>
       </div>
       <div class="spacer"></div>
       <div class="chart narrow">
-        <h2>Form</h2>
-        {% if form.first_gw %}<p class="description">Gameweeks {{ form.first_gw }}–{{ form.last_gw }}</p>{% endif %}
-        <div id="form-chart" class="datawrapper-embed"></div>
-        
-        <div class="spacer"></div>
-
         <h2>Thumpings</h2>
         <div id="thumpings-chart" class="datawrapper-embed"></div>
       </div>
@@ -72,7 +73,6 @@
 
 {{charts|jsonScript('chartsMetadata')}}
 {{form|jsonScript('formMetadata')}}
-{{thumpings|jsonScript('thumpingsMetadata')}}
 {{(datawrapper_versions or {})|jsonScript('datawrapperVersions')}}
 
 {% endblock %}

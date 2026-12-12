@@ -73,8 +73,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          # everything the notebooks write: chart versions (charts.json, form.json,
-          # thumpings.json), the bus page data and the CSVs
+          # everything the notebooks write: chart versions (charts.json, form.json),
+          # the bus page data and the CSVs
           git add _data _workspace/data/output
           if git diff --cached --quiet; then
             echo "No data changes to commit."

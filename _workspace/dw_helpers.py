@@ -78,23 +78,33 @@ def fix_title(chart_id, season, template_season):
         print(f'Retitled {chart_id}: {old_title!r} -> {new_title!r}')
 
 
-def ensure_season_charts(season, template_season):
-    """Make sure `season` has standings + h2h charts in charts.json.
+# Charts each season has its own copy of (keys in _data/charts.json)
+CHART_KINDS = ('standings', 'h2h', 'thumpings')
 
-    Missing charts are created by copying the template season's charts in
-    Datawrapper. Both chart types are created together so the site never
-    sees a season with only one of them.
+
+def ensure_season_charts(season, template_season):
+    """Make sure `season` has every per-season chart (CHART_KINDS) in charts.json.
+
+    Missing charts are created by copying the template season's chart in
+    Datawrapper, or, if the template season doesn't have that kind (e.g. when
+    backfilling thumpings for old seasons), the newest season that does.
+    A kind set to null in charts.json is switched off for that season and skipped.
     """
     season, template_season = str(season), str(template_season)
     charts = load_charts()
     entry = charts.get(season, {})
 
-    for kind in ('standings', 'h2h'):
+    for kind in CHART_KINDS:
+        if kind in entry and entry[kind] is None:
+            continue  # switched off for this season ("thumpings": null in charts.json)
         if entry.get(kind, {}).get('chart_id'):
             # already exists; still tidy the title in case an earlier run left "(Copy)"
             fix_title(entry[kind]['chart_id'], season, template_season)
             continue
-        src_id = charts[template_season][kind]['chart_id']
+        src_season = template_season if charts.get(template_season, {}).get(kind) else max(
+            (s for s in charts if charts[s].get(kind)), key=int
+        )
+        src_id = charts[src_season][kind]['chart_id']
         r = requests.post(f'{BASE_URL}/{src_id}/copy', headers=headers())
         check(r)
         new_id = r.json()['id']
@@ -102,7 +112,7 @@ def ensure_season_charts(season, template_season):
         entry[kind] = {'chart_id': new_id, 'version': 0}
         charts[season] = entry
         save_charts(charts)  # save right away so a later error can't cause duplicate copies
-        fix_title(new_id, season, template_season)
+        fix_title(new_id, season, src_season)
 
     charts[season] = entry
     save_charts(charts)

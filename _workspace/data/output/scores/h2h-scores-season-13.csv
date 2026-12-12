@@ -1,0 +1,181 @@
+gw,home_team,home_score,away_team,away_score
+1,Benford FC,87.75,Seanhampton FC,131.5
+1,Chicken ASzobo,123.5,Cheasle FC,87.5
+1,RATABE,125.75,HappyHaalandays,128.0
+1,The ThiaGOAT,163.75,Zenright,159.0
+1,Thottenham Hotsluts,168.0,Cursed BrunOnana,194.5
+2,Cursed BrunOnana,129.25,Chicken ASzobo,176.75
+2,HappyHaalandays,113.25,Thottenham Hotsluts,115.0
+2,Seanhampton FC,127.0,Cheasle FC,101.5
+2,The ThiaGOAT,158.25,RATABE,113.25
+2,Zenright,105.25,Benford FC,128.5
+3,Benford FC,148.75,RATABE,132.5
+3,Cheasle FC,142.5,Zenright,142.25
+3,Chicken ASzobo,115.75,Seanhampton FC,157.25
+3,Cursed BrunOnana,124.5,HappyHaalandays,179.25
+3,Thottenham Hotsluts,156.5,The ThiaGOAT,129.0
+4,Benford FC,123.0,Thottenham Hotsluts,159.0
+4,HappyHaalandays,109.25,Chicken ASzobo,192.0
+4,RATABE,122.0,Cheasle FC,133.5
+4,The ThiaGOAT,152.5,Cursed BrunOnana,113.0
+4,Zenright,114.75,Seanhampton FC,149.5
+5,Cheasle FC,107.0,Thottenham Hotsluts,136.0
+5,Chicken ASzobo,122.5,Zenright,116.25
+5,Cursed BrunOnana,109.5,Benford FC,85.75
+5,HappyHaalandays,123.25,The ThiaGOAT,112.25
+5,Seanhampton FC,176.0,RATABE,98.75
+6,Benford FC,111.25,HappyHaalandays,133.75
+6,Cheasle FC,88.5,Cursed BrunOnana,154.75
+6,RATABE,118.75,Zenright,123.0
+6,The ThiaGOAT,216.0,Chicken ASzobo,185.75
+6,Thottenham Hotsluts,124.25,Seanhampton FC,133.5
+7,Chicken ASzobo,185.5,RATABE,155.75
+7,HappyHaalandays,104.75,Cheasle FC,186.0
+7,Seanhampton FC,155.75,Cursed BrunOnana,219.5
+7,The ThiaGOAT,164.5,Benford FC,130.0
+7,Zenright,116.0,Thottenham Hotsluts,105.25
+8,Benford FC,124.75,Chicken ASzobo,159.5
+8,Cheasle FC,114.5,The ThiaGOAT,88.0
+8,Cursed BrunOnana,105.25,Zenright,146.75
+8,Seanhampton FC,164.25,HappyHaalandays,129.0
+8,Thottenham Hotsluts,100.25,RATABE,129.75
+9,Benford FC,68.25,Cheasle FC,110.75
+9,Chicken ASzobo,152.25,Thottenham Hotsluts,144.75
+9,RATABE,131.0,Cursed BrunOnana,175.75
+9,The ThiaGOAT,110.5,Seanhampton FC,148.0
+9,Zenright,127.5,HappyHaalandays,99.5
+10,Cheasle FC,108.25,Chicken ASzobo,165.25
+10,Cursed BrunOnana,135.0,Thottenham Hotsluts,137.0
+10,HappyHaalandays,124.25,RATABE,122.5
+10,Seanhampton FC,135.75,Benford FC,145.75
+10,Zenright,151.0,The ThiaGOAT,140.0
+11,Benford FC,82.75,Zenright,101.0
+11,Cheasle FC,131.25,Seanhampton FC,96.5
+11,Chicken ASzobo,142.0,Cursed BrunOnana,144.0
+11,RATABE,140.0,The ThiaGOAT,77.0
+11,Thottenham Hotsluts,93.0,HappyHaalandays,156.5
+12,HappyHaalandays,140.75,Cursed BrunOnana,213.5
+12,RATABE,134.0,Benford FC,98.75
+12,Seanhampton FC,122.25,Chicken ASzobo,103.75
+12,The ThiaGOAT,97.75,Thottenham Hotsluts,96.0
+12,Zenright,166.75,Cheasle FC,162.25
+13,Cheasle FC,99.75,RATABE,116.25
+13,Chicken ASzobo,170.75,HappyHaalandays,132.0
+13,Cursed BrunOnana,100.0,The ThiaGOAT,100.5
+13,Seanhampton FC,141.5,Zenright,181.5
+13,Thottenham Hotsluts,132.0,Benford FC,115.0
+14,Benford FC,98.5,Cursed BrunOnana,135.25
+14,RATABE,113.75,Seanhampton FC,143.0
+14,The ThiaGOAT,127.0,HappyHaalandays,146.0
+14,Thottenham Hotsluts,113.75,Cheasle FC,164.25
+14,Zenright,135.25,Chicken ASzobo,170.25
+15,Chicken ASzobo,141.0,The ThiaGOAT,152.25
+15,Cursed BrunOnana,199.75,Cheasle FC,149.25
+15,HappyHaalandays,145.25,Benford FC,145.75
+15,Seanhampton FC,109.25,Thottenham Hotsluts,135.0
+15,Zenright,80.25,RATABE,143.5
+16,Benford FC,123.5,The ThiaGOAT,88.25
+16,Cheasle FC,132.25,HappyHaalandays,146.25
+16,Cursed BrunOnana,157.5,Seanhampton FC,127.25
+16,RATABE,95.75,Chicken ASzobo,137.5
+16,Thottenham Hotsluts,122.25,Zenright,121.25
+17,Chicken ASzobo,158.0,Benford FC,143.0
+17,HappyHaalandays,217.5,Seanhampton FC,141.5
+17,RATABE,106.5,Thottenham Hotsluts,90.0
+17,The ThiaGOAT,129.25,Cheasle FC,147.75
+17,Zenright,105.0,Cursed BrunOnana,162.0
+18,Cheasle FC,101.5,Benford FC,127.25
+18,Cursed BrunOnana,134.75,RATABE,93.25
+18,HappyHaalandays,115.5,Zenright,79.25
+18,Seanhampton FC,122.0,The ThiaGOAT,59.5
+18,Thottenham Hotsluts,124.25,Chicken ASzobo,187.25
+19,Benford FC,119.5,Seanhampton FC,104.75
+19,Chicken ASzobo,150.25,Cheasle FC,153.0
+19,RATABE,72.0,HappyHaalandays,143.0
+19,The ThiaGOAT,81.75,Zenright,111.25
+19,Thottenham Hotsluts,134.75,Cursed BrunOnana,158.25
+20,Cursed BrunOnana,113.5,Chicken ASzobo,149.75
+20,HappyHaalandays,125.0,Thottenham Hotsluts,181.75
+20,Seanhampton FC,149.75,Cheasle FC,137.75
+20,The ThiaGOAT,126.25,RATABE,130.5
+20,Zenright,123.5,Benford FC,113.25
+21,Benford FC,128.25,RATABE,130.25
+21,Cheasle FC,178.75,Zenright,141.0
+21,Chicken ASzobo,136.25,Seanhampton FC,168.25
+21,Cursed BrunOnana,139.75,HappyHaalandays,156.75
+21,Thottenham Hotsluts,172.75,The ThiaGOAT,145.5
+22,Benford FC,156.25,Thottenham Hotsluts,157.75
+22,HappyHaalandays,118.25,Chicken ASzobo,178.0
+22,RATABE,100.0,Cheasle FC,136.75
+22,The ThiaGOAT,154.75,Cursed BrunOnana,152.25
+22,Zenright,112.25,Seanhampton FC,145.75
+23,Cheasle FC,146.25,Thottenham Hotsluts,162.0
+23,Chicken ASzobo,148.25,Zenright,160.75
+23,Cursed BrunOnana,117.25,Benford FC,121.5
+23,HappyHaalandays,109.0,The ThiaGOAT,155.75
+23,Seanhampton FC,112.5,RATABE,141.25
+24,Benford FC,138.0,HappyHaalandays,156.0
+24,Cheasle FC,166.0,Cursed BrunOnana,205.75
+24,RATABE,105.75,Zenright,123.75
+24,The ThiaGOAT,156.25,Chicken ASzobo,147.75
+24,Thottenham Hotsluts,142.0,Seanhampton FC,118.75
+25,Chicken ASzobo,122.5,RATABE,157.75
+25,HappyHaalandays,187.75,Cheasle FC,194.25
+25,Seanhampton FC,238.5,Cursed BrunOnana,215.0
+25,The ThiaGOAT,170.0,Benford FC,113.75
+25,Zenright,218.75,Thottenham Hotsluts,183.25
+26,Benford FC,74.75,Chicken ASzobo,127.5
+26,Cheasle FC,119.25,The ThiaGOAT,90.25
+26,Cursed BrunOnana,128.75,Zenright,110.75
+26,Seanhampton FC,93.5,HappyHaalandays,210.25
+26,Thottenham Hotsluts,152.25,RATABE,148.0
+27,Benford FC,113.5,Cheasle FC,169.0
+27,Chicken ASzobo,129.25,Thottenham Hotsluts,169.5
+27,RATABE,162.0,Cursed BrunOnana,165.75
+27,The ThiaGOAT,146.75,Seanhampton FC,122.75
+27,Zenright,148.0,HappyHaalandays,197.25
+28,Cheasle FC,218.5,Chicken ASzobo,190.0
+28,Cursed BrunOnana,224.5,Thottenham Hotsluts,129.5
+28,HappyHaalandays,116.75,RATABE,141.75
+28,Seanhampton FC,124.0,Benford FC,152.25
+28,Zenright,102.75,The ThiaGOAT,136.75
+29,Benford FC,40.25,Zenright,62.0
+29,Cheasle FC,130.5,Seanhampton FC,93.75
+29,Chicken ASzobo,76.5,Cursed BrunOnana,29.5
+29,RATABE,96.0,The ThiaGOAT,46.75
+29,Thottenham Hotsluts,103.25,HappyHaalandays,42.75
+30,HappyHaalandays,141.25,Cursed BrunOnana,126.75
+30,RATABE,103.5,Benford FC,96.25
+30,Seanhampton FC,131.25,Chicken ASzobo,172.0
+30,The ThiaGOAT,113.5,Thottenham Hotsluts,99.75
+30,Zenright,152.25,Cheasle FC,183.25
+31,Cheasle FC,173.75,RATABE,127.25
+31,Chicken ASzobo,125.25,HappyHaalandays,125.75
+31,Cursed BrunOnana,145.0,The ThiaGOAT,110.0
+31,Seanhampton FC,124.0,Zenright,139.0
+31,Thottenham Hotsluts,98.75,Benford FC,103.25
+32,Benford FC,128.0,Cursed BrunOnana,117.0
+32,RATABE,122.5,Seanhampton FC,139.5
+32,The ThiaGOAT,130.75,HappyHaalandays,151.5
+32,Thottenham Hotsluts,154.75,Cheasle FC,122.0
+32,Zenright,100.25,Chicken ASzobo,90.0
+33,Chicken ASzobo,164.5,The ThiaGOAT,134.5
+33,Cursed BrunOnana,161.5,Cheasle FC,172.25
+33,HappyHaalandays,153.75,Benford FC,80.25
+33,Seanhampton FC,147.25,Thottenham Hotsluts,147.25
+33,Zenright,99.0,RATABE,128.5
+34,Benford FC,205.25,The ThiaGOAT,166.0
+34,Cheasle FC,281.0,HappyHaalandays,226.25
+34,Cursed BrunOnana,329.0,Seanhampton FC,195.75
+34,RATABE,175.5,Chicken ASzobo,249.75
+34,Thottenham Hotsluts,104.75,Zenright,190.75
+35,Chicken ASzobo,166.75,Benford FC,135.0
+35,HappyHaalandays,174.0,Seanhampton FC,149.75
+35,RATABE,139.5,Thottenham Hotsluts,106.0
+35,The ThiaGOAT,146.0,Cheasle FC,242.5
+35,Zenright,83.0,Cursed BrunOnana,147.0
+36,Cheasle FC,248.75,Benford FC,167.5
+36,Cursed BrunOnana,178.25,RATABE,152.5
+36,HappyHaalandays,160.25,Zenright,163.0
+36,Seanhampton FC,163.0,The ThiaGOAT,126.25
+36,Thottenham Hotsluts,100.25,Chicken ASzobo,160.75

@@ -6,8 +6,9 @@
     },
     "h2h": {
       "chart_id": "uO64h",
-      "version": 8
-    }
+      "version": 10
+    },
+    "thumpings": null
   },
   "13": {
     "standings": {
@@ -16,6 +17,10 @@
     },
     "h2h": {
       "chart_id": "J4c3d",
+      "version": 3
+    },
+    "thumpings": {
+      "chart_id": "LoY5b",
       "version": 1
     }
   },
@@ -26,6 +31,10 @@
     },
     "h2h": {
       "chart_id": "xJAdB",
+      "version": 3
+    },
+    "thumpings": {
+      "chart_id": "Rli8f",
       "version": 1
     }
   },
@@ -36,7 +45,11 @@
     },
     "h2h": {
       "chart_id": "4Qpyc",
-      "version": 19
+      "version": 21
+    },
+    "thumpings": {
+      "chart_id": "sZwOq",
+      "version": 1
     }
   },
   "16": {
@@ -47,6 +60,10 @@
     "h2h": {
       "chart_id": "FoX4v",
       "version": 28
+    },
+    "thumpings": {
+      "chart_id": "m3QuG",
+      "version": 8
     }
   }
 }

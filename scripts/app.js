@@ -1,7 +1,6 @@
 import { renderDatawrapper } from './components/datawrapper';
 
 async function main() {
-
   const chartsMetadata = document.getElementById('chartsMetadata');
   const chartsMetadataParsed = JSON.parse(chartsMetadata.textContent);
 
@@ -10,79 +9,55 @@ async function main() {
   const versionsEl = document.getElementById('datawrapperVersions');
   const latestVersions = versionsEl ? JSON.parse(versionsEl.textContent) : {};
 
-  const latestSeason = Math.max(
-    ...Object.keys(chartsMetadataParsed).map(Number)
-  );
+  const latestSeason = Math.max(...Object.keys(chartsMetadataParsed).map(Number));
+
+  // [chartId, version] for one of a season's charts, or null if that season doesn't have it
+  function getChartInfo(season, type) {
+    const chart = chartsMetadataParsed[season]?.[type];
+    if (!chart) return null;
+    return [chart.chart_id, latestVersions[chart.chart_id] || chart.version];
+  }
+
+  // Show or hide a chart's whole section: its .chart wrapper and the spacer above it
+  function setSectionVisible(container, visible) {
+    const section = container.closest('.chart');
+    section.hidden = !visible;
+    if (section.previousElementSibling?.classList.contains('spacer')) {
+      section.previousElementSibling.hidden = !visible;
+    }
+  }
+
+  // Charts that switch with the season dropdown (keys in _data/charts.json)
+  const seasonCharts = {
+    standings: document.getElementById('bump-chart'), // "Race to the bottom"
+    h2h: document.getElementById('h2h-chart'),
+    thumpings: document.getElementById('thumpings-chart'),
+  };
+
+  function renderSeason(season) {
+    for (const [type, container] of Object.entries(seasonCharts)) {
+      const info = getChartInfo(season, type);
+      // e.g. a past season whose thumpings haven't been backfilled yet
+      setSectionVisible(container, !!info);
+      if (info) renderDatawrapper(container, ...info);
+    }
+    // the form table is only for the current season
+    setSectionVisible(formChartContainer, !!formChart && Number(season) === latestSeason);
+  }
+
+  // Form table: one Datawrapper chart the scores notebook overwrites every run (_data/form.json)
+  const formChartContainer = document.getElementById('form-chart');
+  const formEl = document.getElementById('formMetadata');
+  const formMeta = formEl ? JSON.parse(formEl.textContent) : null;
+  const formVersion = formMeta && (latestVersions[formMeta.chart_id] || formMeta.version);
+  const formChart = formVersion ? [formMeta.chart_id, formVersion] : null;
+  if (formChart) renderDatawrapper(formChartContainer, ...formChart);
+
+  // first load: the newest season
+  renderSeason(latestSeason);
 
   // season selector dropdown
   const select = document.getElementById('season-select');
-
-  function getChartInfo(s, type) {
-    let chartId = chartsMetadataParsed[s][type]['chart_id'];
-    let version = latestVersions[chartId] || chartsMetadataParsed[s][type]['version'];
-    return [chartId, version];
-  }
-
-  let [bumpChartId, bumpChartVersion] = getChartInfo(latestSeason, 'standings');
-  let [h2hChartId, h2hpChartVersion] = getChartInfo(latestSeason, 'h2h');
-
-  // Dropdown change event
-  select.addEventListener('change', function () {
-    let selectedSeason = select.value;
-
-    // re-render bump chart
-    let updatedBumpChartInfo = getChartInfo(selectedSeason, 'standings');
-    renderDatawrapper(
-      bumpChartContainer,
-      updatedBumpChartInfo[0],
-      updatedBumpChartInfo[1]
-    );
-
-    // re-render h2h chart
-    let updatedH2hChartInfo = getChartInfo(selectedSeason, 'h2h');
-    renderDatawrapper(
-      h2hChartContainer,
-      updatedH2hChartInfo[0],
-      updatedH2hChartInfo[1]
-    );
-
-    // form is only for the current season
-    setFormVisible(Number(selectedSeason) === latestSeason);
-  });
-
-  // render bump chart ("Race to the bottom")
-  let bumpChartContainer = document.getElementById('bump-chart');
-  renderDatawrapper(bumpChartContainer, bumpChartId, bumpChartVersion);
-
-  // render h2h chart
-  let h2hChartContainer = document.getElementById('h2h-chart');
-  renderDatawrapper(h2hChartContainer, h2hChartId, h2hpChartVersion);
-
-  // Current-season section: form table + thumpings. Each is one Datawrapper chart that
-  // the scores notebook overwrites every run (_data/form.json, _data/thumpings.json).
-  const formChartContainer = document.getElementById('form-chart');
-  const thumpingsChartContainer = document.getElementById('thumpings-chart');
-
-  // hide the whole section: its .chart wrapper and the spacer above it
-  const formSection = formChartContainer.closest('.chart');
-  const setFormVisible = (visible) => {
-    formSection.hidden = !visible;
-    formSection.previousElementSibling.hidden = !visible;
-  };
-
-  // chart ID + newest version for a single-chart metadata block, or null
-  function getSingleChart(metadataId) {
-    const el = document.getElementById(metadataId);
-    const meta = el ? JSON.parse(el.textContent) : null;
-    const version = meta && (latestVersions[meta.chart_id] || meta.version);
-    return version ? [meta.chart_id, version] : null;
-  }
-
-  const formChart = getSingleChart('formMetadata');
-  const thumpingsChart = getSingleChart('thumpingsMetadata');
-
-  if (formChart) renderDatawrapper(formChartContainer, ...formChart);
-  if (thumpingsChart) renderDatawrapper(thumpingsChartContainer, ...thumpingsChart);
-  if (!formChart && !thumpingsChart) setFormVisible(false);
+  select.addEventListener('change', () => renderSeason(select.value));
 }
 main().catch(console.error);

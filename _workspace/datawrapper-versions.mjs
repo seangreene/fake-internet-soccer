@@ -1,5 +1,5 @@
 // Looks up the latest published version of every Datawrapper chart listed in
-// _data/charts.json, _data/form.json and _data/thumpings.json and writes them to _data/datawrapper_versions.json, which
+// _data/charts.json and _data/form.json and writes them to _data/datawrapper_versions.json, which
 // Baker exposes to templates as `datawrapper_versions`. scripts/app.js uses
 // those versions ahead of the ones in charts.json, so the page always embeds
 // the newest published chart instead of a cached older one.
@@ -20,7 +20,7 @@ import https from 'node:https';
 
 const CHARTS_PATH = '_data/charts.json';
 // single charts the notebooks overwrite each run
-const SINGLE_CHART_PATHS = ['_data/form.json', '_data/thumpings.json'];
+const SINGLE_CHART_PATHS = ['_data/form.json'];
 const OUT_PATH = '_data/datawrapper_versions.json';
 
 async function getToken() {
@@ -81,7 +81,7 @@ const ids = [
   ...new Set(
     Object.values(charts)
       .flatMap((season) => Object.values(season))
-      .map((chart) => chart.chart_id)
+      .map((chart) => chart?.chart_id) // a null chart is switched off for that season
       .concat(
         await Promise.all(
           SINGLE_CHART_PATHS.map(async (p) => JSON.parse(await readFile(p, 'utf8')).chart_id)

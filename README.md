@@ -2,7 +2,7 @@
 
 The website for the Fake Internet Soccer fantasy league, built with the LA Times' [Baker](https://github.com/datadesk/baker):
 
-- **Home** (`index.html`): a bump chart of the standings race, a head-to-head grid, a current-form table and the season's biggest thumpings, charted in Datawrapper.
+- **Home** (`index.html`): for each season, a bump chart of the standings race, a head-to-head grid and the season's biggest thumpings, plus a current-form table; all charted in Datawrapper.
 - **Park the bus** (`bus.html`): each team's points by player position, as sortable radial charts built in Svelte and Layer Cake.
 
 ## How it works
@@ -21,7 +21,7 @@ Every notebook works out the season (`SEASON`, default the newest in `_workspace
 | Notebook | Run by | From Fantrax | Writes |
 |---|---|---|---|
 | `standings.ipynb` | `make update` | standings after every gameweek | `data/output/standings/`, `data/output/datawrapper/` CSVs; bump chart; version in `_data/charts.json` |
-| `scores.ipynb` | `make update` | every head-to-head matchup | `data/output/h2h/` and `data/output/scores/` CSVs; head-to-head grid, form table and thumpings charts; versions in `_data/charts.json`, `_data/form.json` (plus the form table's gameweek range) and `_data/thumpings.json` |
+| `scores.ipynb` | `make update` | every head-to-head matchup | `data/output/h2h/` and `data/output/scores/` CSVs; head-to-head grid, form table and thumpings charts; versions in `_data/charts.json` and `_data/form.json` (plus the form table's gameweek range) |
 | `player-stats.ipynb` | `make players` | every player's stats per gameweek, and each fantasy team's roster per gameweek | `data/output/players/player-stats-season-N.csv`; `_data/points_by_position.json` for the bus page |
 
 (CSV paths are under `_workspace/`.)
@@ -77,7 +77,7 @@ The executed notebooks land in `_workspace/runs/`. Open one to see which cell fa
    - `players_season_code`, `season_start`, `season_end`: open the league's **Players** page with the time frame set to gameweeks. They're the `seasonOrProjection`, `startDate` and `endDate` values in that page's URL. (Only `make players` and the bus page need these.)
 2. Add any new or renamed teams to `_workspace/data/team-colors.json`.
 3. Update the headline in `_data/meta.aml`.
-4. Run `make update`, then `make players`. The first `make update` copies last season's Datawrapper charts, strips "(Copy)" from their titles and records the new chart IDs in `_data/charts.json`. The form table and thumpings charts are reused, not copied.
+4. Run `make update`, then `make players`. The first `make update` copies last season's Datawrapper charts, strips "(Copy)" from their titles and records the new chart IDs in `_data/charts.json`. The form table is reused, not copied.
 5. If Fantrax rejects the requests ("App Update Required"), bump `FANTRAX_VERSION` in `_workspace/fantrax_helpers.py` (see Troubleshooting).
 
 ## Team colors
@@ -102,9 +102,8 @@ The site is uploaded to the bucket root because `slug` in `meta.aml` is empty.
 
 | Path | What's in it |
 |---|---|
-| `_data/charts.json` | Datawrapper chart IDs and versions per season |
+| `_data/charts.json` | Datawrapper chart IDs and versions per season: `standings` (bump chart), `h2h`, `thumpings` |
 | `_data/form.json` | The form table's chart ID, version and gameweek range |
-| `_data/thumpings.json` | The thumpings chart's ID and version |
 | `_data/points_by_position.json` | Bus page data: `latest_gw` and each team's lineup points by position |
 | `_workspace/seasons.json` | Fantrax league ID per season |
 | `_workspace/dw_helpers.py` | Datawrapper: token, chart copying, publishing |

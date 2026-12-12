@@ -1,0 +1,181 @@
+gw,home_team,home_score,away_team,away_score
+1,Benford FC,128.5,Thottenham Hotsluts,81.0
+1,Cheasle FC,131.0,TAAco Bell,137.0
+1,New Zac on the Block,101.5,HappyHaalandays,146.0
+1,RATABE,156.0,Concept of a FPLan,140.0
+1,Seanhampton,168.5,Magpies United,171.0
+2,HappyHaalandays,115.0,Cheasle FC,193.5
+2,Magpies United,123.5,Benford FC,66.5
+2,New Zac on the Block,180.5,Seanhampton,152.5
+2,TAAco Bell,166.5,Concept of a FPLan,170.5
+2,Thottenham Hotsluts,153.5,RATABE,189.5
+3,Benford FC,121.5,New Zac on the Block,139.5
+3,Cheasle FC,150.0,Seanhampton,142.0
+3,Concept of a FPLan,106.5,HappyHaalandays,125.0
+3,RATABE,121.0,TAAco Bell,111.5
+3,Thottenham Hotsluts,118.5,Magpies United,88.5
+4,Cheasle FC,135.5,Benford FC,144.5
+4,HappyHaalandays,163.5,TAAco Bell,160.5
+4,Magpies United,170.0,RATABE,156.5
+4,New Zac on the Block,157.5,Thottenham Hotsluts,105.0
+4,Seanhampton,126.5,Concept of a FPLan,97.0
+5,Concept of a FPLan,147.0,Benford FC,155.0
+5,Magpies United,142.5,New Zac on the Block,172.5
+5,RATABE,133.0,HappyHaalandays,175.5
+5,TAAco Bell,146.5,Seanhampton,128.0
+5,Thottenham Hotsluts,150.5,Cheasle FC,163.5
+6,Benford FC,101.5,TAAco Bell,141.5
+6,Cheasle FC,162.0,Magpies United,115.0
+6,Concept of a FPLan,135.0,Thottenham Hotsluts,192.5
+6,New Zac on the Block,128.0,RATABE,124.5
+6,Seanhampton,129.0,HappyHaalandays,140.5
+7,HappyHaalandays,170.0,Benford FC,97.0
+7,Magpies United,188.0,Concept of a FPLan,103.0
+7,New Zac on the Block,153.0,Cheasle FC,172.0
+7,RATABE,161.0,Seanhampton,150.5
+7,TAAco Bell,184.0,Thottenham Hotsluts,93.5
+8,Benford FC,141.0,Seanhampton,95.0
+8,Cheasle FC,157.5,RATABE,131.5
+8,Concept of a FPLan,176.5,New Zac on the Block,112.0
+8,TAAco Bell,140.0,Magpies United,105.5
+8,Thottenham Hotsluts,136.0,HappyHaalandays,114.0
+9,Cheasle FC,179.5,Concept of a FPLan,175.0
+9,HappyHaalandays,141.5,Magpies United,121.0
+9,New Zac on the Block,102.0,TAAco Bell,135.5
+9,RATABE,143.0,Benford FC,140.0
+9,Seanhampton,110.5,Thottenham Hotsluts,90.0
+10,Concept of a FPLan,150.0,RATABE,132.5
+10,HappyHaalandays,90.5,New Zac on the Block,151.0
+10,Magpies United,117.0,Seanhampton,118.5
+10,TAAco Bell,146.0,Cheasle FC,138.5
+10,Thottenham Hotsluts,190.5,Benford FC,150.5
+11,Benford FC,190.5,Magpies United,100.0
+11,Cheasle FC,136.5,HappyHaalandays,146.0
+11,Concept of a FPLan,139.0,TAAco Bell,137.0
+11,RATABE,125.0,Thottenham Hotsluts,126.5
+11,Seanhampton,145.0,New Zac on the Block,176.0
+12,HappyHaalandays,164.5,Concept of a FPLan,138.5
+12,Magpies United,128.5,Thottenham Hotsluts,154.5
+12,New Zac on the Block,152.5,Benford FC,80.0
+12,Seanhampton,131.5,Cheasle FC,136.0
+12,TAAco Bell,157.0,RATABE,125.0
+13,Benford FC,165.5,Cheasle FC,111.5
+13,Concept of a FPLan,107.0,Seanhampton,188.5
+13,RATABE,131.0,Magpies United,125.0
+13,TAAco Bell,184.0,HappyHaalandays,144.5
+13,Thottenham Hotsluts,104.0,New Zac on the Block,102.0
+14,Benford FC,166.5,Concept of a FPLan,151.0
+14,Cheasle FC,223.0,Thottenham Hotsluts,116.0
+14,HappyHaalandays,199.0,RATABE,166.0
+14,New Zac on the Block,181.0,Magpies United,77.0
+14,Seanhampton,162.0,TAAco Bell,116.5
+15,HappyHaalandays,100.0,Seanhampton,102.5
+15,Magpies United,68.5,Cheasle FC,150.5
+15,RATABE,149.5,New Zac on the Block,110.0
+15,TAAco Bell,147.0,Benford FC,115.5
+15,Thottenham Hotsluts,133.5,Concept of a FPLan,128.5
+16,Benford FC,153.0,HappyHaalandays,169.5
+16,Cheasle FC,174.5,New Zac on the Block,141.0
+16,Concept of a FPLan,150.5,Magpies United,103.0
+16,Seanhampton,89.5,RATABE,154.0
+16,Thottenham Hotsluts,159.5,TAAco Bell,132.0
+17,HappyHaalandays,126.5,Thottenham Hotsluts,139.0
+17,Magpies United,112.5,TAAco Bell,187.0
+17,New Zac on the Block,191.5,Concept of a FPLan,180.0
+17,RATABE,129.0,Cheasle FC,179.0
+17,Seanhampton,158.5,Benford FC,197.5
+18,Benford FC,130.5,RATABE,152.5
+18,Concept of a FPLan,134.5,Cheasle FC,141.5
+18,Magpies United,122.5,HappyHaalandays,164.0
+18,TAAco Bell,179.0,New Zac on the Block,132.0
+18,Thottenham Hotsluts,131.5,Seanhampton,131.0
+19,Benford FC,164.5,Thottenham Hotsluts,96.0
+19,Cheasle FC,123.0,TAAco Bell,173.0
+19,New Zac on the Block,124.5,HappyHaalandays,136.0
+19,RATABE,104.5,Concept of a FPLan,153.0
+19,Seanhampton,154.5,Magpies United,151.0
+20,HappyHaalandays,79.5,Cheasle FC,166.5
+20,Magpies United,142.0,Benford FC,195.0
+20,New Zac on the Block,167.5,Seanhampton,149.5
+20,TAAco Bell,175.5,Concept of a FPLan,146.0
+20,Thottenham Hotsluts,100.5,RATABE,132.0
+21,Benford FC,149.5,New Zac on the Block,137.5
+21,Cheasle FC,185.5,Seanhampton,143.0
+21,Concept of a FPLan,163.0,HappyHaalandays,160.0
+21,RATABE,132.5,TAAco Bell,154.0
+21,Thottenham Hotsluts,177.0,Magpies United,158.5
+22,Cheasle FC,193.5,Benford FC,126.0
+22,HappyHaalandays,132.0,TAAco Bell,159.5
+22,Magpies United,134.0,RATABE,152.0
+22,New Zac on the Block,129.5,Thottenham Hotsluts,162.5
+22,Seanhampton,144.5,Concept of a FPLan,172.5
+23,Concept of a FPLan,161.0,Benford FC,155.0
+23,Magpies United,123.5,New Zac on the Block,163.5
+23,RATABE,159.5,HappyHaalandays,145.0
+23,TAAco Bell,158.5,Seanhampton,136.0
+23,Thottenham Hotsluts,126.5,Cheasle FC,174.5
+24,Benford FC,128.5,TAAco Bell,248.5
+24,Cheasle FC,187.0,Magpies United,206.5
+24,Concept of a FPLan,163.5,Thottenham Hotsluts,138.0
+24,New Zac on the Block,174.5,RATABE,135.0
+24,Seanhampton,218.5,HappyHaalandays,94.5
+25,HappyHaalandays,154.0,Benford FC,111.0
+25,Magpies United,136.0,Concept of a FPLan,128.5
+25,New Zac on the Block,186.0,Cheasle FC,125.5
+25,RATABE,150.0,Seanhampton,165.0
+25,TAAco Bell,211.0,Thottenham Hotsluts,141.0
+26,Benford FC,151.0,Seanhampton,182.5
+26,Cheasle FC,184.0,RATABE,109.5
+26,Concept of a FPLan,88.0,New Zac on the Block,160.0
+26,TAAco Bell,142.5,Magpies United,115.5
+26,Thottenham Hotsluts,169.5,HappyHaalandays,121.5
+27,Cheasle FC,139.0,Concept of a FPLan,156.5
+27,HappyHaalandays,123.0,Magpies United,116.0
+27,New Zac on the Block,165.0,TAAco Bell,157.5
+27,RATABE,206.0,Benford FC,128.0
+27,Seanhampton,140.5,Thottenham Hotsluts,101.5
+28,Concept of a FPLan,106.0,RATABE,162.0
+28,HappyHaalandays,140.5,New Zac on the Block,143.0
+28,Magpies United,153.5,Seanhampton,181.5
+28,TAAco Bell,155.5,Cheasle FC,157.5
+28,Thottenham Hotsluts,132.5,Benford FC,137.5
+29,Benford FC,136.5,Magpies United,75.5
+29,Cheasle FC,122.0,HappyHaalandays,136.5
+29,Concept of a FPLan,147.5,TAAco Bell,181.5
+29,RATABE,156.0,Thottenham Hotsluts,108.5
+29,Seanhampton,127.5,New Zac on the Block,166.5
+30,HappyHaalandays,78.0,Concept of a FPLan,122.5
+30,Magpies United,118.0,Thottenham Hotsluts,139.5
+30,New Zac on the Block,152.5,Benford FC,171.0
+30,Seanhampton,122.5,Cheasle FC,150.5
+30,TAAco Bell,108.5,RATABE,157.0
+31,Benford FC,128.5,Cheasle FC,184.5
+31,Concept of a FPLan,157.5,Seanhampton,89.5
+31,RATABE,91.5,Magpies United,107.0
+31,TAAco Bell,121.5,HappyHaalandays,144.5
+31,Thottenham Hotsluts,111.0,New Zac on the Block,146.5
+32,Benford FC,156.5,Concept of a FPLan,244.5
+32,Cheasle FC,208.5,Thottenham Hotsluts,73.0
+32,HappyHaalandays,155.5,RATABE,127.0
+32,New Zac on the Block,146.0,Magpies United,157.5
+32,Seanhampton,128.0,TAAco Bell,198.5
+33,HappyHaalandays,177.5,Seanhampton,162.0
+33,Magpies United,160.0,Cheasle FC,254.5
+33,RATABE,154.0,New Zac on the Block,139.0
+33,TAAco Bell,198.5,Benford FC,126.0
+33,Thottenham Hotsluts,138.5,Concept of a FPLan,162.5
+34,Benford FC,149.0,HappyHaalandays,142.0
+34,Cheasle FC,142.0,New Zac on the Block,183.0
+34,Concept of a FPLan,200.0,Magpies United,109.0
+34,Seanhampton,138.0,RATABE,150.5
+34,Thottenham Hotsluts,103.0,TAAco Bell,191.0
+35,HappyHaalandays,137.5,Thottenham Hotsluts,144.0
+35,Magpies United,109.5,TAAco Bell,126.0
+35,New Zac on the Block,113.0,Concept of a FPLan,111.0
+35,RATABE,85.5,Cheasle FC,125.0
+35,Seanhampton,142.0,Benford FC,138.0
+36,Benford FC,126.5,RATABE,101.5
+36,Concept of a FPLan,158.0,Cheasle FC,188.5
+36,Magpies United,166.5,HappyHaalandays,185.0
+36,TAAco Bell,160.5,New Zac on the Block,122.5
+36,Thottenham Hotsluts,115.0,Seanhampton,97.5

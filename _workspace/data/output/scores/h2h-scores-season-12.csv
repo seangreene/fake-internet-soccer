@@ -1,0 +1,145 @@
+gw,home_team,home_score,away_team,away_score
+1,Bench Warmers FC,52.3,Seanhampton FC,58.4
+1,HappyHaalandays,33.5,RATABE,68.8
+1,Mo Mané Mo Problems,25.0,I_De_Zerbit,62.9
+1,Sa Lah Land,63.4,Benford F.C.,43.2
+2,Bench Warmers FC,45.6,Sa Lah Land,57.4
+2,Benford F.C.,40.6,RATABE,60.4
+2,I_De_Zerbit,54.9,HappyHaalandays,60.0
+2,Seanhampton FC,27.8,Mo Mané Mo Problems,45.0
+3,HappyHaalandays,43.0,Benford F.C.,53.4
+3,I_De_Zerbit,49.3,Seanhampton FC,37.7
+3,Mo Mané Mo Problems,28.3,Sa Lah Land,80.7
+3,RATABE,62.4,Bench Warmers FC,40.1
+4,Bench Warmers FC,57.6,Benford F.C.,51.9
+4,Mo Mané Mo Problems,64.7,RATABE,44.8
+4,Sa Lah Land,53.9,I_De_Zerbit,82.4
+4,Seanhampton FC,51.8,HappyHaalandays,55.1
+5,Benford F.C.,45.7,Mo Mané Mo Problems,39.1
+5,HappyHaalandays,50.2,Bench Warmers FC,56.8
+5,I_De_Zerbit,47.9,RATABE,42.8
+5,Seanhampton FC,35.9,Sa Lah Land,54.2
+6,I_De_Zerbit,41.0,Benford F.C.,61.6
+6,Mo Mané Mo Problems,42.1,Bench Warmers FC,33.5
+6,RATABE,76.7,Seanhampton FC,40.6
+6,Sa Lah Land,52.3,HappyHaalandays,29.8
+7,Bench Warmers FC,0.0,I_De_Zerbit,0.0
+7,HappyHaalandays,0.0,Mo Mané Mo Problems,0.0
+7,Sa Lah Land,0.0,RATABE,0.0
+7,Seanhampton FC,0.0,Benford F.C.,0.0
+8,Benford F.C.,40.6,Sa Lah Land,54.5
+8,I_De_Zerbit,45.9,Mo Mané Mo Problems,17.3
+8,RATABE,45.3,HappyHaalandays,46.5
+8,Seanhampton FC,35.5,Bench Warmers FC,46.4
+9,HappyHaalandays,48.5,I_De_Zerbit,40.0
+9,Mo Mané Mo Problems,45.5,Seanhampton FC,40.7
+9,RATABE,65.3,Benford F.C.,62.7
+9,Sa Lah Land,60.9,Bench Warmers FC,39.4
+10,Bench Warmers FC,62.9,RATABE,46.3
+10,Benford F.C.,42.6,HappyHaalandays,57.8
+10,Sa Lah Land,61.6,Mo Mané Mo Problems,36.8
+10,Seanhampton FC,39.6,I_De_Zerbit,72.5
+11,Benford F.C.,52.3,Bench Warmers FC,55.8
+11,HappyHaalandays,25.8,Seanhampton FC,48.8
+11,I_De_Zerbit,51.4,Sa Lah Land,68.5
+11,RATABE,54.1,Mo Mané Mo Problems,38.8
+12,Bench Warmers FC,52.5,HappyHaalandays,32.5
+12,Mo Mané Mo Problems,57.0,Benford F.C.,41.8
+12,RATABE,45.5,I_De_Zerbit,51.7
+12,Sa Lah Land,52.7,Seanhampton FC,50.5
+13,Bench Warmers FC,39.7,Mo Mané Mo Problems,42.2
+13,Benford F.C.,37.5,I_De_Zerbit,45.4
+13,HappyHaalandays,61.2,Sa Lah Land,35.7
+13,Seanhampton FC,39.4,RATABE,59.8
+14,Benford F.C.,66.2,Seanhampton FC,48.9
+14,I_De_Zerbit,36.5,Bench Warmers FC,61.6
+14,Mo Mané Mo Problems,49.5,HappyHaalandays,59.4
+14,RATABE,70.3,Sa Lah Land,74.3
+15,Bench Warmers FC,56.9,Seanhampton FC,27.6
+15,HappyHaalandays,38.2,RATABE,45.8
+15,Mo Mané Mo Problems,41.6,I_De_Zerbit,54.4
+15,Sa Lah Land,69.7,Benford F.C.,44.0
+16,Bench Warmers FC,44.4,Sa Lah Land,63.8
+16,Benford F.C.,49.5,RATABE,57.8
+16,I_De_Zerbit,39.0,HappyHaalandays,30.4
+16,Seanhampton FC,61.6,Mo Mané Mo Problems,53.8
+17,HappyHaalandays,21.0,Benford F.C.,73.9
+17,I_De_Zerbit,50.5,Seanhampton FC,64.0
+17,Mo Mané Mo Problems,33.3,Sa Lah Land,71.0
+17,RATABE,35.7,Bench Warmers FC,59.2
+18,Bench Warmers FC,44.7,Benford F.C.,49.5
+18,Mo Mané Mo Problems,27.9,RATABE,46.7
+18,Sa Lah Land,65.3,I_De_Zerbit,51.0
+18,Seanhampton FC,43.1,HappyHaalandays,18.0
+19,Benford F.C.,39.1,Mo Mané Mo Problems,37.1
+19,HappyHaalandays,41.3,Bench Warmers FC,65.5
+19,I_De_Zerbit,66.3,RATABE,43.9
+19,Seanhampton FC,59.7,Sa Lah Land,75.6
+20,I_De_Zerbit,70.3,Benford F.C.,78.3
+20,Mo Mané Mo Problems,42.0,Bench Warmers FC,68.1
+20,RATABE,53.8,Seanhampton FC,44.5
+20,Sa Lah Land,50.9,HappyHaalandays,35.8
+21,Bench Warmers FC,54.8,I_De_Zerbit,41.4
+21,HappyHaalandays,37.5,Mo Mané Mo Problems,47.4
+21,Sa Lah Land,68.0,RATABE,33.8
+21,Seanhampton FC,46.7,Benford F.C.,60.5
+22,Benford F.C.,57.5,Sa Lah Land,47.9
+22,I_De_Zerbit,50.3,Mo Mané Mo Problems,51.0
+22,RATABE,45.7,HappyHaalandays,27.4
+22,Seanhampton FC,46.2,Bench Warmers FC,36.7
+23,HappyHaalandays,47.0,I_De_Zerbit,50.4
+23,Mo Mané Mo Problems,50.7,Seanhampton FC,64.9
+23,RATABE,56.2,Benford F.C.,68.4
+23,Sa Lah Land,51.4,Bench Warmers FC,60.4
+24,Bench Warmers FC,67.7,RATABE,28.7
+24,Benford F.C.,40.2,HappyHaalandays,41.3
+24,Sa Lah Land,41.0,Mo Mané Mo Problems,36.0
+24,Seanhampton FC,51.1,I_De_Zerbit,41.0
+25,Benford F.C.,68.9,Bench Warmers FC,70.6
+25,HappyHaalandays,59.1,Seanhampton FC,55.9
+25,I_De_Zerbit,54.4,Sa Lah Land,0.0
+25,RATABE,90.0,Mo Mané Mo Problems,20.5
+26,Bench Warmers FC,42.2,HappyHaalandays,57.5
+26,Mo Mané Mo Problems,32.4,Benford F.C.,39.2
+26,RATABE,55.8,I_De_Zerbit,47.3
+26,Sa Lah Land,69.4,Seanhampton FC,45.3
+27,Bench Warmers FC,87.5,Mo Mané Mo Problems,44.2
+27,Benford F.C.,54.5,I_De_Zerbit,75.5
+27,HappyHaalandays,33.6,Sa Lah Land,58.7
+27,Seanhampton FC,58.5,RATABE,59.8
+28,Benford F.C.,28.5,Seanhampton FC,34.9
+28,I_De_Zerbit,34.0,Bench Warmers FC,65.5
+28,Mo Mané Mo Problems,26.8,HappyHaalandays,40.7
+28,RATABE,41.1,Sa Lah Land,62.6
+29,Bench Warmers FC,80.0,Seanhampton FC,84.9
+29,HappyHaalandays,83.5,RATABE,100.1
+29,Mo Mané Mo Problems,80.3,I_De_Zerbit,77.0
+29,Sa Lah Land,112.0,Benford F.C.,85.9
+30,Bench Warmers FC,40.5,Sa Lah Land,50.4
+30,Benford F.C.,49.0,RATABE,44.6
+30,I_De_Zerbit,50.9,HappyHaalandays,37.8
+30,Seanhampton FC,41.7,Mo Mané Mo Problems,46.0
+31,HappyHaalandays,42.3,Benford F.C.,62.3
+31,I_De_Zerbit,38.5,Seanhampton FC,52.8
+31,Mo Mané Mo Problems,44.7,Sa Lah Land,66.5
+31,RATABE,42.9,Bench Warmers FC,42.7
+32,Bench Warmers FC,57.3,Benford F.C.,29.4
+32,Mo Mané Mo Problems,31.8,RATABE,39.2
+32,Sa Lah Land,66.0,I_De_Zerbit,55.0
+32,Seanhampton FC,41.2,HappyHaalandays,63.8
+33,Benford F.C.,70.9,Mo Mané Mo Problems,32.1
+33,HappyHaalandays,56.0,Bench Warmers FC,36.7
+33,I_De_Zerbit,57.0,RATABE,48.0
+33,Seanhampton FC,34.0,Sa Lah Land,34.3
+34,I_De_Zerbit,82.9,Benford F.C.,80.5
+34,Mo Mané Mo Problems,58.8,Bench Warmers FC,90.8
+34,RATABE,41.7,Seanhampton FC,63.9
+34,Sa Lah Land,72.9,HappyHaalandays,57.0
+35,Bench Warmers FC,29.9,I_De_Zerbit,38.2
+35,HappyHaalandays,41.4,Mo Mané Mo Problems,49.5
+35,Sa Lah Land,60.3,RATABE,35.3
+35,Seanhampton FC,36.8,Benford F.C.,24.9
+36,Benford F.C.,54.3,Sa Lah Land,83.0
+36,I_De_Zerbit,60.5,Mo Mané Mo Problems,42.2
+36,RATABE,37.7,HappyHaalandays,92.9
+36,Seanhampton FC,47.6,Bench Warmers FC,55.3
