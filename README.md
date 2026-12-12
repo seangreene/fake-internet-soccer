@@ -64,13 +64,21 @@ The executed notebooks land in `_workspace/runs/`. Open one to see which cell fa
 
 ## Starting a new season
 
-1. Add the Fantrax league ID to `_workspace/seasons.json`:
+1. Add the season to `_workspace/seasons.json`. Everything comes from the new league on fantrax.com:
    ```json
-   "17": { "league_id": "..." }
+   "17": {
+     "league_id": "...",
+     "players_season_code": "SEASON_..._BY_PERIOD",
+     "season_start": "2027-08-20",
+     "season_end": "2028-05-28"
+   }
    ```
+   - `league_id`: the code in the league's URL (`/fantasy/league/<league_id>/...`).
+   - `players_season_code`, `season_start`, `season_end`: open the league's **Players** page with the time frame set to gameweeks. They're the `seasonOrProjection`, `startDate` and `endDate` values in that page's URL. (Only `make players` and the bus page need these.)
 2. Add any new or renamed teams to `_workspace/data/team-colors.json`.
 3. Update the headline in `_data/meta.aml`.
-4. Run `make update`. The first run copies last season's Datawrapper charts, strips "(Copy)" from their titles and records the new chart IDs in `_data/charts.json`.
+4. Run `make update`, then `make players`. The first `make update` copies last season's Datawrapper charts, strips "(Copy)" from their titles and records the new chart IDs in `_data/charts.json`. The form table and thumpings charts are reused, not copied.
+5. If Fantrax rejects the requests ("App Update Required"), bump `FANTRAX_VERSION` in `_workspace/fantrax_helpers.py` (see Troubleshooting).
 
 ## Team colors
 
@@ -107,5 +115,5 @@ The site is uploaded to the bucket root because `slug` in `meta.aml` is empty.
 ## Troubleshooting
 
 - **401/403 from Datawrapper:** the token in `.env` is wrong, deleted or missing a scope.
-- **Fantrax step fails or returns nothing:** Fantrax isn't an official API. All its requests live in `_workspace/fantrax_helpers.py` and pose as its website; try bumping `FANTRAX_VERSION` there first. Fantrax could also be blocking GitHub's servers, in which case run `make update` locally.
+- **Fantrax step fails or returns nothing:** Fantrax isn't an official API. All its requests live in `_workspace/fantrax_helpers.py` and pose as its website; try bumping `FANTRAX_VERSION` there first. To find the current value: on fantrax.com, open DevTools → Network, click any `req?leagueId=…` request → Payload, and copy `"v"`. Fantrax could also be blocking GitHub's servers, in which case run `make update` locally.
 - **Wrong gameweek:** auto-detection counts a gameweek once Fantrax adds it to the standings. Override with `LATEST_GW`.
