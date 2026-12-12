@@ -193,6 +193,9 @@ span.red-card {
     padding: 15px;
     border: 5px outset rgb(228, 250, 115, .8);
     background-clip: padding-box; 
+    &.radials {
+      max-width: 1200px;
+    }
 
     h2 {
       color:#968f35;
