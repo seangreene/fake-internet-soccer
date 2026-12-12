@@ -17,13 +17,13 @@
 
 {% block content %}
 <article class="main">
-    <h1 class="headline">{{meta.headline}}</h1>
+    <h1 class="headline">{{meta.headline|widont}}</h1>
 
     <div class="outfield">
         <div class="chart-container container">
             <h2>{{meta.points_by_position.headline}}</h2>
             <p class="description">{{meta.points_by_position.description}}</p>
-            <!-- <p class="label">{{meta.points_by_position.label}}</p> -->
+            <p class="label">{{meta.points_by_position.label}}</p>
                         
             <div class="chart">
                 <div id="radar-charts"></div>
