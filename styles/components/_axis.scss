@@ -1,0 +1,50 @@
+// Chart axes: scripts/components/AxisX.svelte and AxisY.svelte
+// (the Layer Cake examples' styles, scoped to .x-axis / .y-axis)
+
+.x-axis {
+  .tick {
+    font-size: 11px;
+  }
+  line {
+    stroke: #e7e7e7;
+    stroke-dasharray: 2;
+  }
+  .tick text {
+    fill: #666;
+  }
+  .tick .tick-mark,
+  .baseline {
+    stroke-dasharray: 0;
+  }
+  // push the snapped end labels 3px outward so they clear the chart edge
+  &.snapLabels .tick:last-child text {
+    transform: translateX(3px);
+  }
+  &.snapLabels .tick.tick-0 text {
+    transform: translateX(-3px);
+  }
+}
+
+.y-axis {
+  .tick {
+    font-size: 12px;
+  }
+  .tick line {
+    stroke: #aaa;
+  }
+  .tick .gridline {
+    stroke: #e7e7e7; // same light gray as the x-axis rules
+    stroke-dasharray: 2;
+  }
+  .tick text {
+    fill: #666;
+  }
+  // the lines after the first in a multi-line label (e.g. the manager under the player)
+  .tick tspan:not(.line-1) {
+    font-weight: 400;
+  }
+  // a solid line at the zero tick
+  .tick.tick-0 line {
+    stroke-dasharray: 0;
+  }
+}

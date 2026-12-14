@@ -1,0 +1,30 @@
+// Size key: scripts/components/SizeLegend.svelte
+// Sample circles in a neutral gray, so they don't read as one of the color categories.
+
+.size-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.6rem;
+  font-size: 0.9em;
+  color: #181818;
+
+  circle {
+    fill: none;
+    stroke: #a8a8a8;
+    stroke-width: 1.2px;
+  }
+}
+.size-legend-label {
+  font-weight: 700;
+}
+.size-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+}
+.size-legend-note {
+  flex-basis: 100%;
+  font-size: 0.9em;
+  color: #666;
+}

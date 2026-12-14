@@ -1,7 +1,8 @@
 const entrypoints = [
   // Add more script entrypoints here as needed
   'app',
-  'positions'
+  'bus',
+  'benchwarmers'
 ];
 
 export default {

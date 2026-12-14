@@ -1,0 +1,28 @@
+// Layer Cake's own layout styles, copied from the <style> blocks in
+// node_modules/layercake/dist (LayerCake.svelte, layouts/Svg.svelte, layouts/Html.svelte).
+//
+// Why they're here: once two pages (bus, benchwarmers) import Layer Cake, Rollup moves it
+// into a shared chunk, and Baker only extracts component CSS from each page's own entry
+// chunk, so these styles get dropped. Without them the layers stack instead of overlapping
+// and the chart comes out much too tall.
+
+.layercake-container {
+  width: 100%;
+  height: 100%;
+
+  &,
+  * {
+    box-sizing: border-box;
+  }
+}
+
+.layercake-layout-svg,
+.layercake-layout-html {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.layercake-layout-svg {
+  overflow: visible;
+}

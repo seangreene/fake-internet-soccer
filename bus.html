@@ -9,7 +9,7 @@
 {% endblock styles %}
 
 {% block scripts %}
-{% script 'positions' %}
+{% script 'bus' %}
 {% endblock scripts %}
 
 {% block content %}
@@ -21,7 +21,7 @@
         <div class="chart-container wide">
             <h2>{{meta.points_by_position.headline}}</h2>
             <p class="description">{{meta.points_by_position.description|widont}}</p>
-            <p class="label">{{meta.points_by_position.label}}{% if points_by_position.latest_gw %} as of GW{{ points_by_position.latest_gw }}{% endif %}</p>
+            <p class="label">{{meta.points_by_position.label}}{% if points_by_position.latest_gw %} as of GW {{ points_by_position.latest_gw }}{% endif %}</p>
                         
             <div class="chart">
                 <div id="radar-charts"></div>

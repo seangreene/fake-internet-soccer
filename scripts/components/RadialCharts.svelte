@@ -7,6 +7,7 @@
     import Legend from './Legend.svelte';
     import Tooltip from './Tooltip.svelte';
     import { positions, colors, positionNames } from '../utils/positions.js';
+    import { pluralize } from 'journalize';
 
     export let data;
     /** Gameweeks the data covers (points_by_position.json's latest_gw), for points per start */
@@ -49,7 +50,8 @@
     // Average formation, written defenders-midfielders-forwards (keeper left out), e.g. "4.8-2.9-2.3"
     function formation(rows) {
         return ['D', 'M', 'F']
-            .map((pos) => (rows.find((r) => r.pos === pos)?.avgStarters ?? 0).toFixed(1))
+            // one decimal, dropping a trailing ".0": 4.8-3-2.2, not 4.8-3.0-2.2
+            .map((pos) => parseFloat((rows.find((r) => r.pos === pos)?.avgStarters ?? 0).toFixed(1)))
             .join('-');
     }
 
@@ -96,6 +98,11 @@
     // Tooltip: the wedge being pointed at, tapped or focused, and where.
     // Only one at a time across all the charts: { row, x, y } or null.
     let tip = null;
+
+    // average starters at this position, to one decimal, without a trailing ".0" (1, 4.3)
+    function starters(row) {
+        return parseFloat(row.avgStarters.toFixed(1));
+    }
 
     // average points each start at this position scored
     function perStart(row) {
@@ -147,7 +154,7 @@
                             <Tooltip x={tip.x} y={tip.y}>
                                 <strong>{positionDict[tip.row.pos]}</strong><br />
                                 {tip.row.points.toLocaleString()} FPts · {share(rows, tip.row.pos)}% of total<br />
-                                {parseFloat(tip.row.avgStarters.toFixed(1))} starters per week<br />
+                                {starters(tip.row)} starter{pluralize(starters(tip.row))} per week<br />
                                 {parseFloat(perStart(tip.row).toFixed(1))} FPts per start
                             </Tooltip>
                         {/if}

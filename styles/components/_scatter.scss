@@ -1,0 +1,14 @@
+// Scatter dots: scripts/components/Scatter.svelte
+
+.scatter-group .dot {
+  cursor: pointer;
+
+  // the dot with the tooltip open (pointed at, tapped or focused)
+  &.active {
+    stroke: #181818;
+    stroke-width: 1.5px;
+  }
+  &:focus {
+    outline: none; // the .active outline shows focus instead
+  }
+}

@@ -7,9 +7,13 @@
 @use './components/pitch';
 @use './components/site-menu';
 // Each pairs with a Svelte component in scripts/components/
+@use './components/layercake';
 @use './components/legend';
+@use './components/size-legend';
 @use './components/radial-arcs';
 @use './components/tooltip';
+@use './components/scatter';
+@use './components/axis';
 
 @use 'emoji.scss';
 
@@ -125,14 +129,25 @@ span.red-card {
     h2 {
       color: var(--darkyellow);
       font-weight: 700;
-      font-size: 22px;
+      font-size: 1.5rem;
       margin-bottom: 0.5rem;
+      max-width: 630px;
     }
+
+    h3 {
+      color: var(--darkyellow);
+      font-weight: 700;
+      font-size: 1.2rem;
+      margin: 0.75rem auto 0.5rem auto;
+      max-width: 630px;
+    }    
 
     p {
       font-family: 'Nunito Sans', Arial, sans-serif;
       line-height: 1.4;
       color: #181818;
+      max-width: 630px;
+      margin: auto;
 
       em {
         font-weight: 200; // Nunito Sans' lightest; the italic 200 must be in the page's font link

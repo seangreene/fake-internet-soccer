@@ -29,8 +29,18 @@ title: Park the bus
 url: /bus/
 []
 
+# park the bus bus metadata
 {points_by_position}
 headline: Park the bus
 description: These charts break down each fantasy team’s total points by the player position that scored them. Each wedge represents a position. The bigger the wedge, the more points that position contributed. Find the secret Arsenal fan.
 label: Fantasy points by player position
+{}
+
+{benchwarmers}
+headline: Benchwarmers
+description: Some players deserve to ride the bench, but for others, their managers just plain hate them. On this page, we reveal the fantasy points that could have been.
+scatter_plot_hed: Weekend at McBurnie’s
+scatter_plot_label: Fantasy points left on the bench
+bar_chart_hed: Rostered for the vibes
+bar_chart_label: Most weeks on the bench
 {}

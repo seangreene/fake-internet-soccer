@@ -13,8 +13,17 @@
   export let y;
   /** Gap between the point and the bottom of the tooltip, in pixels */
   export let offset = 12;
+  /** 'center' (default) centers the box on x; 'left' / 'right' put its left / right edge at x,
+   *  for points near the chart's edges, so the box doesn't hang off the side */
+  export let align = 'center';
 </script>
 
-<div class="tooltip" role="tooltip" style="left: {x}px; top: {y - offset}px;">
+<div
+  class="tooltip"
+  class:align-left={align === 'left'}
+  class:align-right={align === 'right'}
+  role="tooltip"
+  style="left: {x}px; top: {y - offset}px;"
+>
   <slot />
 </div>

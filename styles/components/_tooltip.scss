@@ -18,3 +18,11 @@
   color: #181818;
   white-space: nowrap;
 }
+
+// near the chart's edges: line the box up with the point instead of centering it
+.tooltip.align-left {
+  transform: translate(-0.75rem, -100%);
+}
+.tooltip.align-right {
+  transform: translate(calc(-100% + 0.75rem), -100%);
+}

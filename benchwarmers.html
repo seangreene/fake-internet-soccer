@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+
+{% block styles %}
+<link rel="stylesheet" href="{% static 'styles/app.scss' %}">
+<link rel="stylesheet" href="{% static 'styles/benchwarmers.scss' %}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,400;0,600;0,700;0,800;1,200;1,1000&display=swap" rel="stylesheet">
+{% endblock styles %}
+
+{% block scripts %}
+{% script 'benchwarmers' %}
+{% endblock scripts %}
+
+{% block content %}
+<article class="main">
+    <h1 class="headline"><a href="/">{{meta.headline|widont}}</a></h1>
+
+    {% include '_layouts/components/site-menu.html' %}
+    <div class="outfield">
+        <div class="chart-container">
+            <h2>{{meta.benchwarmers.headline}}</h2>
+            <p class="description">{{meta.benchwarmers.description|widont}}</p>
+                        
+            <div class="chart">
+                <h3>{{meta.benchwarmers.scatter_plot_hed}}</h3>
+                <p class="label">{{meta.benchwarmers.scatter_plot_label}}</p>
+                <div id="scatter-plot"></div>
+            </div>
+
+            <div class="spacer"></div>
+
+            <div class="chart">
+                <h3>{{meta.benchwarmers.bar_chart_hed}}</h3>
+                <p class="label">{{meta.benchwarmers.bar_chart_label}}</p>
+                <div id="stacked-bar-chart"></div>
+            </div>
+
+        </div>
+    </div>
+</article>
+{% endblock content %}

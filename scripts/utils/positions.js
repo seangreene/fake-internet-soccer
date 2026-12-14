@@ -1,4 +1,4 @@
-// Player positions, shared by the bus page's charts (RadialCharts, PerStartBars).
+// Player positions, shared by the bus page's RadialCharts.
 
 // pitch order: keeper first
 export const positions = ['G', 'D', 'M', 'F'];
