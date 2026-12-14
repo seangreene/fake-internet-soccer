@@ -1,8 +1,15 @@
+{#
+  Page titles: a page can name itself with {% set page_title = '...' %} (outside any block),
+  and its browser tab, social cards and search listing read "<page_title> - <site headline>".
+  Pages that don't (the home page) get just the site headline.
+#}
+{% set seo_title = (page_title + ' - ' + meta.seo_headline) if page_title else meta.seo_headline %}
+{% set social_title = (page_title + ' - ' + meta.social_headline) if page_title else meta.social_headline %}
 <!DOCTYPE html>
 <html lang="{% block lang %}en{% endblock lang %}">
 <head>
   <meta charset="utf-8">
-  <title>{% block title %}{{ meta.seo_headline }}{% endblock title %}</title>
+  <title>{% block title %}{{ seo_title }}{% endblock title %}</title>
   <meta name="description" content="{% block description %}{{ meta.seo_description }}{% endblock description %}">
 
   {% block viewport %}
@@ -19,7 +26,7 @@
   {% endblock meta %}
 
   {% block opengraph %}
-  <meta property="og:title" content="{{ meta.social_headline }}">
+  <meta property="og:title" content="{{ social_title }}">
   <meta property="og:description" content="{{ meta.social_description }}">
   <meta property="og:url" content="{{ page.absoluteUrl }}">
   <meta property="og:image" content="{% staticabsolute meta.social_image %}">
@@ -29,7 +36,7 @@
   {% endblock opengraph %}
 
   {% block twitter %}
-  <meta property="twitter:title" content="{{ meta.social_headline }}">
+  <meta property="twitter:title" content="{{ social_title }}">
   <meta property="twitter:description" content="{{ meta.social_description }}">
   <meta property="twitter:url" content="{{ page.absoluteUrl }}">
   <meta property="twitter:image" content="{% staticabsolute meta.social_image %}">
@@ -41,7 +48,7 @@
   {
     "@context": "http://schema.org",
     "@type": "NewsArticle",
-    "headline": "{{ meta.seo_headline }}",
+    "headline": "{{ seo_title }}",
     "image": {
       "@type": "ImageObject",
       "contentUrl": "{% staticabsolute meta.social_image %}",
