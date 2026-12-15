@@ -12,7 +12,7 @@ The website for the Fake Internet Soccer fantasy league, built with the LA Times
 3. **Site:** Baker builds the pages. Before every build, `_workspace/datawrapper-versions.mjs` looks up each chart's newest published version so the page never shows a stale one.
 4. **Hosting:** the built `_dist` folder is uploaded to S3.
 
-On GitHub, steps 1–4 run on their own: **Update charts** runs `make update` and `make players` every day at 4:20 p.m. Pacific (5:20 p.m. during daylight time), commits everything they wrote and then starts **Deploy to production**.
+On GitHub, steps 1–4 run on their own: **Update charts** runs `make update`, `make players` and `make bench` every day at 4:20 p.m. Pacific (5:20 p.m. during daylight time), commits everything they wrote and then starts **Deploy to production**.
 
 ## The data process
 
@@ -23,6 +23,7 @@ Every notebook works out the season (`SEASON`, default the newest in `_workspace
 | `standings.ipynb` | `make update` | standings after every gameweek | `data/output/standings/`, `data/output/datawrapper/` CSVs; bump chart; version in `_data/charts.json` |
 | `scores.ipynb` | `make update` | every head-to-head matchup | `data/output/h2h/` and `data/output/scores/` CSVs; head-to-head grid, form table and thumpings charts; versions in `_data/charts.json` and `_data/form.json` (plus the form table's gameweek range) |
 | `player-stats.ipynb` | `make players` | every player's stats per gameweek, and each fantasy team's roster per gameweek | `data/output/players/player-stats-season-N.csv`; `_data/points_by_position.json` for the bus page |
+| `bench-warmers.ipynb` | `make bench` | nothing (reads the player-stats CSV, so run `make players` first) | `data/output/bench/` CSVs; `_data/bench_warmers.json` for the bench-warmers page |
 
 (CSV paths are under `_workspace/`.)
 
@@ -58,6 +59,7 @@ DATAWRAPPER_API_TOKEN=your-token
 | `make update SEASON=15` | Run a specific season |
 | `make standings` / `make scores` | Run one notebook |
 | `make players` | Player stats by gameweek + the bus page's data |
+| `make bench` | The bench-warmers page's data (after `make players`) |
 | `make recolor` | Re-apply `team-colors.json` to every season's bump chart and republish |
 
 The executed notebooks land in `_workspace/runs/`. Open one to see which cell failed.

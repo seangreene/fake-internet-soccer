@@ -1,6 +1,6 @@
 {
   "season": "16",
-  "latest_gw": 14,
+  "latest_gw": 15,
   "scatter": [
     {
       "rank": 1,
@@ -103,6 +103,16 @@
       "roster_status": "Reserve"
     },
     {
+      "rank": 1,
+      "player": "Oliver McBurnie",
+      "team": "HUL",
+      "pos": "F",
+      "fantasy_team": "NikkiPSG FC",
+      "gw": 15,
+      "FPts": 12.0,
+      "roster_status": "Active"
+    },
+    {
       "rank": 2,
       "player": "Murillo",
       "team": "NOT",
@@ -201,6 +211,16 @@
       "gw": 14,
       "FPts": 24.0,
       "roster_status": "Reserve"
+    },
+    {
+      "rank": 2,
+      "player": "Murillo",
+      "team": "NOT",
+      "pos": "D",
+      "fantasy_team": "Benford FC",
+      "gw": 15,
+      "FPts": 5.0,
+      "roster_status": "Active"
     },
     {
       "rank": 3,
@@ -333,7 +353,167 @@
       "roster_status": "Injured reserve"
     },
     {
+      "rank": 3,
+      "player": "Nobel Mendy",
+      "team": "HUL",
+      "pos": "D",
+      "fantasy_team": "NikkiPSG FC",
+      "gw": 15,
+      "FPts": 26.0,
+      "roster_status": "Active"
+    },
+    {
       "rank": 4,
+      "player": "Kai Havertz",
+      "team": "ARS",
+      "pos": "F",
+      "fantasy_team": "Cheasle FC",
+      "gw": 1,
+      "FPts": 18.5,
+      "roster_status": "Active"
+    },
+    {
+      "rank": 4,
+      "player": "Kai Havertz",
+      "team": "ARS",
+      "pos": "F",
+      "fantasy_team": "Cheasle FC",
+      "gw": 2,
+      "FPts": 5.0,
+      "roster_status": "Active"
+    },
+    {
+      "rank": 4,
+      "player": "Kai Havertz",
+      "team": "ARS",
+      "pos": "F",
+      "fantasy_team": "Cheasle FC",
+      "gw": 3,
+      "FPts": 23.5,
+      "roster_status": "Reserve"
+    },
+    {
+      "rank": 4,
+      "player": "Kai Havertz",
+      "team": "ARS",
+      "pos": "F",
+      "fantasy_team": "Cheasle FC",
+      "gw": 4,
+      "FPts": 7.0,
+      "roster_status": "Active"
+    },
+    {
+      "rank": 4,
+      "player": "Kai Havertz",
+      "team": "ARS",
+      "pos": "F",
+      "fantasy_team": "Cheasle FC",
+      "gw": 5,
+      "FPts": 7.5,
+      "roster_status": "Active"
+    },
+    {
+      "rank": 4,
+      "player": "Kai Havertz",
+      "team": "ARS",
+      "pos": "F",
+      "fantasy_team": "Cheasle FC",
+      "gw": 6,
+      "FPts": 5.0,
+      "roster_status": "Active"
+    },
+    {
+      "rank": 4,
+      "player": "Kai Havertz",
+      "team": "ARS",
+      "pos": "F",
+      "fantasy_team": "Cheasle FC",
+      "gw": 7,
+      "FPts": 4.5,
+      "roster_status": "Active"
+    },
+    {
+      "rank": 4,
+      "player": "Kai Havertz",
+      "team": "ARS",
+      "pos": "F",
+      "fantasy_team": "Cheasle FC",
+      "gw": 8,
+      "FPts": 1.0,
+      "roster_status": "Reserve"
+    },
+    {
+      "rank": 4,
+      "player": "Kai Havertz",
+      "team": "ARS",
+      "pos": "F",
+      "fantasy_team": "Cheasle FC",
+      "gw": 9,
+      "FPts": 16.0,
+      "roster_status": "Reserve"
+    },
+    {
+      "rank": 4,
+      "player": "Kai Havertz",
+      "team": "ARS",
+      "pos": "F",
+      "fantasy_team": "Cheasle FC",
+      "gw": 10,
+      "FPts": 2.5,
+      "roster_status": "Active"
+    },
+    {
+      "rank": 4,
+      "player": "Kai Havertz",
+      "team": "ARS",
+      "pos": "F",
+      "fantasy_team": "Cheasle FC",
+      "gw": 11,
+      "FPts": 11.0,
+      "roster_status": "Active"
+    },
+    {
+      "rank": 4,
+      "player": "Kai Havertz",
+      "team": "ARS",
+      "pos": "F",
+      "fantasy_team": "Cheasle FC",
+      "gw": 12,
+      "FPts": 14.5,
+      "roster_status": "Reserve"
+    },
+    {
+      "rank": 4,
+      "player": "Kai Havertz",
+      "team": "ARS",
+      "pos": "F",
+      "fantasy_team": "Cheasle FC",
+      "gw": 13,
+      "FPts": -0.5,
+      "roster_status": "Reserve"
+    },
+    {
+      "rank": 4,
+      "player": "Kai Havertz",
+      "team": "ARS",
+      "pos": "F",
+      "fantasy_team": "Cheasle FC",
+      "gw": 14,
+      "FPts": 3.5,
+      "roster_status": "Active"
+    },
+    {
+      "rank": 4,
+      "player": "Kai Havertz",
+      "team": "ARS",
+      "pos": "F",
+      "fantasy_team": "Cheasle FC",
+      "gw": 15,
+      "FPts": 17.0,
+      "roster_status": "Reserve"
+    },
+    {
+      "rank": 5,
       "player": "Rayan",
       "team": "BOU",
       "pos": "F",
@@ -343,7 +523,7 @@
       "roster_status": "Active"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "player": "Rayan",
       "team": "BOU",
       "pos": "F",
@@ -353,7 +533,7 @@
       "roster_status": "Reserve"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "player": "Rayan",
       "team": "BOU",
       "pos": "F",
@@ -363,7 +543,7 @@
       "roster_status": "Reserve"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "player": "Rayan",
       "team": "BOU",
       "pos": "F",
@@ -373,7 +553,7 @@
       "roster_status": "Reserve"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "player": "Rayan",
       "team": "BOU",
       "pos": "F",
@@ -383,7 +563,7 @@
       "roster_status": "Active"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "player": "Rayan",
       "team": "BOU",
       "pos": "F",
@@ -393,7 +573,7 @@
       "roster_status": "Active"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "player": "Rayan",
       "team": "BOU",
       "pos": "F",
@@ -403,7 +583,7 @@
       "roster_status": "Reserve"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "player": "Rayan",
       "team": "BOU",
       "pos": "F",
@@ -413,7 +593,7 @@
       "roster_status": "Reserve"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "player": "Rayan",
       "team": "BOU",
       "pos": "F",
@@ -423,7 +603,7 @@
       "roster_status": "Active"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "player": "Rayan",
       "team": "BOU",
       "pos": "F",
@@ -433,7 +613,7 @@
       "roster_status": "Active"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "player": "Rayan",
       "team": "BOU",
       "pos": "F",
@@ -443,7 +623,7 @@
       "roster_status": "Active"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "player": "Rayan",
       "team": "BOU",
       "pos": "F",
@@ -453,7 +633,7 @@
       "roster_status": "Active"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "player": "Rayan",
       "team": "BOU",
       "pos": "F",
@@ -463,7 +643,7 @@
       "roster_status": "Reserve"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "player": "Rayan",
       "team": "BOU",
       "pos": "F",
@@ -474,6 +654,16 @@
     },
     {
       "rank": 5,
+      "player": "Rayan",
+      "team": "BOU",
+      "pos": "F",
+      "fantasy_team": "Benford FC",
+      "gw": 15,
+      "FPts": 4.0,
+      "roster_status": "Active"
+    },
+    {
+      "rank": 6,
       "player": "Daniel Munoz",
       "team": "NOT",
       "pos": "D",
@@ -483,7 +673,7 @@
       "roster_status": "Reserve"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "player": "Daniel Munoz",
       "team": "NOT",
       "pos": "D",
@@ -493,7 +683,7 @@
       "roster_status": "Reserve"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "player": "Daniel Munoz",
       "team": "NOT",
       "pos": "D",
@@ -503,7 +693,7 @@
       "roster_status": "Reserve"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "player": "Daniel Munoz",
       "team": "NOT",
       "pos": "D",
@@ -513,7 +703,7 @@
       "roster_status": "Active"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "player": "Daniel Munoz",
       "team": "NOT",
       "pos": "D",
@@ -523,7 +713,7 @@
       "roster_status": "Active"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "player": "Daniel Munoz",
       "team": "NOT",
       "pos": "D",
@@ -533,7 +723,7 @@
       "roster_status": "Active"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "player": "Daniel Munoz",
       "team": "NOT",
       "pos": "D",
@@ -543,7 +733,7 @@
       "roster_status": "Active"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "player": "Daniel Munoz",
       "team": "NOT",
       "pos": "D",
@@ -553,7 +743,7 @@
       "roster_status": "Active"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "player": "Daniel Munoz",
       "team": "NOT",
       "pos": "D",
@@ -563,7 +753,7 @@
       "roster_status": "Active"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "player": "Daniel Munoz",
       "team": "NOT",
       "pos": "D",
@@ -573,7 +763,7 @@
       "roster_status": "Active"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "player": "Daniel Munoz",
       "team": "NOT",
       "pos": "D",
@@ -583,7 +773,7 @@
       "roster_status": "Reserve"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "player": "Daniel Munoz",
       "team": "NOT",
       "pos": "D",
@@ -593,7 +783,7 @@
       "roster_status": "Reserve"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "player": "Daniel Munoz",
       "team": "NOT",
       "pos": "D",
@@ -603,7 +793,7 @@
       "roster_status": "Reserve"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "player": "Daniel Munoz",
       "team": "NOT",
       "pos": "D",
@@ -614,226 +804,16 @@
     },
     {
       "rank": 6,
-      "player": "John McGinn",
-      "team": "AVL",
-      "pos": "M",
-      "fantasy_team": "Newcastle UN-HINGED",
-      "gw": 7,
-      "FPts": 5.0,
-      "roster_status": "Reserve"
-    },
-    {
-      "rank": 6,
-      "player": "John McGinn",
-      "team": "AVL",
-      "pos": "M",
-      "fantasy_team": "Newcastle UN-HINGED",
-      "gw": 8,
-      "FPts": 19.5,
-      "roster_status": "Reserve"
-    },
-    {
-      "rank": 6,
-      "player": "John McGinn",
-      "team": "AVL",
-      "pos": "M",
-      "fantasy_team": "Newcastle UN-HINGED",
-      "gw": 9,
-      "FPts": 6.5,
-      "roster_status": "Reserve"
-    },
-    {
-      "rank": 6,
-      "player": "John McGinn",
-      "team": "AVL",
-      "pos": "M",
-      "fantasy_team": "Newcastle UN-HINGED",
-      "gw": 10,
-      "FPts": 26.0,
-      "roster_status": "Reserve"
-    },
-    {
-      "rank": 6,
-      "player": "John McGinn",
-      "team": "AVL",
-      "pos": "M",
-      "fantasy_team": "Newcastle UN-HINGED",
-      "gw": 11,
-      "FPts": 7.0,
-      "roster_status": "Reserve"
-    },
-    {
-      "rank": 6,
-      "player": "John McGinn",
-      "team": "AVL",
-      "pos": "M",
-      "fantasy_team": "Newcastle UN-HINGED",
-      "gw": 12,
-      "FPts": 17.5,
-      "roster_status": "Active"
-    },
-    {
-      "rank": 6,
-      "player": "John McGinn",
-      "team": "AVL",
-      "pos": "M",
-      "fantasy_team": "Newcastle UN-HINGED",
-      "gw": 13,
-      "FPts": 9.5,
-      "roster_status": "Active"
-    },
-    {
-      "rank": 6,
-      "player": "John McGinn",
-      "team": "AVL",
-      "pos": "M",
-      "fantasy_team": "Newcastle UN-HINGED",
-      "gw": 14,
-      "FPts": 13.0,
-      "roster_status": "Active"
-    },
-    {
-      "rank": 7,
-      "player": "Enzo Le Fée",
-      "team": "SUN",
-      "pos": "M",
-      "fantasy_team": "West Thom United",
-      "gw": 1,
+      "player": "Daniel Munoz",
+      "team": "NOT",
+      "pos": "D",
+      "fantasy_team": "ZacBurn Rovers FC",
+      "gw": 15,
       "FPts": 3.0,
       "roster_status": "Active"
     },
     {
       "rank": 7,
-      "player": "Enzo Le Fée",
-      "team": "SUN",
-      "pos": "M",
-      "fantasy_team": "West Thom United",
-      "gw": 2,
-      "FPts": 14.0,
-      "roster_status": "Active"
-    },
-    {
-      "rank": 7,
-      "player": "Enzo Le Fée",
-      "team": "SUN",
-      "pos": "M",
-      "fantasy_team": "West Thom United",
-      "gw": 3,
-      "FPts": 18.5,
-      "roster_status": "Reserve"
-    },
-    {
-      "rank": 7,
-      "player": "Enzo Le Fée",
-      "team": "SUN",
-      "pos": "M",
-      "fantasy_team": "West Thom United",
-      "gw": 4,
-      "FPts": 8.0,
-      "roster_status": "Reserve"
-    },
-    {
-      "rank": 7,
-      "player": "Enzo Le Fée",
-      "team": "SUN",
-      "pos": "M",
-      "fantasy_team": "West Thom United",
-      "gw": 5,
-      "FPts": 23.0,
-      "roster_status": "Reserve"
-    },
-    {
-      "rank": 7,
-      "player": "Enzo Le Fée",
-      "team": "SUN",
-      "pos": "M",
-      "fantasy_team": "West Thom United",
-      "gw": 6,
-      "FPts": 10.0,
-      "roster_status": "Reserve"
-    },
-    {
-      "rank": 7,
-      "player": "Enzo Le Fée",
-      "team": "SUN",
-      "pos": "M",
-      "fantasy_team": "West Thom United",
-      "gw": 7,
-      "FPts": 7.0,
-      "roster_status": "Active"
-    },
-    {
-      "rank": 7,
-      "player": "Enzo Le Fée",
-      "team": "SUN",
-      "pos": "M",
-      "fantasy_team": "West Thom United",
-      "gw": 8,
-      "FPts": 15.5,
-      "roster_status": "Active"
-    },
-    {
-      "rank": 7,
-      "player": "Enzo Le Fée",
-      "team": "SUN",
-      "pos": "M",
-      "fantasy_team": "West Thom United",
-      "gw": 9,
-      "FPts": 17.5,
-      "roster_status": "Active"
-    },
-    {
-      "rank": 7,
-      "player": "Enzo Le Fée",
-      "team": "SUN",
-      "pos": "M",
-      "fantasy_team": "West Thom United",
-      "gw": 10,
-      "FPts": 22.0,
-      "roster_status": "Active"
-    },
-    {
-      "rank": 7,
-      "player": "Enzo Le Fée",
-      "team": "SUN",
-      "pos": "M",
-      "fantasy_team": "West Thom United",
-      "gw": 11,
-      "FPts": 13.5,
-      "roster_status": "Active"
-    },
-    {
-      "rank": 7,
-      "player": "Enzo Le Fée",
-      "team": "SUN",
-      "pos": "M",
-      "fantasy_team": "West Thom United",
-      "gw": 12,
-      "FPts": 1.5,
-      "roster_status": "Active"
-    },
-    {
-      "rank": 7,
-      "player": "Enzo Le Fée",
-      "team": "SUN",
-      "pos": "M",
-      "fantasy_team": "West Thom United",
-      "gw": 13,
-      "FPts": 0.0,
-      "roster_status": "Injured reserve"
-    },
-    {
-      "rank": 7,
-      "player": "Enzo Le Fée",
-      "team": "SUN",
-      "pos": "M",
-      "fantasy_team": "West Thom United",
-      "gw": 14,
-      "FPts": 0.0,
-      "roster_status": "Injured reserve"
-    },
-    {
-      "rank": 8,
       "player": "Adam Wharton",
       "team": "CRY",
       "pos": "M",
@@ -843,7 +823,7 @@
       "roster_status": "Reserve"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "player": "Adam Wharton",
       "team": "CRY",
       "pos": "M",
@@ -853,7 +833,7 @@
       "roster_status": "Active"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "player": "Adam Wharton",
       "team": "CRY",
       "pos": "M",
@@ -863,7 +843,7 @@
       "roster_status": "Reserve"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "player": "Adam Wharton",
       "team": "CRY",
       "pos": "M",
@@ -873,7 +853,7 @@
       "roster_status": "Reserve"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "player": "Adam Wharton",
       "team": "CRY",
       "pos": "M",
@@ -883,7 +863,7 @@
       "roster_status": "Reserve"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "player": "Adam Wharton",
       "team": "CRY",
       "pos": "M",
@@ -893,7 +873,7 @@
       "roster_status": "Reserve"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "player": "Adam Wharton",
       "team": "CRY",
       "pos": "M",
@@ -903,7 +883,7 @@
       "roster_status": "Reserve"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "player": "Adam Wharton",
       "team": "CRY",
       "pos": "M",
@@ -913,144 +893,254 @@
       "roster_status": "Reserve"
     },
     {
-      "rank": 9,
-      "player": "Kai Havertz",
-      "team": "ARS",
-      "pos": "F",
-      "fantasy_team": "Cheasle FC",
-      "gw": 1,
-      "FPts": 18.5,
-      "roster_status": "Active"
+      "rank": 7,
+      "player": "Adam Wharton",
+      "team": "CRY",
+      "pos": "M",
+      "fantasy_team": "Newcastle UN-HINGED",
+      "gw": 15,
+      "FPts": 7.0,
+      "roster_status": "Reserve"
     },
     {
-      "rank": 9,
-      "player": "Kai Havertz",
-      "team": "ARS",
-      "pos": "F",
-      "fantasy_team": "Cheasle FC",
-      "gw": 2,
+      "rank": 8,
+      "player": "John McGinn",
+      "team": "AVL",
+      "pos": "M",
+      "fantasy_team": "Newcastle UN-HINGED",
+      "gw": 7,
       "FPts": 5.0,
+      "roster_status": "Reserve"
+    },
+    {
+      "rank": 8,
+      "player": "John McGinn",
+      "team": "AVL",
+      "pos": "M",
+      "fantasy_team": "Newcastle UN-HINGED",
+      "gw": 8,
+      "FPts": 19.5,
+      "roster_status": "Reserve"
+    },
+    {
+      "rank": 8,
+      "player": "John McGinn",
+      "team": "AVL",
+      "pos": "M",
+      "fantasy_team": "Newcastle UN-HINGED",
+      "gw": 9,
+      "FPts": 6.5,
+      "roster_status": "Reserve"
+    },
+    {
+      "rank": 8,
+      "player": "John McGinn",
+      "team": "AVL",
+      "pos": "M",
+      "fantasy_team": "Newcastle UN-HINGED",
+      "gw": 10,
+      "FPts": 26.0,
+      "roster_status": "Reserve"
+    },
+    {
+      "rank": 8,
+      "player": "John McGinn",
+      "team": "AVL",
+      "pos": "M",
+      "fantasy_team": "Newcastle UN-HINGED",
+      "gw": 11,
+      "FPts": 7.0,
+      "roster_status": "Reserve"
+    },
+    {
+      "rank": 8,
+      "player": "John McGinn",
+      "team": "AVL",
+      "pos": "M",
+      "fantasy_team": "Newcastle UN-HINGED",
+      "gw": 12,
+      "FPts": 17.5,
+      "roster_status": "Active"
+    },
+    {
+      "rank": 8,
+      "player": "John McGinn",
+      "team": "AVL",
+      "pos": "M",
+      "fantasy_team": "Newcastle UN-HINGED",
+      "gw": 13,
+      "FPts": 9.5,
+      "roster_status": "Active"
+    },
+    {
+      "rank": 8,
+      "player": "John McGinn",
+      "team": "AVL",
+      "pos": "M",
+      "fantasy_team": "Newcastle UN-HINGED",
+      "gw": 14,
+      "FPts": 13.0,
+      "roster_status": "Active"
+    },
+    {
+      "rank": 8,
+      "player": "John McGinn",
+      "team": "AVL",
+      "pos": "M",
+      "fantasy_team": "Newcastle UN-HINGED",
+      "gw": 15,
+      "FPts": 27.5,
       "roster_status": "Active"
     },
     {
       "rank": 9,
-      "player": "Kai Havertz",
-      "team": "ARS",
-      "pos": "F",
-      "fantasy_team": "Cheasle FC",
+      "player": "Enzo Le Fée",
+      "team": "SUN",
+      "pos": "M",
+      "fantasy_team": "West Thom United",
+      "gw": 1,
+      "FPts": 3.0,
+      "roster_status": "Active"
+    },
+    {
+      "rank": 9,
+      "player": "Enzo Le Fée",
+      "team": "SUN",
+      "pos": "M",
+      "fantasy_team": "West Thom United",
+      "gw": 2,
+      "FPts": 14.0,
+      "roster_status": "Active"
+    },
+    {
+      "rank": 9,
+      "player": "Enzo Le Fée",
+      "team": "SUN",
+      "pos": "M",
+      "fantasy_team": "West Thom United",
       "gw": 3,
-      "FPts": 23.5,
+      "FPts": 18.5,
       "roster_status": "Reserve"
     },
     {
       "rank": 9,
-      "player": "Kai Havertz",
-      "team": "ARS",
-      "pos": "F",
-      "fantasy_team": "Cheasle FC",
+      "player": "Enzo Le Fée",
+      "team": "SUN",
+      "pos": "M",
+      "fantasy_team": "West Thom United",
       "gw": 4,
+      "FPts": 8.0,
+      "roster_status": "Reserve"
+    },
+    {
+      "rank": 9,
+      "player": "Enzo Le Fée",
+      "team": "SUN",
+      "pos": "M",
+      "fantasy_team": "West Thom United",
+      "gw": 5,
+      "FPts": 23.0,
+      "roster_status": "Reserve"
+    },
+    {
+      "rank": 9,
+      "player": "Enzo Le Fée",
+      "team": "SUN",
+      "pos": "M",
+      "fantasy_team": "West Thom United",
+      "gw": 6,
+      "FPts": 10.0,
+      "roster_status": "Reserve"
+    },
+    {
+      "rank": 9,
+      "player": "Enzo Le Fée",
+      "team": "SUN",
+      "pos": "M",
+      "fantasy_team": "West Thom United",
+      "gw": 7,
       "FPts": 7.0,
       "roster_status": "Active"
     },
     {
       "rank": 9,
-      "player": "Kai Havertz",
-      "team": "ARS",
-      "pos": "F",
-      "fantasy_team": "Cheasle FC",
-      "gw": 5,
-      "FPts": 7.5,
-      "roster_status": "Active"
-    },
-    {
-      "rank": 9,
-      "player": "Kai Havertz",
-      "team": "ARS",
-      "pos": "F",
-      "fantasy_team": "Cheasle FC",
-      "gw": 6,
-      "FPts": 5.0,
-      "roster_status": "Active"
-    },
-    {
-      "rank": 9,
-      "player": "Kai Havertz",
-      "team": "ARS",
-      "pos": "F",
-      "fantasy_team": "Cheasle FC",
-      "gw": 7,
-      "FPts": 4.5,
-      "roster_status": "Active"
-    },
-    {
-      "rank": 9,
-      "player": "Kai Havertz",
-      "team": "ARS",
-      "pos": "F",
-      "fantasy_team": "Cheasle FC",
+      "player": "Enzo Le Fée",
+      "team": "SUN",
+      "pos": "M",
+      "fantasy_team": "West Thom United",
       "gw": 8,
-      "FPts": 1.0,
-      "roster_status": "Reserve"
+      "FPts": 15.5,
+      "roster_status": "Active"
     },
     {
       "rank": 9,
-      "player": "Kai Havertz",
-      "team": "ARS",
-      "pos": "F",
-      "fantasy_team": "Cheasle FC",
+      "player": "Enzo Le Fée",
+      "team": "SUN",
+      "pos": "M",
+      "fantasy_team": "West Thom United",
       "gw": 9,
-      "FPts": 16.0,
-      "roster_status": "Reserve"
+      "FPts": 17.5,
+      "roster_status": "Active"
     },
     {
       "rank": 9,
-      "player": "Kai Havertz",
-      "team": "ARS",
-      "pos": "F",
-      "fantasy_team": "Cheasle FC",
+      "player": "Enzo Le Fée",
+      "team": "SUN",
+      "pos": "M",
+      "fantasy_team": "West Thom United",
       "gw": 10,
-      "FPts": 2.5,
+      "FPts": 22.0,
       "roster_status": "Active"
     },
     {
       "rank": 9,
-      "player": "Kai Havertz",
-      "team": "ARS",
-      "pos": "F",
-      "fantasy_team": "Cheasle FC",
+      "player": "Enzo Le Fée",
+      "team": "SUN",
+      "pos": "M",
+      "fantasy_team": "West Thom United",
       "gw": 11,
-      "FPts": 11.0,
+      "FPts": 13.5,
       "roster_status": "Active"
     },
     {
       "rank": 9,
-      "player": "Kai Havertz",
-      "team": "ARS",
-      "pos": "F",
-      "fantasy_team": "Cheasle FC",
+      "player": "Enzo Le Fée",
+      "team": "SUN",
+      "pos": "M",
+      "fantasy_team": "West Thom United",
       "gw": 12,
-      "FPts": 14.5,
-      "roster_status": "Reserve"
-    },
-    {
-      "rank": 9,
-      "player": "Kai Havertz",
-      "team": "ARS",
-      "pos": "F",
-      "fantasy_team": "Cheasle FC",
-      "gw": 13,
-      "FPts": -0.5,
-      "roster_status": "Reserve"
-    },
-    {
-      "rank": 9,
-      "player": "Kai Havertz",
-      "team": "ARS",
-      "pos": "F",
-      "fantasy_team": "Cheasle FC",
-      "gw": 14,
-      "FPts": 3.5,
+      "FPts": 1.5,
       "roster_status": "Active"
+    },
+    {
+      "rank": 9,
+      "player": "Enzo Le Fée",
+      "team": "SUN",
+      "pos": "M",
+      "fantasy_team": "West Thom United",
+      "gw": 13,
+      "FPts": 0.0,
+      "roster_status": "Injured reserve"
+    },
+    {
+      "rank": 9,
+      "player": "Enzo Le Fée",
+      "team": "SUN",
+      "pos": "M",
+      "fantasy_team": "West Thom United",
+      "gw": 14,
+      "FPts": 0.0,
+      "roster_status": "Injured reserve"
+    },
+    {
+      "rank": 9,
+      "player": "Enzo Le Fée",
+      "team": "SUN",
+      "pos": "M",
+      "fantasy_team": "West Thom United",
+      "gw": 15,
+      "FPts": 0.0,
+      "roster_status": "Injured reserve"
     },
     {
       "rank": 10,
@@ -1141,18 +1231,48 @@
       "gw": 14,
       "FPts": 6.5,
       "roster_status": "Active"
+    },
+    {
+      "rank": 10,
+      "player": "Alex Iwobi",
+      "team": "FUL",
+      "pos": "M",
+      "fantasy_team": "NikkiPSG FC",
+      "gw": 15,
+      "FPts": 2.5,
+      "roster_status": "Reserve"
     }
   ],
   "stacked": [
+    {
+      "player": "Mathys Tel",
+      "team": "TOT",
+      "pos": "F",
+      "fantasy_team": "Thottenham Hotsluts",
+      "benched": 10,
+      "started": 5,
+      "injured_reserve": 0,
+      "bench_pts": 45.5
+    },
     {
       "player": "Jack Grealish",
       "team": "EVE",
       "pos": "M",
       "fantasy_team": "Mattchester United",
       "benched": 10,
-      "started": 4,
+      "started": 5,
       "injured_reserve": 0,
       "bench_pts": 28.5
+    },
+    {
+      "player": "Jeremie Frimpong",
+      "team": "LIV",
+      "pos": "D",
+      "fantasy_team": "Thottenham Hotsluts",
+      "benched": 10,
+      "started": 5,
+      "injured_reserve": 0,
+      "bench_pts": 24.5
     },
     {
       "player": "Jack Hinshelwood",
@@ -1160,29 +1280,19 @@
       "pos": "M",
       "fantasy_team": "Cheasle FC",
       "benched": 10,
-      "started": 2,
+      "started": 3,
       "injured_reserve": 2,
       "bench_pts": 14.5
     },
     {
-      "player": "Mathys Tel",
-      "team": "TOT",
+      "player": "Yoane Wissa",
+      "team": "NEW",
       "pos": "F",
-      "fantasy_team": "Thottenham Hotsluts",
+      "fantasy_team": "Newcastle UN-HINGED",
       "benched": 9,
-      "started": 5,
+      "started": 6,
       "injured_reserve": 0,
-      "bench_pts": 42.5
-    },
-    {
-      "player": "Jeremie Frimpong",
-      "team": "LIV",
-      "pos": "D",
-      "fantasy_team": "Thottenham Hotsluts",
-      "benched": 9,
-      "started": 5,
-      "injured_reserve": 0,
-      "bench_pts": 23.5
+      "bench_pts": 16.0
     },
     {
       "player": "Oliver McBurnie",
@@ -1190,19 +1300,19 @@
       "pos": "F",
       "fantasy_team": "NikkiPSG FC",
       "benched": 8,
-      "started": 2,
+      "started": 3,
       "injured_reserve": 0,
       "bench_pts": 101.0
     },
     {
-      "player": "Yoane Wissa",
-      "team": "NEW",
-      "pos": "F",
+      "player": "Adam Wharton",
+      "team": "CRY",
+      "pos": "M",
       "fantasy_team": "Newcastle UN-HINGED",
       "benched": 8,
-      "started": 6,
+      "started": 1,
       "injured_reserve": 0,
-      "bench_pts": 16.0
+      "bench_pts": 64.0
     },
     {
       "player": "Joao Pedro",
@@ -1210,7 +1320,7 @@
       "pos": "F",
       "fantasy_team": "West Thom United",
       "benched": 8,
-      "started": 6,
+      "started": 7,
       "injured_reserve": 0,
       "bench_pts": 0.0
     },
@@ -1220,29 +1330,19 @@
       "pos": "D",
       "fantasy_team": "ZacBurn Rovers FC",
       "benched": 7,
-      "started": 7,
+      "started": 8,
       "injured_reserve": 0,
       "bench_pts": 65.5
     },
     {
-      "player": "Adam Wharton",
-      "team": "CRY",
+      "player": "Johan Manzambi",
+      "team": "AVL",
       "pos": "M",
       "fantasy_team": "Newcastle UN-HINGED",
       "benched": 7,
-      "started": 1,
+      "started": 8,
       "injured_reserve": 0,
-      "bench_pts": 57.0
-    },
-    {
-      "player": "Timothy Castagne",
-      "team": "FUL",
-      "pos": "D",
-      "fantasy_team": "Seanhampton FC",
-      "benched": 7,
-      "started": 4,
-      "injured_reserve": 0,
-      "bench_pts": 45.5
+      "bench_pts": 56.5
     }
   ]
 }
