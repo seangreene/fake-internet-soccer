@@ -126,7 +126,7 @@ gw,player_id,player,team,pos,Rk,Sta,Opp,FPts,FP/G,Ros,+/-,fantasy_team,fantasy_t
 1,061vk,Jaidon Anthony,BRF,M,99,NPSG,TOT 0<br/>@BRF 3 F,9.0,9.0,79%,+3%,Schadenasty's (Rafa),RAFA,Reserve
 1,06jgs,Adam Wharton,CRY,M,133,NUF🖕🏾,CRY 0<br/>@EVE 2 F,9.0,9.0,68%,-1%,Seanhampton FC,SHFC,Active
 1,06y9o,Igor Jesus,NOT,F,245,FA,LEE 1<br/>@NOT 0 F,9.0,9.0,63%,-5%,NikkiPSG FC,NPSG,Active
-1,03rxs,Harry Wilson,LEE,M,269,FA,LEE 1<br/>@NOT 0 F,9.0,9.0,45%,+4%,Schadenasty's (Rafa),RAFA,Active
+1,03rxs,Harry Wilson,LEE,M,269,BFC,LEE 1<br/>@NOT 0 F,9.0,9.0,45%,+4%,Schadenasty's (Rafa),RAFA,Active
 1,05unu,Romeo Lavia,CHE,M,184,FA,CHE 3<br/>@FUL 2 F,9.0,9.0,27%,-2%,Free agent,,
 1,0784p,Hayden Hackney,EVE,M,276,FA,CRY 0<br/>@EVE 2 F,9.0,9.0,21%,0%,ZacBurn Rovers FC,ZAC,Active
 1,06mw0,Nikola Milenkovic,NOT,D,241,FA,LEE 1<br/>@NOT 0 F,9.0,9.0,20%,-1%,West Thom United,WTU,Active
@@ -909,7 +909,7 @@ gw,player_id,player,team,pos,Rk,Sta,Opp,FPts,FP/G,Ros,+/-,fantasy_team,fantasy_t
 2,067x8,Nico O'Reilly,MCI,D,229,FA,MCI 4<br/>@CRY 1 F,5.5,5.5,73%,-1%,ZacBurn Rovers FC,ZAC,Active
 2,05akv,Tyrick Mitchell,CRY,D,127,RAFA,MCI 4<br/>@CRY 1 F,5.5,5.5,60%,-6%,Schadenasty's (Rafa),RAFA,Reserve
 2,052cb,Ian Maatsen,AVL,D,155,THOTS,ARS 1<br/>@AVL 0 F,5.5,5.5,46%,0%,Thottenham Hotsluts,THOTS,Active
-2,03rxs,Harry Wilson,LEE,M,269,FA,BRF 1<br/>@LEE 1 F,5.5,5.5,45%,+4%,Schadenasty's (Rafa),RAFA,Active
+2,03rxs,Harry Wilson,LEE,M,269,BFC,BRF 1<br/>@LEE 1 F,5.5,5.5,45%,+4%,Schadenasty's (Rafa),RAFA,Active
 2,06mpp,Mats Wieffer,BHA,D,317,FA,BHA 3<br/>@CHE 4 F,5.5,5.5,44%,+5%,ZacBurn Rovers FC,ZAC,Active
 2,0784x,Daizen Maeda,IPS,F,296,FA,IPS 2<br/>@MUN 5 F,5.5,5.5,25%,-1%,ZacBurn Rovers FC,ZAC,Active
 2,06ygm,Jair Cunha,NOT,D,116,FA,NOT 2<br/>@LIV 2 F,5.5,5.5,19%,+2%,Free agent,,
@@ -1696,7 +1696,7 @@ gw,player_id,player,team,pos,Rk,Sta,Opp,FPts,FP/G,Ros,+/-,fantasy_team,fantasy_t
 3,06yxe,Estevao,CHE,F,239,FA,CHE 1<br/>@ARS 2 F,2.0,2.0,77%,+9%,Free agent,,
 3,07877,Mamadou Sangaré,BRF,M,146,WTU,SUN 1<br/>@BRF 1 F,2.0,2.0,49%,-1%,Seanhampton FC,SHFC,Active
 3,076db,Brandon Thomas-Asante,COV,F,169,FA,COV 0<br/>@MCI 1 F,2.0,2.0,47%,+5%,Free agent,,
-3,03rxs,Harry Wilson,LEE,M,269,FA,LEE 1<br/>@BHA 1 F,2.0,2.0,45%,+4%,Schadenasty's (Rafa),RAFA,Reserve
+3,03rxs,Harry Wilson,LEE,M,269,BFC,LEE 1<br/>@BHA 1 F,2.0,2.0,45%,+4%,Schadenasty's (Rafa),RAFA,Reserve
 3,06zna,Dan Ndoye,NOT,F,199,FA,TOT 0<br/>@NOT 0 F,2.0,2.0,29%,+1%,NikkiPSG FC,NPSG,Active
 3,078t8,Abdoul Ouattara,IPS,D,153,FA,LIV 2<br/>@IPS 0 F,2.0,2.0,15%,-3%,Free agent,,
 3,078le,Pep Chavarría,CHE,D,234,FA,CHE 1<br/>@ARS 2 F,2.0,2.0,12%,-3%,Free agent,,
@@ -2435,7 +2435,7 @@ gw,player_id,player,team,pos,Rk,Sta,Opp,FPts,FP/G,Ros,+/-,fantasy_team,fantasy_t
 4,03fgo,Dominic Solanke,TOT,F,196,THOTS,EVE 0<br/>@TOT 0 F,1.0,1.0,82%,+1%,Thottenham Hotsluts,THOTS,Active
 4,06fuw,Djordje Petrovic,BOU,G,84,FA,BRF 2<br/>@BOU 2 F,1.0,1.0,57%,0%,ZacBurn Rovers FC,ZAC,Active
 4,06zxy,Benjamin Sesko,MUN,F,386,FA,MCI 1<br/>@MUN 0 F,1.0,1.0,51%,+1%,Free agent,,
-4,03rxs,Harry Wilson,LEE,M,269,FA,NEW 1<br/>@LEE 4 F,1.0,1.0,45%,+4%,Schadenasty's (Rafa),RAFA,Reserve
+4,03rxs,Harry Wilson,LEE,M,269,BFC,NEW 1<br/>@LEE 4 F,1.0,1.0,45%,+4%,Schadenasty's (Rafa),RAFA,Reserve
 4,076kd,Costinha,BHA,D,175,SHFC,BHA 5<br/>@COV 0 F,1.0,1.0,43%,+9%,Free agent,,
 4,070hj,Kevin,FUL,F,355,FA,FUL 0<br/>@LIV 0 F,1.0,1.0,30%,+16%,Free agent,,
 4,06yb9,Reinildo,SUN,D,91,FA,ARS 2<br/>@SUN 0 F,1.0,1.0,18%,+3%,Free agent,,
@@ -3207,7 +3207,7 @@ gw,player_id,player,team,pos,Rk,Sta,Opp,FPts,FP/G,Ros,+/-,fantasy_team,fantasy_t
 5,02lsa,Dan Burn,NEW,D,142,WTU,HUL 1<br/>@NEW 2 F,0.0,0.0,47%,+5%,Free agent,,
 5,06qq9,Luca Williams-Barnett,TOT,M,283,W <small>(Fri)</small>,AVL 3<br/>@TOT 2 F,0.0,0.0,47%,-2%,Free agent,,
 5,052cb,Ian Maatsen,AVL,D,155,THOTS,AVL 3<br/>@TOT 2 F,0.0,0.0,46%,0%,Thottenham Hotsluts,THOTS,Injured reserve
-5,03rxs,Harry Wilson,LEE,M,269,FA,CRY 0<br/>@LEE 0 F,0.0,0.0,45%,+4%,Schadenasty's (Rafa),RAFA,Reserve
+5,03rxs,Harry Wilson,LEE,M,269,BFC,CRY 0<br/>@LEE 0 F,0.0,0.0,45%,+4%,Schadenasty's (Rafa),RAFA,Reserve
 5,051k7,Reece James,CHE,D,360,FA,CHE 0<br/>@BRF 3 F,0.0,0.0,45%,0%,Free agent,,
 5,06l4i,Tyrique George,EVE,F,188,FA,IPS 0<br/>@EVE 1 F,0.0,0.0,44%,-5%,ZacBurn Rovers FC,ZAC,Active
 5,06mpp,Mats Wieffer,BHA,D,317,FA,ARS 0<br/>@BHA 3 F,0.0,0.0,44%,+5%,ZacBurn Rovers FC,ZAC,Injured reserve
@@ -3946,7 +3946,7 @@ gw,player_id,player,team,pos,Rk,Sta,Opp,FPts,FP/G,Ros,+/-,fantasy_team,fantasy_t
 6,06zbz,Hugo Ekitiké,LIV,F,527,FA,MCI 3<br/>@LIV 0 F,0.0,0.0,48%,+1%,Free agent,,
 6,06qq9,Luca Williams-Barnett,TOT,M,283,W <small>(Fri)</small>,TOT 1<br/>@MUN 1 F,0.0,0.0,47%,-2%,Free agent,,
 6,052cb,Ian Maatsen,AVL,D,155,THOTS,BRF 2<br/>@AVL 2 F,0.0,0.0,46%,0%,Thottenham Hotsluts,THOTS,Injured reserve
-6,03rxs,Harry Wilson,LEE,M,269,FA,LEE 1<br/>@ARS 2 F,0.0,0.0,45%,+4%,Schadenasty's (Rafa),RAFA,Reserve
+6,03rxs,Harry Wilson,LEE,M,269,BFC,LEE 1<br/>@ARS 2 F,0.0,0.0,45%,+4%,Schadenasty's (Rafa),RAFA,Reserve
 6,051k7,Reece James,CHE,D,360,FA,BOU 1<br/>@CHE 5 F,0.0,0.0,45%,0%,Free agent,,
 6,06mpp,Mats Wieffer,BHA,D,317,FA,BHA 2<br/>@SUN 0 F,0.0,0.0,44%,+5%,ZacBurn Rovers FC,ZAC,Reserve
 6,06r9w,Abdukodir Khusanov,MCI,D,173,FA,MCI 3<br/>@LIV 0 F,0.0,0.0,37%,-1%,Free agent,,
@@ -4666,7 +4666,7 @@ gw,player_id,player,team,pos,Rk,Sta,Opp,FPts,FP/G,Ros,+/-,fantasy_team,fantasy_t
 7,06zbz,Hugo Ekitiké,LIV,F,527,FA,LIV 2<br/>@BRF 1 F,0.0,0.0,48%,+1%,Free agent,,
 7,06qq9,Luca Williams-Barnett,TOT,M,283,W <small>(Fri)</small>,COV 1<br/>@TOT 3 F,0.0,0.0,47%,-2%,Free agent,,
 7,052cb,Ian Maatsen,AVL,D,155,THOTS,AVL 1<br/>@NEW 0 F,0.0,0.0,46%,0%,Thottenham Hotsluts,THOTS,Injured reserve
-7,03rxs,Harry Wilson,LEE,M,269,FA,MUN 1<br/>@LEE 1 F,0.0,0.0,45%,+4%,Free agent,,
+7,03rxs,Harry Wilson,LEE,M,269,BFC,MUN 1<br/>@LEE 1 F,0.0,0.0,45%,+4%,Free agent,,
 7,051k7,Reece James,CHE,D,360,FA,CHE 2<br/>@EVE 0 F,0.0,0.0,45%,0%,Free agent,,
 7,06mpp,Mats Wieffer,BHA,D,317,FA,CRY 0<br/>@BHA 5 F,0.0,0.0,44%,+5%,ZacBurn Rovers FC,ZAC,Reserve
 7,076kd,Costinha,BHA,D,175,SHFC,CRY 0<br/>@BHA 5 F,0.0,0.0,43%,+9%,Free agent,,
@@ -5184,7 +5184,7 @@ gw,player_id,player,team,pos,Rk,Sta,Opp,FPts,FP/G,Ros,+/-,fantasy_team,fantasy_t
 8,0435m,Granit Xhaka,SUN,M,170,FA,LEE 0<br/>@SUN 0 F,11.5,11.5,82%,-1%,NikkiPSG FC,NPSG,Active
 8,04lav,Ethan Ampadu,LEE,M,82,ZAC,LEE 0<br/>@SUN 0 F,11.5,11.5,81%,+2%,ZacBurn Rovers FC,ZAC,Reserve
 8,06ezb,Micky van de Ven,TOT,D,112,THOTS,TOT 2<br/>@CHE 0 F,11.5,11.5,64%,+1%,Thottenham Hotsluts,THOTS,Active
-8,03rxs,Harry Wilson,LEE,M,269,FA,LEE 0<br/>@SUN 0 F,11.5,11.5,45%,+4%,Free agent,,
+8,03rxs,Harry Wilson,LEE,M,269,BFC,LEE 0<br/>@SUN 0 F,11.5,11.5,45%,+4%,Free agent,,
 8,06mw0,Nikola Milenkovic,NOT,D,241,FA,NOT 1<br/>@IPS 1 F,11.5,11.5,20%,-1%,Free agent,,
 8,04fjz,Christian Walton,IPS,G,172,FA,NOT 1<br/>@IPS 1 F,11.5,11.5,5%,0%,Free agent,,
 8,078ml,Lucas Herrington,HUL,D,292,W <small>(Fri)</small>,BRF 1<br/>@HUL 1 F,11.5,11.5,1%,0%,Free agent,,
@@ -5928,7 +5928,7 @@ gw,player_id,player,team,pos,Rk,Sta,Opp,FPts,FP/G,Ros,+/-,fantasy_team,fantasy_t
 9,061ve,Ryan Christie,BOU,M,232,FA,LEE 0<br/>@BOU 2 F,9.5,9.5,5%,-1%,Free agent,,
 9,05y9n,Lewis Hall,NEW,D,18,NUF🖕🏾,EVE 1<br/>@NEW 0 F,9.0,9.0,100%,0%,Newcastle UN-HINGED,NUF🖕🏾,Active
 9,05uox,Christos Tzolis,ARS,F,181,CFC,ARS 1<br/>@LIV 0 F,9.0,9.0,91%,-1%,Seanhampton FC,SHFC,Active
-9,03rxs,Harry Wilson,LEE,M,269,FA,LEE 0<br/>@BOU 2 F,9.0,9.0,45%,+4%,Free agent,,
+9,03rxs,Harry Wilson,LEE,M,269,BFC,LEE 0<br/>@BOU 2 F,9.0,9.0,45%,+4%,Free agent,,
 9,05tr9,Mathias Jensen,BRF,M,272,FA,NOT 0<br/>@BRF 2 F,9.0,9.0,19%,-2%,Cheasle FC,CFC,Active
 9,06mx0,Leny Yoro,MUN,D,260,FA,MUN 0<br/>@CHE 2 F,9.0,9.0,5%,0%,Free agent,,
 9,072wq,Rayan,BOU,F,93,BFC,LEE 0<br/>@BOU 2 F,8.5,8.5,99%,0%,Benford FC,BFC,Active
@@ -6810,7 +6810,7 @@ gw,player_id,player,team,pos,Rk,Sta,Opp,FPts,FP/G,Ros,+/-,fantasy_team,fantasy_t
 10,06kqy,Ayden Heaven,MUN,D,385,FA,AVL 4<br/>@MUN 4 F,1.0,1.0,2%,0%,Free agent,,
 10,06cms,Sandro Tonali,TOT,M,166,THOTS,TOT 0<br/>@LEE 1 F,0.5,0.5,76%,-2%,Thottenham Hotsluts,THOTS,Active
 10,076db,Brandon Thomas-Asante,COV,F,169,FA,COV 1<br/>@EVE 3 F,0.5,0.5,47%,+5%,Free agent,,
-10,03rxs,Harry Wilson,LEE,M,269,FA,TOT 0<br/>@LEE 1 F,0.5,0.5,45%,+4%,Mattchester United,Champion,Reserve
+10,03rxs,Harry Wilson,LEE,M,269,BFC,TOT 0<br/>@LEE 1 F,0.5,0.5,45%,+4%,Mattchester United,Champion,Reserve
 10,0327r,Michael Keane,EVE,D,338,FA,COV 1<br/>@EVE 3 F,0.5,0.5,4%,0%,Free agent,,
 10,05g2o,Joao Pedro,CHE,F,159,WTU,CHE 0<br/>@SUN 1 F,0.0,0.0,100%,0%,West Thom United,WTU,Reserve
 10,068y0,Antoine Semenyo,MCI,F,180,RAFA,MCI 1<br/>@NOT 3 F,0.0,0.0,100%,0%,Schadenasty's (Rafa),RAFA,Injured reserve
@@ -7422,7 +7422,7 @@ gw,player_id,player,team,pos,Rk,Sta,Opp,FPts,FP/G,Ros,+/-,fantasy_team,fantasy_t
 11,0794m,Quinten Timber,CRY,M,237,FA,CRY 2<br/>@COV 3 F,8.0,8.0,7%,-1%,Free agent,,
 11,03r8x,Callum Wilson,BRF,F,327,FA,EVE 0<br/>@BRF 4 F,8.0,8.0,5%,-2%,Free agent,,
 11,06mgd,Abdul Fatawu,IPS,F,158,FA,IPS 0<br/>@TOT 2 F,7.5,7.5,50%,-3%,Free agent,,
-11,03rxs,Harry Wilson,LEE,M,269,FA,LEE 4<br/>@CHE 1 F,7.5,7.5,45%,+4%,Free agent,,
+11,03rxs,Harry Wilson,LEE,M,269,BFC,LEE 4<br/>@CHE 1 F,7.5,7.5,45%,+4%,Free agent,,
 11,04ug0,Sean Longstaff,LEE,M,218,FA,LEE 4<br/>@CHE 1 F,7.5,7.5,27%,-2%,Free agent,,
 11,04qor,Bernd Leno,FUL,G,94,FA,FUL 1<br/>@MCI 1 F,7.5,7.5,23%,-1%,Free agent,,
 11,076d7,Victor Torp,COV,M,220,FA,CRY 2<br/>@COV 3 F,7.5,7.5,17%,+4%,Free agent,,
@@ -8206,7 +8206,7 @@ gw,player_id,player,team,pos,Rk,Sta,Opp,FPts,FP/G,Ros,+/-,fantasy_team,fantasy_t
 12,078wn,Sidiki Cherif,COV,F,320,FA,COV 0<br/>@LEE 3 F,3.5,3.5,2%,-1%,Free agent,,
 12,05r9b,Martin Odegaard,ARS,M,40,NPSG,MCI 2<br/>@ARS 2 F,3.0,3.0,100%,0%,NikkiPSG FC,NPSG,Active
 12,078i7,Ronald Araujo,LIV,D,55,WTU,LIV 1<br/>@EVE 1 F,3.0,3.0,88%,0%,West Thom United,WTU,Reserve
-12,03rxs,Harry Wilson,LEE,M,269,FA,COV 0<br/>@LEE 3 F,3.0,3.0,45%,+4%,Free agent,,
+12,03rxs,Harry Wilson,LEE,M,269,BFC,COV 0<br/>@LEE 3 F,3.0,3.0,45%,+4%,Free agent,,
 12,0794f,David Affengruber,FUL,D,103,WTU,BOU 2<br/>@FUL 1 F,3.0,3.0,26%,-3%,West Thom United,WTU,Reserve
 12,02lk5,Jordan Henderson,CHE,M,224,FA,CHE 2<br/>@NOT 3 F,3.0,3.0,25%,-6%,Free agent,,
 12,066sd,Myles Lewis-Skelly,ARS,M,322,FA,MCI 2<br/>@ARS 2 F,3.0,3.0,18%,-1%,Free agent,,
@@ -8940,7 +8940,7 @@ gw,player_id,player,team,pos,Rk,Sta,Opp,FPts,FP/G,Ros,+/-,fantasy_team,fantasy_t
 13,05rb8,Moises Caicedo,CHE,M,179,SHFC,CRY 1<br/>@CHE 2 F,3.0,3.0,69%,+11%,Free agent,,
 13,05akv,Tyrick Mitchell,CRY,D,127,RAFA,CRY 1<br/>@CHE 2 F,3.0,3.0,60%,-6%,Schadenasty's (Rafa),RAFA,Active
 13,078wo,Nico Elvedi,LEE,D,71,ZAC,LEE 0<br/>@MCI 2 F,3.0,3.0,51%,+5%,ZacBurn Rovers FC,ZAC,Active
-13,03rxs,Harry Wilson,LEE,M,269,FA,LEE 0<br/>@MCI 2 F,3.0,3.0,45%,+4%,Free agent,,
+13,03rxs,Harry Wilson,LEE,M,269,BFC,LEE 0<br/>@MCI 2 F,3.0,3.0,45%,+4%,Free agent,,
 13,05nil,Leif Davis,IPS,D,96,FA,IPS 0<br/>@COV 2 F,3.0,3.0,44%,-6%,Seanhampton FC,SHFC,Active
 13,061va,Boubacar Kamara,AVL,M,150,NPSG,EVE 1<br/>@AVL 2 F,3.0,3.0,41%,-3%,Free agent,,
 13,02lk5,Jordan Henderson,CHE,M,224,FA,CRY 1<br/>@CHE 2 F,3.0,3.0,25%,-6%,Free agent,,
@@ -10158,7 +10158,7 @@ gw,player_id,player,team,pos,Rk,Sta,Opp,FPts,FP/G,Ros,+/-,fantasy_team,fantasy_t
 14,076d9,Ephron Mason-Clark,COV,M,332,FA,COV 1<br/>@MUN 3 F,-0.5,-0.5,4%,0%,Free agent,,
 14,06j20,Valentin Barco,CHE,D,378,FA,LIV 0<br/>@CHE 3 F,-0.5,-0.5,2%,0%,Free agent,,
 14,06fg0,Gustavo Hamer,COV,M,376,FA,COV 1<br/>@MUN 3 F,-1.0,-1.0,2%,0%,Free agent,,
-14,03rxs,Harry Wilson,LEE,M,269,FA,IPS 1<br/>@LEE 2 F,-2.0,-2.0,45%,+4%,Free agent,,
+14,03rxs,Harry Wilson,LEE,M,269,BFC,IPS 1<br/>@LEE 2 F,-2.0,-2.0,45%,+4%,Free agent,,
 14,066r9,Ehor Yarmolyuk,BRF,M,259,FA,MCI 1<br/>@BRF 1 F,-2.0,-2.0,3%,0%,Free agent,,
 14,078qg,Anan Khalaili,CRY,D,138,FA,CRY 3<br/>@AVL 3 F,-3.0,-3.0,37%,-4%,Free agent,,
 14,0793q,Bradley Barcola,LIV,F,186,Champion,LIV 0<br/>@CHE 3 F,-5.0,-5.0,85%,0%,Mattchester United,Champion,Reserve
@@ -10279,7 +10279,7 @@ gw,player_id,player,team,pos,Rk,Sta,Opp,FPts,FP/G,Ros,+/-,fantasy_team,fantasy_t
 15,070hb,Jaydee Canvot,CRY,D,190,FA,MUN 1<br/>@CRY 2 F,10.5,10.5,5%,0%,Free agent,,
 15,076d3,Jack Rudoni,COV,M,14,CFC,AVL 6<br/>@COV 0 F,10.0,10.0,86%,+1%,Cheasle FC,CFC,Active
 15,04e1e,Ben White,ARS,D,119,SHFC,BOU 1<br/>@ARS 4 F,10.0,10.0,82%,0%,Free agent,,
-15,03rxs,Harry Wilson,LEE,M,269,FA,LEE 0<br/>@LIV 0 F,10.0,10.0,45%,+4%,Free agent,,
+15,03rxs,Harry Wilson,LEE,M,269,BFC,LEE 0<br/>@LIV 0 F,10.0,10.0,45%,+4%,Free agent,,
 15,062p5,Levi Colwill,CHE,D,123,FA,CHE 3<br/>@MCI 3 F,10.0,10.0,43%,0%,Free agent,,
 15,061va,Boubacar Kamara,AVL,M,150,NPSG,AVL 6<br/>@COV 0 F,10.0,10.0,41%,-3%,NikkiPSG FC,NPSG,Active
 15,062h7,Tyler Adams,BOU,M,193,FA,BOU 1<br/>@ARS 4 F,10.0,10.0,13%,0%,Free agent,,

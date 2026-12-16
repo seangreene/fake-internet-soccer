@@ -1252,7 +1252,7 @@
       "benched": 10,
       "started": 5,
       "injured_reserve": 0,
-      "bench_pts": 45.5
+      "bench_pts": 47.5
     },
     {
       "player": "Jack Grealish",
@@ -1265,16 +1265,6 @@
       "bench_pts": 28.5
     },
     {
-      "player": "Jeremie Frimpong",
-      "team": "LIV",
-      "pos": "D",
-      "fantasy_team": "Thottenham Hotsluts",
-      "benched": 10,
-      "started": 5,
-      "injured_reserve": 0,
-      "bench_pts": 24.5
-    },
-    {
       "player": "Jack Hinshelwood",
       "team": "BHA",
       "pos": "M",
@@ -1285,6 +1275,16 @@
       "bench_pts": 14.5
     },
     {
+      "player": "Jeremie Frimpong",
+      "team": "LIV",
+      "pos": "D",
+      "fantasy_team": "Thottenham Hotsluts",
+      "benched": 9,
+      "started": 6,
+      "injured_reserve": 0,
+      "bench_pts": 23.5
+    },
+    {
       "player": "Yoane Wissa",
       "team": "NEW",
       "pos": "F",
@@ -1293,6 +1293,16 @@
       "started": 6,
       "injured_reserve": 0,
       "bench_pts": 16.0
+    },
+    {
+      "player": "Joao Pedro",
+      "team": "CHE",
+      "pos": "F",
+      "fantasy_team": "West Thom United",
+      "benched": 9,
+      "started": 6,
+      "injured_reserve": 0,
+      "bench_pts": 0.0
     },
     {
       "player": "Oliver McBurnie",
@@ -1313,16 +1323,6 @@
       "started": 1,
       "injured_reserve": 0,
       "bench_pts": 64.0
-    },
-    {
-      "player": "Joao Pedro",
-      "team": "CHE",
-      "pos": "F",
-      "fantasy_team": "West Thom United",
-      "benched": 8,
-      "started": 7,
-      "injured_reserve": 0,
-      "bench_pts": 0.0
     },
     {
       "player": "Daniel Munoz",
