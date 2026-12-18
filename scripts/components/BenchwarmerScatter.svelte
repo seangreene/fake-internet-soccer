@@ -117,7 +117,7 @@
     values={sizeKeyValues}
     {radius}
     label="Points per week"
-    note="Smallest dots = 0 or fewer points. Black circles indicate when a player scored more points than that week's average starter for his position."
+    note="Smallest dots = 0 or fewer points. Black circles indicate when a player scored more points than that week’s average starter for his position."
   />
 </div>
 
