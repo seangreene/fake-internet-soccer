@@ -12,3 +12,11 @@
     outline: none; // the .active outline shows focus instead
   }
 }
+
+// outline ring drawn on a dot (Scatter's `ring` prop)
+.scatter-group .dot-ring {
+  fill: none;
+  stroke: #333;
+  stroke-width: 1px;
+  pointer-events: none;
+}

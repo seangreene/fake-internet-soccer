@@ -10,7 +10,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 5,
       "FPts": 6.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 11.8
     },
     {
       "rank": 1,
@@ -20,7 +21,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 6,
       "FPts": 5.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 11.0
     },
     {
       "rank": 1,
@@ -30,7 +32,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 7,
       "FPts": 4.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 14.1
     },
     {
       "rank": 1,
@@ -40,7 +43,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 8,
       "FPts": 18.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.3
     },
     {
       "rank": 1,
@@ -50,7 +54,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 9,
       "FPts": 27.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 9.5
     },
     {
       "rank": 1,
@@ -60,7 +65,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 10,
       "FPts": 8.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 11.7
     },
     {
       "rank": 1,
@@ -70,7 +76,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 11,
       "FPts": 31.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 10.6
     },
     {
       "rank": 1,
@@ -80,7 +87,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 12,
       "FPts": 23.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 10.4
     },
     {
       "rank": 1,
@@ -90,7 +98,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 13,
       "FPts": 17.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 11.3
     },
     {
       "rank": 1,
@@ -100,7 +109,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 14,
       "FPts": 0.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 11.4
     },
     {
       "rank": 1,
@@ -110,7 +120,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 15,
       "FPts": 12.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 11.1
     },
     {
       "rank": 2,
@@ -120,7 +131,8 @@
       "fantasy_team": "Benford FC",
       "gw": 5,
       "FPts": 17.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 14.3
     },
     {
       "rank": 2,
@@ -130,7 +142,8 @@
       "fantasy_team": "Benford FC",
       "gw": 6,
       "FPts": 10.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 10.7
     },
     {
       "rank": 2,
@@ -140,7 +153,8 @@
       "fantasy_team": "Benford FC",
       "gw": 7,
       "FPts": 16.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 13.2
     },
     {
       "rank": 2,
@@ -150,7 +164,8 @@
       "fantasy_team": "Benford FC",
       "gw": 8,
       "FPts": 7.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 13.6
     },
     {
       "rank": 2,
@@ -160,7 +175,8 @@
       "fantasy_team": "Benford FC",
       "gw": 9,
       "FPts": 10.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 14.4
     },
     {
       "rank": 2,
@@ -170,7 +186,8 @@
       "fantasy_team": "Benford FC",
       "gw": 10,
       "FPts": 17.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 14.0
     },
     {
       "rank": 2,
@@ -180,7 +197,8 @@
       "fantasy_team": "Benford FC",
       "gw": 11,
       "FPts": 2.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.3
     },
     {
       "rank": 2,
@@ -190,7 +208,8 @@
       "fantasy_team": "Benford FC",
       "gw": 12,
       "FPts": 10.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.9
     },
     {
       "rank": 2,
@@ -200,7 +219,8 @@
       "fantasy_team": "Benford FC",
       "gw": 13,
       "FPts": 12.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 12.4
     },
     {
       "rank": 2,
@@ -210,7 +230,8 @@
       "fantasy_team": "Benford FC",
       "gw": 14,
       "FPts": 24.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 11.2
     },
     {
       "rank": 2,
@@ -220,7 +241,8 @@
       "fantasy_team": "Benford FC",
       "gw": 15,
       "FPts": 5.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 13.2
     },
     {
       "rank": 3,
@@ -230,7 +252,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 2,
       "FPts": 8.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 12.0
     },
     {
       "rank": 3,
@@ -240,7 +263,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 3,
       "FPts": 20.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.2
     },
     {
       "rank": 3,
@@ -250,7 +274,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 4,
       "FPts": 5.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 15.0
     },
     {
       "rank": 3,
@@ -260,7 +285,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 5,
       "FPts": 0.0,
-      "roster_status": "Injured reserve"
+      "roster_status": "Injured reserve",
+      "pos_avg": 14.3
     },
     {
       "rank": 3,
@@ -270,7 +296,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 6,
       "FPts": 9.5,
-      "roster_status": "Injured reserve"
+      "roster_status": "Injured reserve",
+      "pos_avg": 10.7
     },
     {
       "rank": 3,
@@ -280,7 +307,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 7,
       "FPts": 0.0,
-      "roster_status": "Injured reserve"
+      "roster_status": "Injured reserve",
+      "pos_avg": 13.2
     },
     {
       "rank": 3,
@@ -290,7 +318,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 8,
       "FPts": 0.0,
-      "roster_status": "Injured reserve"
+      "roster_status": "Injured reserve",
+      "pos_avg": 13.6
     },
     {
       "rank": 3,
@@ -300,7 +329,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 9,
       "FPts": 8.5,
-      "roster_status": "Injured reserve"
+      "roster_status": "Injured reserve",
+      "pos_avg": 14.4
     },
     {
       "rank": 3,
@@ -310,7 +340,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 10,
       "FPts": 8.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 14.0
     },
     {
       "rank": 3,
@@ -320,7 +351,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 11,
       "FPts": 18.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.3
     },
     {
       "rank": 3,
@@ -330,7 +362,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 12,
       "FPts": 6.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.9
     },
     {
       "rank": 3,
@@ -340,7 +373,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 13,
       "FPts": 21.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.4
     },
     {
       "rank": 3,
@@ -350,7 +384,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 14,
       "FPts": 19.5,
-      "roster_status": "Injured reserve"
+      "roster_status": "Injured reserve",
+      "pos_avg": 11.2
     },
     {
       "rank": 3,
@@ -360,7 +395,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 15,
       "FPts": 26.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 13.2
     },
     {
       "rank": 4,
@@ -370,7 +406,8 @@
       "fantasy_team": "Cheasle FC",
       "gw": 1,
       "FPts": 18.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 11.1
     },
     {
       "rank": 4,
@@ -380,7 +417,8 @@
       "fantasy_team": "Cheasle FC",
       "gw": 2,
       "FPts": 5.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 13.8
     },
     {
       "rank": 4,
@@ -390,7 +428,8 @@
       "fantasy_team": "Cheasle FC",
       "gw": 3,
       "FPts": 23.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 10.0
     },
     {
       "rank": 4,
@@ -400,7 +439,8 @@
       "fantasy_team": "Cheasle FC",
       "gw": 4,
       "FPts": 7.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 9.9
     },
     {
       "rank": 4,
@@ -410,7 +450,8 @@
       "fantasy_team": "Cheasle FC",
       "gw": 5,
       "FPts": 7.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 11.8
     },
     {
       "rank": 4,
@@ -420,7 +461,8 @@
       "fantasy_team": "Cheasle FC",
       "gw": 6,
       "FPts": 5.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 11.0
     },
     {
       "rank": 4,
@@ -430,7 +472,8 @@
       "fantasy_team": "Cheasle FC",
       "gw": 7,
       "FPts": 4.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 14.1
     },
     {
       "rank": 4,
@@ -440,7 +483,8 @@
       "fantasy_team": "Cheasle FC",
       "gw": 8,
       "FPts": 1.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.3
     },
     {
       "rank": 4,
@@ -450,7 +494,8 @@
       "fantasy_team": "Cheasle FC",
       "gw": 9,
       "FPts": 16.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 9.5
     },
     {
       "rank": 4,
@@ -460,7 +505,8 @@
       "fantasy_team": "Cheasle FC",
       "gw": 10,
       "FPts": 2.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 11.7
     },
     {
       "rank": 4,
@@ -470,7 +516,8 @@
       "fantasy_team": "Cheasle FC",
       "gw": 11,
       "FPts": 11.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 10.6
     },
     {
       "rank": 4,
@@ -480,7 +527,8 @@
       "fantasy_team": "Cheasle FC",
       "gw": 12,
       "FPts": 14.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 10.4
     },
     {
       "rank": 4,
@@ -490,7 +538,8 @@
       "fantasy_team": "Cheasle FC",
       "gw": 13,
       "FPts": -0.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 11.3
     },
     {
       "rank": 4,
@@ -500,7 +549,8 @@
       "fantasy_team": "Cheasle FC",
       "gw": 14,
       "FPts": 3.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 11.4
     },
     {
       "rank": 4,
@@ -510,7 +560,8 @@
       "fantasy_team": "Cheasle FC",
       "gw": 15,
       "FPts": 17.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 11.1
     },
     {
       "rank": 5,
@@ -520,7 +571,8 @@
       "fantasy_team": "Benford FC",
       "gw": 1,
       "FPts": 8.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 11.1
     },
     {
       "rank": 5,
@@ -530,7 +582,8 @@
       "fantasy_team": "Benford FC",
       "gw": 2,
       "FPts": 7.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 13.8
     },
     {
       "rank": 5,
@@ -540,7 +593,8 @@
       "fantasy_team": "Benford FC",
       "gw": 3,
       "FPts": 7.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 10.0
     },
     {
       "rank": 5,
@@ -550,7 +604,8 @@
       "fantasy_team": "Benford FC",
       "gw": 4,
       "FPts": 8.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 9.9
     },
     {
       "rank": 5,
@@ -560,7 +615,8 @@
       "fantasy_team": "Benford FC",
       "gw": 5,
       "FPts": 9.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 11.8
     },
     {
       "rank": 5,
@@ -570,7 +626,8 @@
       "fantasy_team": "Benford FC",
       "gw": 6,
       "FPts": 8.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 11.0
     },
     {
       "rank": 5,
@@ -580,7 +637,8 @@
       "fantasy_team": "Benford FC",
       "gw": 7,
       "FPts": 12.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 14.1
     },
     {
       "rank": 5,
@@ -590,7 +648,8 @@
       "fantasy_team": "Benford FC",
       "gw": 8,
       "FPts": 24.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.3
     },
     {
       "rank": 5,
@@ -600,7 +659,8 @@
       "fantasy_team": "Benford FC",
       "gw": 9,
       "FPts": 8.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 9.5
     },
     {
       "rank": 5,
@@ -610,7 +670,8 @@
       "fantasy_team": "Benford FC",
       "gw": 10,
       "FPts": 14.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 11.7
     },
     {
       "rank": 5,
@@ -620,7 +681,8 @@
       "fantasy_team": "Benford FC",
       "gw": 11,
       "FPts": 13.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 10.6
     },
     {
       "rank": 5,
@@ -630,7 +692,8 @@
       "fantasy_team": "Benford FC",
       "gw": 12,
       "FPts": 7.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 10.4
     },
     {
       "rank": 5,
@@ -640,7 +703,8 @@
       "fantasy_team": "Benford FC",
       "gw": 13,
       "FPts": 10.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 11.3
     },
     {
       "rank": 5,
@@ -650,7 +714,8 @@
       "fantasy_team": "Benford FC",
       "gw": 14,
       "FPts": 15.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 11.4
     },
     {
       "rank": 5,
@@ -660,7 +725,8 @@
       "fantasy_team": "Benford FC",
       "gw": 15,
       "FPts": 4.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 11.1
     },
     {
       "rank": 6,
@@ -670,7 +736,8 @@
       "fantasy_team": "ZacBurn Rovers FC",
       "gw": 1,
       "FPts": 5.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.6
     },
     {
       "rank": 6,
@@ -680,7 +747,8 @@
       "fantasy_team": "ZacBurn Rovers FC",
       "gw": 2,
       "FPts": 0.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.0
     },
     {
       "rank": 6,
@@ -690,7 +758,8 @@
       "fantasy_team": "ZacBurn Rovers FC",
       "gw": 3,
       "FPts": 2.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.2
     },
     {
       "rank": 6,
@@ -700,7 +769,8 @@
       "fantasy_team": "ZacBurn Rovers FC",
       "gw": 4,
       "FPts": 22.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 15.0
     },
     {
       "rank": 6,
@@ -710,7 +780,8 @@
       "fantasy_team": "ZacBurn Rovers FC",
       "gw": 5,
       "FPts": 4.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 14.3
     },
     {
       "rank": 6,
@@ -720,7 +791,8 @@
       "fantasy_team": "ZacBurn Rovers FC",
       "gw": 6,
       "FPts": 12.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 10.7
     },
     {
       "rank": 6,
@@ -730,7 +802,8 @@
       "fantasy_team": "ZacBurn Rovers FC",
       "gw": 7,
       "FPts": 7.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 13.2
     },
     {
       "rank": 6,
@@ -740,7 +813,8 @@
       "fantasy_team": "ZacBurn Rovers FC",
       "gw": 8,
       "FPts": 19.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 13.6
     },
     {
       "rank": 6,
@@ -750,7 +824,8 @@
       "fantasy_team": "ZacBurn Rovers FC",
       "gw": 9,
       "FPts": 7.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 14.4
     },
     {
       "rank": 6,
@@ -760,7 +835,8 @@
       "fantasy_team": "ZacBurn Rovers FC",
       "gw": 10,
       "FPts": 11.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 14.0
     },
     {
       "rank": 6,
@@ -770,7 +846,8 @@
       "fantasy_team": "ZacBurn Rovers FC",
       "gw": 11,
       "FPts": 7.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.3
     },
     {
       "rank": 6,
@@ -780,7 +857,8 @@
       "fantasy_team": "ZacBurn Rovers FC",
       "gw": 12,
       "FPts": 14.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.9
     },
     {
       "rank": 6,
@@ -790,7 +868,8 @@
       "fantasy_team": "ZacBurn Rovers FC",
       "gw": 13,
       "FPts": 16.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.4
     },
     {
       "rank": 6,
@@ -800,7 +879,8 @@
       "fantasy_team": "ZacBurn Rovers FC",
       "gw": 14,
       "FPts": 21.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 11.2
     },
     {
       "rank": 6,
@@ -810,7 +890,8 @@
       "fantasy_team": "ZacBurn Rovers FC",
       "gw": 15,
       "FPts": 3.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 13.2
     },
     {
       "rank": 7,
@@ -820,7 +901,8 @@
       "fantasy_team": "Newcastle UN-HINGED",
       "gw": 7,
       "FPts": 7.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 10.8
     },
     {
       "rank": 7,
@@ -830,7 +912,8 @@
       "fantasy_team": "Newcastle UN-HINGED",
       "gw": 8,
       "FPts": 8.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 10.5
     },
     {
       "rank": 7,
@@ -840,7 +923,8 @@
       "fantasy_team": "Newcastle UN-HINGED",
       "gw": 9,
       "FPts": 7.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.4
     },
     {
       "rank": 7,
@@ -850,7 +934,8 @@
       "fantasy_team": "Newcastle UN-HINGED",
       "gw": 10,
       "FPts": 9.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 13.0
     },
     {
       "rank": 7,
@@ -860,7 +945,8 @@
       "fantasy_team": "Newcastle UN-HINGED",
       "gw": 11,
       "FPts": 4.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 15.0
     },
     {
       "rank": 7,
@@ -870,7 +956,8 @@
       "fantasy_team": "Newcastle UN-HINGED",
       "gw": 12,
       "FPts": 24.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 13.1
     },
     {
       "rank": 7,
@@ -880,7 +967,8 @@
       "fantasy_team": "Newcastle UN-HINGED",
       "gw": 13,
       "FPts": 1.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 13.3
     },
     {
       "rank": 7,
@@ -890,7 +978,8 @@
       "fantasy_team": "Newcastle UN-HINGED",
       "gw": 14,
       "FPts": 2.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.2
     },
     {
       "rank": 7,
@@ -900,7 +989,8 @@
       "fantasy_team": "Newcastle UN-HINGED",
       "gw": 15,
       "FPts": 7.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 14.1
     },
     {
       "rank": 8,
@@ -910,7 +1000,8 @@
       "fantasy_team": "Newcastle UN-HINGED",
       "gw": 7,
       "FPts": 5.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 10.8
     },
     {
       "rank": 8,
@@ -920,7 +1011,8 @@
       "fantasy_team": "Newcastle UN-HINGED",
       "gw": 8,
       "FPts": 19.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 10.5
     },
     {
       "rank": 8,
@@ -930,7 +1022,8 @@
       "fantasy_team": "Newcastle UN-HINGED",
       "gw": 9,
       "FPts": 6.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.4
     },
     {
       "rank": 8,
@@ -940,7 +1033,8 @@
       "fantasy_team": "Newcastle UN-HINGED",
       "gw": 10,
       "FPts": 26.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 13.0
     },
     {
       "rank": 8,
@@ -950,7 +1044,8 @@
       "fantasy_team": "Newcastle UN-HINGED",
       "gw": 11,
       "FPts": 7.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 15.0
     },
     {
       "rank": 8,
@@ -960,7 +1055,8 @@
       "fantasy_team": "Newcastle UN-HINGED",
       "gw": 12,
       "FPts": 17.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 13.1
     },
     {
       "rank": 8,
@@ -970,7 +1066,8 @@
       "fantasy_team": "Newcastle UN-HINGED",
       "gw": 13,
       "FPts": 9.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 13.3
     },
     {
       "rank": 8,
@@ -980,7 +1077,8 @@
       "fantasy_team": "Newcastle UN-HINGED",
       "gw": 14,
       "FPts": 13.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 12.2
     },
     {
       "rank": 8,
@@ -990,7 +1088,8 @@
       "fantasy_team": "Newcastle UN-HINGED",
       "gw": 15,
       "FPts": 27.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 14.1
     },
     {
       "rank": 9,
@@ -1000,7 +1099,8 @@
       "fantasy_team": "West Thom United",
       "gw": 1,
       "FPts": 3.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 12.4
     },
     {
       "rank": 9,
@@ -1010,7 +1110,8 @@
       "fantasy_team": "West Thom United",
       "gw": 2,
       "FPts": 14.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 13.9
     },
     {
       "rank": 9,
@@ -1020,7 +1121,8 @@
       "fantasy_team": "West Thom United",
       "gw": 3,
       "FPts": 18.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 11.2
     },
     {
       "rank": 9,
@@ -1030,7 +1132,8 @@
       "fantasy_team": "West Thom United",
       "gw": 4,
       "FPts": 8.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 13.6
     },
     {
       "rank": 9,
@@ -1040,7 +1143,8 @@
       "fantasy_team": "West Thom United",
       "gw": 5,
       "FPts": 23.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 11.9
     },
     {
       "rank": 9,
@@ -1050,7 +1154,8 @@
       "fantasy_team": "West Thom United",
       "gw": 6,
       "FPts": 10.0,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.4
     },
     {
       "rank": 9,
@@ -1060,7 +1165,8 @@
       "fantasy_team": "West Thom United",
       "gw": 7,
       "FPts": 7.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 10.8
     },
     {
       "rank": 9,
@@ -1070,7 +1176,8 @@
       "fantasy_team": "West Thom United",
       "gw": 8,
       "FPts": 15.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 10.5
     },
     {
       "rank": 9,
@@ -1080,7 +1187,8 @@
       "fantasy_team": "West Thom United",
       "gw": 9,
       "FPts": 17.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 12.4
     },
     {
       "rank": 9,
@@ -1090,7 +1198,8 @@
       "fantasy_team": "West Thom United",
       "gw": 10,
       "FPts": 22.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 13.0
     },
     {
       "rank": 9,
@@ -1100,7 +1209,8 @@
       "fantasy_team": "West Thom United",
       "gw": 11,
       "FPts": 13.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 15.0
     },
     {
       "rank": 9,
@@ -1110,7 +1220,8 @@
       "fantasy_team": "West Thom United",
       "gw": 12,
       "FPts": 1.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 13.1
     },
     {
       "rank": 9,
@@ -1120,7 +1231,8 @@
       "fantasy_team": "West Thom United",
       "gw": 13,
       "FPts": 0.0,
-      "roster_status": "Injured reserve"
+      "roster_status": "Injured reserve",
+      "pos_avg": 13.3
     },
     {
       "rank": 9,
@@ -1130,7 +1242,8 @@
       "fantasy_team": "West Thom United",
       "gw": 14,
       "FPts": 0.0,
-      "roster_status": "Injured reserve"
+      "roster_status": "Injured reserve",
+      "pos_avg": 12.2
     },
     {
       "rank": 9,
@@ -1140,7 +1253,8 @@
       "fantasy_team": "West Thom United",
       "gw": 15,
       "FPts": 0.0,
-      "roster_status": "Injured reserve"
+      "roster_status": "Injured reserve",
+      "pos_avg": 14.1
     },
     {
       "rank": 10,
@@ -1150,7 +1264,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 6,
       "FPts": 14.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 12.4
     },
     {
       "rank": 10,
@@ -1160,7 +1275,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 7,
       "FPts": 29.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 10.8
     },
     {
       "rank": 10,
@@ -1170,7 +1286,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 8,
       "FPts": 10.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 10.5
     },
     {
       "rank": 10,
@@ -1180,7 +1297,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 9,
       "FPts": 18.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 12.4
     },
     {
       "rank": 10,
@@ -1190,7 +1308,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 10,
       "FPts": 11.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 13.0
     },
     {
       "rank": 10,
@@ -1200,7 +1319,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 11,
       "FPts": 4.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 15.0
     },
     {
       "rank": 10,
@@ -1210,7 +1330,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 12,
       "FPts": 5.0,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 13.1
     },
     {
       "rank": 10,
@@ -1220,7 +1341,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 13,
       "FPts": 7.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 13.3
     },
     {
       "rank": 10,
@@ -1230,7 +1352,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 14,
       "FPts": 6.5,
-      "roster_status": "Active"
+      "roster_status": "Active",
+      "pos_avg": 12.2
     },
     {
       "rank": 10,
@@ -1240,7 +1363,8 @@
       "fantasy_team": "NikkiPSG FC",
       "gw": 15,
       "FPts": 2.5,
-      "roster_status": "Reserve"
+      "roster_status": "Reserve",
+      "pos_avg": 14.1
     }
   ],
   "stacked": [

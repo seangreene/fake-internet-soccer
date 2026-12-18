@@ -31,6 +31,8 @@
     points: +d.FPts,
     gw: +d.gw,
     roster_status: d.roster_status, // for the dot colors
+    pos_avg: +d.pos_avg, // that week's average for starters at his position
+
   }));
 
   // 2. Each player's total points while benched: Map { 1 => 155.5, ... }
@@ -95,9 +97,15 @@
   // 'Reserve' -> 'Benched' etc., the same words as the legend
   const statusLabels = Object.fromEntries(legendItems.map((it) => [it.key, it.label]));
   const fmtPoints = (n) => n.toLocaleString('en-US', { maximumFractionDigits: 1 });
+  // Weeks he scored more than the average starter at his position. Those dots get a ring the
+  // size of that average, so the colored band outside the ring is how much he beat it by.
+  // Not on injured-reserve weeks.
+  const beatAvg = (d) => d.roster_status !== 'Injured reserve' && d.points > d.pos_avg;
   // Same facts as the tooltip, for screen readers
   const dotLabel = (d) =>
-    `${d.player}, gameweek ${d.gw}: ${statusLabels[d.roster_status] ?? d.roster_status}, ${fmtPoints(d.points)} FPts`;
+    `${d.player}, gameweek ${d.gw}: ${statusLabels[d.roster_status] ?? d.roster_status}, ${fmtPoints(d.points)} FPts` +
+    (beatAvg(d) ? `, beat the average starter at ${d.pos}` : '');
+
 
 
 </script>
@@ -109,13 +117,13 @@
     values={sizeKeyValues}
     {radius}
     label="Points per week"
-    note="Smallest dots = 0 or fewer points"
+    note="Smallest dots = 0 or fewer points. Black circles indicate when a player scored more points than that week's average starter for his position."
   />
 </div>
 
 <div class="bench-chart scatter" class:stack-labels={stackLabels} bind:clientWidth={width}>
   <LayerCake
-    padding={{ top: stackLabels ? 30 : 10, right: 5, bottom: 20, left: stackLabels ? 0 : 290 }}
+    padding={{ top: stackLabels ? 30 : 10, right: 5, bottom: 20, left: stackLabels ? 0 : 300 }}
     x={xKey}
     y={yKey}
     r={rKey}
@@ -130,23 +138,26 @@
     <Svg>
       <AxisX ticks={oddWeeks} />
       <!-- stacked: labels sit above the dots, lifted clear of the biggest one plus a 6px gap -->
-      <!-- gridlines: a rule along each row, through the middle of its dots -->
+      <!-- gridlines: a rule along each row, through the middle of its dots.
+           tickGutter: room between the labels and week 1's biggest dots (desktop) -->
       <AxisY
         format={(rank) => names.get(rank)}
         labelPosition={stackLabels ? 'above' : 'even'}
+        tickGutter={stackLabels ? 0 : 12}
         dy={stackLabels ? -(rMax + 6) : 0}
       />
     </Svg>
 
     <Svg>
-      <ScatterSvg {fill} label={dotLabel} on:hover={(e) => (tip = e.detail)} />
+      <ScatterSvg {fill} ring={(d) => (beatAvg(d) ? d.pos_avg : null)} label={dotLabel} on:hover={(e) => (tip = e.detail)} />
     </Svg>
 
     <Html pointerEvents={false}>
       {#if tip}
         <Tooltip x={tip.x} y={tip.y} align={tip.align}>
           <strong>{tip.row.player}</strong> · GW {tip.row.gw}<br />
-          {statusLabels[tip.row.roster_status] ?? tip.row.roster_status} · {fmtPoints(tip.row.points)} FPts
+          {statusLabels[tip.row.roster_status] ?? tip.row.roster_status} · {fmtPoints(tip.row.points)} FPts<br />
+          Avg. starting {tip.row.pos}: {fmtPoints(tip.row.pos_avg)} FPts
         </Tooltip>
       {/if}
     </Html>

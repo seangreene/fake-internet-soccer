@@ -12,7 +12,7 @@
   import { createEventDispatcher, getContext } from 'svelte';
 
   // Layer Cake 8 shares its values as Svelte stores; read them with $
-  const { data, xGet, yGet, rGet, xScale, yScale, width } = getContext('LayerCake');
+  const { data, xGet, yGet, rGet, rScale, xScale, yScale, width } = getContext('LayerCake');
 
   /** A fixed radius in pixels. Leave it out to size the circles with Layer Cake's r scale. */
   export let r = undefined;
@@ -22,6 +22,9 @@
   export let stroke = '#000';
   /** The circle's stroke width in pixels */
   export let strokeWidth = 0;
+  /** Optional: (d) => a value to draw as an outline ring centered on the dot, sized with the
+   *  same r scale as the dots; return null for no ring */
+  export let ring = null;
   /** Accessible name for each dot, as a function of the row */
   export let label = () => '';
 
@@ -72,4 +75,11 @@
       on:keydown={(e) => (e.key === 'Enter' || e.key === ' ') && show(d)}
     />
   {/each}
+  <!-- Rings go on top of every dot so a neighbor never covers one. They ignore the pointer,
+       so hovering still hits the dot underneath. -->
+  {#if ring}
+    {#each $data.filter((d) => ring(d) != null) as d}
+      <circle class="dot-ring" cx={cx(d)} cy={cy(d)} r={$rScale(ring(d))} />
+    {/each}
+  {/if}
 </g>
