@@ -1,6 +1,6 @@
 {
   "season": "16",
-  "latest_gw": 15,
+  "latest_gw": 16,
   "fumbles": [
     {
       "gw": 15,
@@ -56,7 +56,7 @@
       "gw": 9,
       "player": "Yasin Ayari",
       "FPts": 25.5,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 8,
@@ -143,6 +143,16 @@
       "rank": 14
     },
     {
+      "gw": 16,
+      "player": "Jayden Bogle",
+      "FPts": 20.5,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 11,
+      "week_picked": 5,
+      "rank": 14
+    },
+    {
       "gw": 2,
       "player": "Youri Tielemans",
       "FPts": 19.5,
@@ -150,57 +160,57 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 15
+      "rank": 16
     },
     {
       "gw": 5,
       "player": "Kristoffer Ajer",
       "FPts": 19.0,
       "dropped_by": "West Thom United",
-      "new_team": "NikkiPSG FC",
+      "new_team": "Deloo City AFC",
       "dropped_after_n_weeks": 2,
       "week_picked": 3,
-      "rank": 16
+      "rank": 17
     },
     {
       "gw": 4,
       "player": "Justin Kluivert",
       "FPts": 18.5,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Cheasle FC",
       "dropped_after_n_weeks": 1,
       "week_picked": 3,
-      "rank": 17
+      "rank": 18
     },
     {
       "gw": 5,
       "player": "Thierno Barry",
       "FPts": 18.5,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Newcastle UN-HINGED",
       "dropped_after_n_weeks": 3,
       "week_picked": 2,
-      "rank": 17
+      "rank": 18
     },
     {
       "gw": 15,
       "player": "Milos Kerkez",
       "FPts": 18.5,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 14,
-      "rank": 17
+      "rank": 18
     },
     {
       "gw": 3,
       "player": "Jeremy Jacquet",
       "FPts": 18.0,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 1,
-      "rank": 20
+      "rank": 21
     },
     {
       "gw": 7,
@@ -210,7 +220,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 3,
-      "rank": 21
+      "rank": 22
     },
     {
       "gw": 13,
@@ -220,7 +230,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 3,
       "week_picked": 10,
-      "rank": 21
+      "rank": 22
     },
     {
       "gw": 2,
@@ -230,7 +240,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 23
+      "rank": 24
+    },
+    {
+      "gw": 16,
+      "player": "Ethan Pinnock",
+      "FPts": 15.5,
+      "dropped_by": "Schadenasty's (Rafa)",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 13,
+      "rank": 25
     },
     {
       "gw": 5,
@@ -240,7 +260,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 1,
-      "rank": 24
+      "rank": 26
+    },
+    {
+      "gw": 16,
+      "player": "Stephen Mfuni",
+      "FPts": 15.0,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 13,
+      "rank": 26
     },
     {
       "gw": 5,
@@ -250,7 +280,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 3,
       "week_picked": 2,
-      "rank": 25
+      "rank": 28
     },
     {
       "gw": 8,
@@ -260,7 +290,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 7,
-      "rank": 25
+      "rank": 28
     },
     {
       "gw": 11,
@@ -270,7 +300,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 10,
-      "rank": 25
+      "rank": 28
     },
     {
       "gw": 12,
@@ -280,7 +310,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 11,
-      "rank": 25
+      "rank": 28
     },
     {
       "gw": 13,
@@ -290,7 +320,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 12,
-      "rank": 25
+      "rank": 28
     },
     {
       "gw": 2,
@@ -300,7 +330,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 30
+      "rank": 33
     },
     {
       "gw": 3,
@@ -310,7 +340,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 1,
-      "rank": 30
+      "rank": 33
     },
     {
       "gw": 15,
@@ -320,7 +350,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 14,
-      "rank": 30
+      "rank": 33
     },
     {
       "gw": 10,
@@ -330,7 +360,7 @@
       "new_team": "West Thom United",
       "dropped_after_n_weeks": 4,
       "week_picked": 6,
-      "rank": 33
+      "rank": 36
     },
     {
       "gw": 13,
@@ -340,7 +370,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 12,
-      "rank": 33
+      "rank": 36
+    },
+    {
+      "gw": 16,
+      "player": "Diogo Dalot",
+      "FPts": 13.5,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 15,
+      "rank": 36
     },
     {
       "gw": 4,
@@ -350,17 +390,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 2,
-      "rank": 35
+      "rank": 39
     },
     {
       "gw": 14,
       "player": "Justin Kluivert",
       "FPts": 12.0,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 13,
-      "rank": 36
+      "rank": 40
     },
     {
       "gw": 9,
@@ -370,7 +410,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 8,
       "week_picked": 1,
-      "rank": 37
+      "rank": 41
     },
     {
       "gw": 9,
@@ -380,17 +420,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 5,
-      "rank": 37
+      "rank": 41
     },
     {
       "gw": 13,
       "player": "Omar Marmoush",
       "FPts": 11.5,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 12,
-      "rank": 37
+      "rank": 41
     },
     {
       "gw": 3,
@@ -400,7 +440,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 2,
-      "rank": 40
+      "rank": 44
     },
     {
       "gw": 3,
@@ -410,7 +450,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 1,
-      "rank": 40
+      "rank": 44
     },
     {
       "gw": 5,
@@ -420,7 +460,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 1,
-      "rank": 40
+      "rank": 44
     },
     {
       "gw": 10,
@@ -430,7 +470,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 9,
-      "rank": 40
+      "rank": 44
     },
     {
       "gw": 12,
@@ -440,17 +480,27 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 10,
-      "rank": 40
+      "rank": 44
+    },
+    {
+      "gw": 16,
+      "player": "Regan Slater",
+      "FPts": 11.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "West Thom United",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 12,
+      "rank": 44
     },
     {
       "gw": 3,
       "player": "Alexis Mac Allister",
       "FPts": 10.5,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 1,
-      "rank": 45
+      "rank": 50
     },
     {
       "gw": 3,
@@ -460,7 +510,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 1,
-      "rank": 45
+      "rank": 50
     },
     {
       "gw": 11,
@@ -470,7 +520,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 3,
       "week_picked": 8,
-      "rank": 45
+      "rank": 50
     },
     {
       "gw": 13,
@@ -480,7 +530,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 12,
-      "rank": 45
+      "rank": 50
     },
     {
       "gw": 14,
@@ -490,7 +540,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 13,
-      "rank": 45
+      "rank": 50
     },
     {
       "gw": 6,
@@ -500,7 +550,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 2,
-      "rank": 50
+      "rank": 55
     },
     {
       "gw": 8,
@@ -510,17 +560,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 6,
       "week_picked": 2,
-      "rank": 50
+      "rank": 55
     },
     {
       "gw": 15,
       "player": "Ben White",
       "FPts": 10.0,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 14,
-      "rank": 50
+      "rank": 55
     },
     {
       "gw": 2,
@@ -530,7 +580,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 53
+      "rank": 58
     },
     {
       "gw": 2,
@@ -540,7 +590,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 53
+      "rank": 58
     },
     {
       "gw": 7,
@@ -550,17 +600,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 5,
       "week_picked": 2,
-      "rank": 53
+      "rank": 58
     },
     {
       "gw": 8,
       "player": "Regan Slater",
       "FPts": 9.5,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 4,
-      "rank": 53
+      "rank": 58
     },
     {
       "gw": 9,
@@ -570,7 +620,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 5,
-      "rank": 53
+      "rank": 58
     },
     {
       "gw": 12,
@@ -580,7 +630,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 8,
-      "rank": 53
+      "rank": 58
+    },
+    {
+      "gw": 16,
+      "player": "Lukas Hornícek",
+      "FPts": 9.5,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 13,
+      "rank": 58
     },
     {
       "gw": 2,
@@ -590,7 +650,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 59
+      "rank": 65
     },
     {
       "gw": 2,
@@ -600,7 +660,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 59
+      "rank": 65
     },
     {
       "gw": 2,
@@ -610,7 +670,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 59
+      "rank": 65
     },
     {
       "gw": 6,
@@ -620,7 +680,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 3,
       "week_picked": 3,
-      "rank": 59
+      "rank": 65
     },
     {
       "gw": 13,
@@ -630,7 +690,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 12,
-      "rank": 59
+      "rank": 65
     },
     {
       "gw": 15,
@@ -640,7 +700,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 14,
-      "rank": 59
+      "rank": 65
     },
     {
       "gw": 3,
@@ -650,7 +710,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 2,
-      "rank": 65
+      "rank": 71
     },
     {
       "gw": 6,
@@ -660,7 +720,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 4,
-      "rank": 65
+      "rank": 71
     },
     {
       "gw": 8,
@@ -670,7 +730,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 7,
-      "rank": 65
+      "rank": 71
     },
     {
       "gw": 9,
@@ -680,7 +740,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 7,
-      "rank": 65
+      "rank": 71
     },
     {
       "gw": 9,
@@ -690,17 +750,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 8,
       "week_picked": 1,
-      "rank": 65
+      "rank": 71
     },
     {
       "gw": 12,
       "player": "Jair Cunha",
       "FPts": 8.5,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 11,
-      "rank": 65
+      "rank": 71
     },
     {
       "gw": 13,
@@ -710,7 +770,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 11,
-      "rank": 65
+      "rank": 71
     },
     {
       "gw": 13,
@@ -720,7 +780,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 3,
       "week_picked": 10,
-      "rank": 65
+      "rank": 71
     },
     {
       "gw": 15,
@@ -730,7 +790,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 14,
-      "rank": 65
+      "rank": 71
     },
     {
       "gw": 5,
@@ -740,17 +800,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 1,
-      "rank": 74
+      "rank": 80
     },
     {
       "gw": 8,
       "player": "Myles Lewis-Skelly",
       "FPts": 8.0,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 7,
       "week_picked": 1,
-      "rank": 74
+      "rank": 80
     },
     {
       "gw": 9,
@@ -760,7 +820,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 6,
       "week_picked": 3,
-      "rank": 74
+      "rank": 80
     },
     {
       "gw": 10,
@@ -770,17 +830,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 9,
       "week_picked": 1,
-      "rank": 74
+      "rank": 80
     },
     {
       "gw": 4,
       "player": "Harry Maguire",
       "FPts": 7.5,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 3,
-      "rank": 78
+      "rank": 84
     },
     {
       "gw": 6,
@@ -790,7 +850,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 5,
       "week_picked": 1,
-      "rank": 78
+      "rank": 84
     },
     {
       "gw": 10,
@@ -800,7 +860,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 3,
       "week_picked": 7,
-      "rank": 78
+      "rank": 84
     },
     {
       "gw": 10,
@@ -810,7 +870,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 9,
-      "rank": 78
+      "rank": 84
     },
     {
       "gw": 11,
@@ -820,7 +880,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 10,
-      "rank": 78
+      "rank": 84
     },
     {
       "gw": 11,
@@ -830,7 +890,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 10,
       "week_picked": 1,
-      "rank": 78
+      "rank": 84
     },
     {
       "gw": 14,
@@ -840,17 +900,27 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 13,
-      "rank": 78
+      "rank": 84
+    },
+    {
+      "gw": 16,
+      "player": "Moises Caicedo",
+      "FPts": 7.5,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 15,
+      "rank": 84
     },
     {
       "gw": 6,
       "player": "Granit Xhaka",
       "FPts": 7.0,
       "dropped_by": "Seanhampton FC",
-      "new_team": "NikkiPSG FC",
+      "new_team": "Deloo City AFC",
       "dropped_after_n_weeks": 5,
       "week_picked": 1,
-      "rank": 85
+      "rank": 92
     },
     {
       "gw": 7,
@@ -860,7 +930,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 6,
       "week_picked": 1,
-      "rank": 85
+      "rank": 92
     },
     {
       "gw": 8,
@@ -870,7 +940,7 @@
       "new_team": "Benford FC",
       "dropped_after_n_weeks": 1,
       "week_picked": 7,
-      "rank": 85
+      "rank": 92
     },
     {
       "gw": 10,
@@ -880,7 +950,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 9,
-      "rank": 85
+      "rank": 92
     },
     {
       "gw": 12,
@@ -890,7 +960,7 @@
       "new_team": "ZacBurn Rovers FC",
       "dropped_after_n_weeks": 2,
       "week_picked": 10,
-      "rank": 85
+      "rank": 92
     },
     {
       "gw": 13,
@@ -900,7 +970,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 12,
-      "rank": 85
+      "rank": 92
+    },
+    {
+      "gw": 16,
+      "player": "Milan van Ewijk",
+      "FPts": 7.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 8,
+      "week_picked": 8,
+      "rank": 92
     },
     {
       "gw": 6,
@@ -910,7 +990,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 3,
       "week_picked": 3,
-      "rank": 91
+      "rank": 99
     },
     {
       "gw": 7,
@@ -920,7 +1000,7 @@
       "new_team": "Mattchester United",
       "dropped_after_n_weeks": 6,
       "week_picked": 1,
-      "rank": 91
+      "rank": 99
     },
     {
       "gw": 9,
@@ -930,7 +1010,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 5,
       "week_picked": 4,
-      "rank": 91
+      "rank": 99
     },
     {
       "gw": 12,
@@ -940,7 +1020,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 11,
-      "rank": 91
+      "rank": 99
     },
     {
       "gw": 3,
@@ -950,7 +1030,7 @@
       "new_team": "Benford FC",
       "dropped_after_n_weeks": 2,
       "week_picked": 1,
-      "rank": 95
+      "rank": 103
     },
     {
       "gw": 4,
@@ -960,7 +1040,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 3,
       "week_picked": 1,
-      "rank": 95
+      "rank": 103
     },
     {
       "gw": 10,
@@ -970,7 +1050,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 8,
-      "rank": 95
+      "rank": 103
     },
     {
       "gw": 4,
@@ -980,7 +1060,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 3,
-      "rank": 98
+      "rank": 106
     },
     {
       "gw": 9,
@@ -990,7 +1070,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 8,
-      "rank": 98
+      "rank": 106
     },
     {
       "gw": 15,
@@ -1000,7 +1080,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 9,
       "week_picked": 6,
-      "rank": 98
+      "rank": 106
+    },
+    {
+      "gw": 16,
+      "player": "Jack Grealish",
+      "FPts": 5.5,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 15,
+      "week_picked": 1,
+      "rank": 106
     },
     {
       "gw": 3,
@@ -1010,7 +1100,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 1,
-      "rank": 101
+      "rank": 110
     },
     {
       "gw": 4,
@@ -1020,17 +1110,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 3,
       "week_picked": 1,
-      "rank": 101
+      "rank": 110
     },
     {
       "gw": 4,
       "player": "Ibrahim Mbaye",
       "FPts": 5.0,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 3,
-      "rank": 101
+      "rank": 110
     },
     {
       "gw": 7,
@@ -1040,7 +1130,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 5,
-      "rank": 101
+      "rank": 110
     },
     {
       "gw": 8,
@@ -1050,7 +1140,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 5,
       "week_picked": 3,
-      "rank": 101
+      "rank": 110
     },
     {
       "gw": 11,
@@ -1060,7 +1150,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 7,
-      "rank": 101
+      "rank": 110
     },
     {
       "gw": 14,
@@ -1070,7 +1160,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 13,
-      "rank": 101
+      "rank": 110
     },
     {
       "gw": 3,
@@ -1080,7 +1170,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 1,
-      "rank": 108
+      "rank": 117
     },
     {
       "gw": 3,
@@ -1090,17 +1180,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 2,
-      "rank": 108
+      "rank": 117
     },
     {
       "gw": 6,
       "player": "Kobbie Mainoo",
       "FPts": 4.5,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 5,
-      "rank": 108
+      "rank": 117
     },
     {
       "gw": 10,
@@ -1110,7 +1200,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 9,
-      "rank": 108
+      "rank": 117
     },
     {
       "gw": 12,
@@ -1120,7 +1210,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 11,
       "week_picked": 1,
-      "rank": 108
+      "rank": 117
     },
     {
       "gw": 12,
@@ -1130,7 +1220,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 11,
-      "rank": 108
+      "rank": 117
     },
     {
       "gw": 2,
@@ -1140,7 +1230,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 114
+      "rank": 123
     },
     {
       "gw": 13,
@@ -1150,7 +1240,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 10,
       "week_picked": 3,
-      "rank": 114
+      "rank": 123
     },
     {
       "gw": 14,
@@ -1160,37 +1250,37 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 13,
-      "rank": 114
+      "rank": 123
     },
     {
       "gw": 2,
       "player": "John McGinn",
       "FPts": 3.5,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 117
+      "rank": 126
     },
     {
       "gw": 4,
       "player": "Dan Ndoye",
       "FPts": 3.5,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 3,
-      "rank": 117
+      "rank": 126
     },
     {
       "gw": 5,
       "player": "Noah Sadiki",
       "FPts": 3.5,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 3,
-      "rank": 117
+      "rank": 126
     },
     {
       "gw": 6,
@@ -1200,7 +1290,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 3,
       "week_picked": 3,
-      "rank": 117
+      "rank": 126
     },
     {
       "gw": 9,
@@ -1210,7 +1300,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 8,
-      "rank": 117
+      "rank": 126
     },
     {
       "gw": 10,
@@ -1220,7 +1310,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 9,
       "week_picked": 1,
-      "rank": 117
+      "rank": 126
     },
     {
       "gw": 15,
@@ -1230,7 +1320,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 14,
-      "rank": 117
+      "rank": 126
     },
     {
       "gw": 4,
@@ -1240,7 +1330,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 3,
       "week_picked": 1,
-      "rank": 124
+      "rank": 133
     },
     {
       "gw": 10,
@@ -1250,7 +1340,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 9,
-      "rank": 124
+      "rank": 133
     },
     {
       "gw": 12,
@@ -1260,7 +1350,7 @@
       "new_team": "West Thom United",
       "dropped_after_n_weeks": 2,
       "week_picked": 10,
-      "rank": 124
+      "rank": 133
     },
     {
       "gw": 14,
@@ -1270,7 +1360,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 13,
-      "rank": 124
+      "rank": 133
     },
     {
       "gw": 15,
@@ -1280,7 +1370,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 10,
       "week_picked": 5,
-      "rank": 124
+      "rank": 133
     },
     {
       "gw": 9,
@@ -1290,7 +1380,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 8,
       "week_picked": 1,
-      "rank": 129
+      "rank": 138
     },
     {
       "gw": 10,
@@ -1300,7 +1390,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 9,
-      "rank": 129
+      "rank": 138
     },
     {
       "gw": 3,
@@ -1310,7 +1400,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 2,
-      "rank": 131
+      "rank": 140
     },
     {
       "gw": 4,
@@ -1320,7 +1410,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 3,
-      "rank": 131
+      "rank": 140
     },
     {
       "gw": 5,
@@ -1330,7 +1420,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 1,
-      "rank": 131
+      "rank": 140
     },
     {
       "gw": 5,
@@ -1340,17 +1430,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 1,
-      "rank": 131
+      "rank": 140
     },
     {
       "gw": 6,
       "player": "Ayyoub Bouaddi",
       "FPts": 2.0,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 4,
-      "rank": 131
+      "rank": 140
     },
     {
       "gw": 10,
@@ -1360,7 +1450,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 6,
-      "rank": 131
+      "rank": 140
     },
     {
       "gw": 12,
@@ -1370,7 +1460,37 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 8,
-      "rank": 131
+      "rank": 140
+    },
+    {
+      "gw": 16,
+      "player": "Youri Tielemans",
+      "FPts": 2.0,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 15,
+      "rank": 140
+    },
+    {
+      "gw": 16,
+      "player": "Leif Davis",
+      "FPts": 2.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 13,
+      "rank": 140
+    },
+    {
+      "gw": 16,
+      "player": "Kevin",
+      "FPts": 2.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 15,
+      "rank": 140
     },
     {
       "gw": 2,
@@ -1380,7 +1500,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 138
+      "rank": 150
     },
     {
       "gw": 5,
@@ -1390,7 +1510,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 1,
-      "rank": 138
+      "rank": 150
     },
     {
       "gw": 13,
@@ -1400,7 +1520,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 11,
       "week_picked": 2,
-      "rank": 138
+      "rank": 150
     },
     {
       "gw": 13,
@@ -1410,7 +1530,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 11,
-      "rank": 138
+      "rank": 150
     },
     {
       "gw": 14,
@@ -1420,7 +1540,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 12,
-      "rank": 138
+      "rank": 150
     },
     {
       "gw": 15,
@@ -1430,7 +1550,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 14,
-      "rank": 138
+      "rank": 150
     },
     {
       "gw": 2,
@@ -1440,7 +1560,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 144
+      "rank": 156
     },
     {
       "gw": 2,
@@ -1450,17 +1570,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 144
+      "rank": 156
     },
     {
       "gw": 3,
       "player": "Piero Hincapié",
       "FPts": 1.0,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 1,
-      "rank": 144
+      "rank": 156
     },
     {
       "gw": 7,
@@ -1470,7 +1590,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 3,
-      "rank": 144
+      "rank": 156
     },
     {
       "gw": 9,
@@ -1480,7 +1600,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 3,
       "week_picked": 6,
-      "rank": 144
+      "rank": 156
     },
     {
       "gw": 12,
@@ -1490,7 +1610,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 3,
       "week_picked": 9,
-      "rank": 144
+      "rank": 156
     },
     {
       "gw": 12,
@@ -1500,17 +1620,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 10,
-      "rank": 144
+      "rank": 156
     },
     {
       "gw": 3,
       "player": "Igor Jesus",
       "FPts": 0.5,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 1,
-      "rank": 151
+      "rank": 163
     },
     {
       "gw": 8,
@@ -1520,7 +1640,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 7,
-      "rank": 151
+      "rank": 163
     },
     {
       "gw": 15,
@@ -1530,7 +1650,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 14,
-      "rank": 151
+      "rank": 163
     },
     {
       "gw": 15,
@@ -1540,7 +1660,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 14,
-      "rank": 151
+      "rank": 163
+    },
+    {
+      "gw": 16,
+      "player": "Yoane Wissa",
+      "FPts": 0.5,
+      "dropped_by": "Newcastle UN-HINGED",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 15,
+      "week_picked": 1,
+      "rank": 163
     },
     {
       "gw": 2,
@@ -1550,7 +1680,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 2,
@@ -1560,7 +1690,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 2,
@@ -1570,27 +1700,27 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 2,
       "player": "Rayan Ait-Nouri",
       "FPts": 0.0,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 2,
       "player": "Jean-Philippe Mateta",
       "FPts": 0.0,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 2,
@@ -1600,7 +1730,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 2,
@@ -1610,7 +1740,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 2,
@@ -1620,7 +1750,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 2,
@@ -1630,7 +1760,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 3,
@@ -1640,7 +1770,7 @@
       "new_team": "Thottenham Hotsluts",
       "dropped_after_n_weeks": 2,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 3,
@@ -1650,7 +1780,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 3,
@@ -1660,17 +1790,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 3,
       "player": "Noni Madueke",
       "FPts": 0.0,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 3,
@@ -1680,17 +1810,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 2,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 3,
       "player": "Federico Chiesa",
       "FPts": 0.0,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 4,
@@ -1700,7 +1830,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 2,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 4,
@@ -1710,7 +1840,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 3,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 4,
@@ -1720,7 +1850,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 2,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 5,
@@ -1730,7 +1860,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 5,
@@ -1740,17 +1870,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 5,
       "player": "Eli Kroupi",
       "FPts": 0.0,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 4,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 5,
@@ -1760,7 +1890,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 5,
@@ -1770,7 +1900,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 3,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 6,
@@ -1780,7 +1910,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 5,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 6,
@@ -1790,7 +1920,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 5,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 7,
@@ -1800,7 +1930,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 6,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 7,
@@ -1810,7 +1940,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 5,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 7,
@@ -1820,7 +1950,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 6,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 7,
@@ -1830,7 +1960,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 3,
       "week_picked": 4,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 7,
@@ -1840,7 +1970,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 6,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 7,
@@ -1850,7 +1980,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 6,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 8,
@@ -1860,7 +1990,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 3,
       "week_picked": 5,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 8,
@@ -1870,7 +2000,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 7,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 8,
@@ -1880,7 +2010,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 6,
       "week_picked": 2,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 8,
@@ -1890,7 +2020,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 5,
       "week_picked": 3,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 8,
@@ -1900,7 +2030,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 7,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 9,
@@ -1910,7 +2040,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 3,
       "week_picked": 6,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 9,
@@ -1920,7 +2050,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 8,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 9,
@@ -1930,7 +2060,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 7,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 9,
@@ -1940,7 +2070,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 8,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 10,
@@ -1950,17 +2080,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 9,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 10,
       "player": "Anthony Elanga",
       "FPts": 0.0,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 8,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 10,
@@ -1970,7 +2100,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 9,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 10,
@@ -1980,7 +2110,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 9,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 11,
@@ -1990,7 +2120,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 10,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 11,
@@ -2000,7 +2130,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 3,
       "week_picked": 8,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 12,
@@ -2010,7 +2140,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 11,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 12,
@@ -2020,7 +2150,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 11,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 12,
@@ -2030,7 +2160,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 10,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 13,
@@ -2040,7 +2170,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 12,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 13,
@@ -2050,7 +2180,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 11,
       "week_picked": 2,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 13,
@@ -2060,7 +2190,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 12,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 13,
@@ -2070,7 +2200,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 12,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 13,
@@ -2080,17 +2210,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 5,
       "week_picked": 8,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 13,
       "player": "Oscar Bobb",
       "FPts": 0.0,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 9,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 13,
@@ -2100,7 +2230,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 9,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 13,
@@ -2110,17 +2240,17 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 12,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 14,
       "player": "Granit Xhaka",
       "FPts": 0.0,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 8,
       "week_picked": 6,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 14,
@@ -2130,7 +2260,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 13,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 14,
@@ -2140,7 +2270,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 13,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 14,
@@ -2150,7 +2280,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 13,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 14,
@@ -2160,7 +2290,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 13,
       "week_picked": 1,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 14,
@@ -2170,7 +2300,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 4,
       "week_picked": 10,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 15,
@@ -2180,7 +2310,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 14,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 15,
@@ -2190,17 +2320,67 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 13,
       "week_picked": 2,
-      "rank": 155
+      "rank": 168
     },
     {
       "gw": 15,
       "player": "Noah Okafor",
       "FPts": 0.0,
-      "dropped_by": "NikkiPSG FC",
+      "dropped_by": "Deloo City AFC",
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 14,
-      "rank": 155
+      "rank": 168
+    },
+    {
+      "gw": 16,
+      "player": "Granit Xhaka",
+      "FPts": 0.0,
+      "dropped_by": "Deloo City AFC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 15,
+      "rank": 168
+    },
+    {
+      "gw": 16,
+      "player": "Neco Williams",
+      "FPts": 0.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 15,
+      "week_picked": 1,
+      "rank": 168
+    },
+    {
+      "gw": 16,
+      "player": "Xavi Simons",
+      "FPts": 0.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 15,
+      "rank": 168
+    },
+    {
+      "gw": 16,
+      "player": "Emmanuel Emegha",
+      "FPts": 0.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 13,
+      "rank": 168
+    },
+    {
+      "gw": 16,
+      "player": "Ibrahim Mbaye",
+      "FPts": 0.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 15,
+      "rank": 168
     },
     {
       "gw": 3,
@@ -2210,7 +2390,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 1,
-      "rank": 221
+      "rank": 239
     },
     {
       "gw": 6,
@@ -2220,7 +2400,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 4,
-      "rank": 221
+      "rank": 239
     },
     {
       "gw": 10,
@@ -2230,7 +2410,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 2,
       "week_picked": 8,
-      "rank": 221
+      "rank": 239
     },
     {
       "gw": 10,
@@ -2240,7 +2420,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 6,
       "week_picked": 4,
-      "rank": 221
+      "rank": 239
     },
     {
       "gw": 11,
@@ -2250,7 +2430,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 10,
       "week_picked": 1,
-      "rank": 221
+      "rank": 239
     },
     {
       "gw": 8,
@@ -2260,7 +2440,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 7,
       "week_picked": 1,
-      "rank": 226
+      "rank": 244
     },
     {
       "gw": 9,
@@ -2270,7 +2450,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 8,
-      "rank": 227
+      "rank": 245
     }
   ]
 }
