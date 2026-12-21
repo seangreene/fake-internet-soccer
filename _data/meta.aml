@@ -47,3 +47,10 @@ scatter_plot_label: Fantasy points left on the bench
 bar_chart_hed: Rostered for the vibes
 bar_chart_label: Most weeks on the bench
 {}
+
+{fumbles}
+headline: What was he thinking?
+description: They clearly didn’t fit the system.
+label: Points scored following a drop or trade
+
+{}

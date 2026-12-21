@@ -6,6 +6,7 @@
 #   make update SEASON=16       # a specific season
 #   make players                # every player's stats by gameweek + the bus page data (GitHub runs it after update)
 #   make bench                  # the bench-warmers page data, from the player stats (run after players)
+#   make fumbles                # every player dropped from a roster and his next week's points (run after players)
 #   make recolor                # re-apply team-colors.json to every season's line chart and republish
 #
 # New season: add its Fantrax league ID to _workspace/seasons.json. The first run
@@ -30,7 +31,7 @@ NBCONVERT := $(PYTHON) -m jupyter nbconvert --to notebook --execute \
 
 export LATEST_GW SEASON
 
-.PHONY: update standings scores players bench recolor install
+.PHONY: update standings scores players bench fumbles recolor install
 
 update: standings scores
 
@@ -50,6 +51,11 @@ players:
 bench:
 	@mkdir -p $(RUNS)
 	$(NBCONVERT) $(WORKSPACE)/bench-warmers.ipynb
+
+# Also reads the player-stats CSV, so run `make players` first
+fumbles:
+	@mkdir -p $(RUNS)
+	$(NBCONVERT) $(WORKSPACE)/fumbles.ipynb
 
 recolor:
 	cd $(WORKSPACE) && $(PYTHON) recolor_charts.py
