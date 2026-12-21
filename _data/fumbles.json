@@ -1,0 +1,2276 @@
+{
+  "season": "16",
+  "latest_gw": 15,
+  "fumbles": [
+    {
+      "gw": 15,
+      "player": "Christos Tzolis",
+      "FPts": 28.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 14,
+      "week_picked": 1,
+      "rank": 1
+    },
+    {
+      "gw": 15,
+      "player": "Dan Burn",
+      "FPts": 27.5,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 14,
+      "rank": 2
+    },
+    {
+      "gw": 15,
+      "player": "James Trafford",
+      "FPts": 27.0,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 14,
+      "week_picked": 1,
+      "rank": 3
+    },
+    {
+      "gw": 14,
+      "player": "Jean-Philippe Mateta",
+      "FPts": 26.5,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 13,
+      "rank": 4
+    },
+    {
+      "gw": 13,
+      "player": "Ferdi Kadioglu",
+      "FPts": 26.0,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 12,
+      "rank": 5
+    },
+    {
+      "gw": 9,
+      "player": "Yasin Ayari",
+      "FPts": 25.5,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 8,
+      "rank": 6
+    },
+    {
+      "gw": 4,
+      "player": "Vitalii Mykolenko",
+      "FPts": 25.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Schadenasty's (Rafa)",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 3,
+      "rank": 7
+    },
+    {
+      "gw": 3,
+      "player": "Jayden Bogle",
+      "FPts": 24.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 2,
+      "rank": 8
+    },
+    {
+      "gw": 15,
+      "player": "Alysson",
+      "FPts": 24.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 11,
+      "rank": 8
+    },
+    {
+      "gw": 3,
+      "player": "Gianluigi Donnarumma",
+      "FPts": 21.5,
+      "dropped_by": "Newcastle UN-HINGED",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 1,
+      "rank": 10
+    },
+    {
+      "gw": 7,
+      "player": "Antonio Silva",
+      "FPts": 21.5,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 4,
+      "rank": 10
+    },
+    {
+      "gw": 8,
+      "player": "Julio Enciso",
+      "FPts": 21.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 7,
+      "week_picked": 1,
+      "rank": 12
+    },
+    {
+      "gw": 11,
+      "player": "Malick Thiaw",
+      "FPts": 21.0,
+      "dropped_by": "Schadenasty's (Rafa)",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 10,
+      "week_picked": 1,
+      "rank": 12
+    },
+    {
+      "gw": 5,
+      "player": "Bobby Thomas",
+      "FPts": 20.5,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 4,
+      "rank": 14
+    },
+    {
+      "gw": 2,
+      "player": "Youri Tielemans",
+      "FPts": 19.5,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 15
+    },
+    {
+      "gw": 5,
+      "player": "Kristoffer Ajer",
+      "FPts": 19.0,
+      "dropped_by": "West Thom United",
+      "new_team": "NikkiPSG FC",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 3,
+      "rank": 16
+    },
+    {
+      "gw": 4,
+      "player": "Justin Kluivert",
+      "FPts": 18.5,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Cheasle FC",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 3,
+      "rank": 17
+    },
+    {
+      "gw": 5,
+      "player": "Thierno Barry",
+      "FPts": 18.5,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Newcastle UN-HINGED",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 2,
+      "rank": 17
+    },
+    {
+      "gw": 15,
+      "player": "Milos Kerkez",
+      "FPts": 18.5,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 14,
+      "rank": 17
+    },
+    {
+      "gw": 3,
+      "player": "Jeremy Jacquet",
+      "FPts": 18.0,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 1,
+      "rank": 20
+    },
+    {
+      "gw": 7,
+      "player": "Youri Tielemans",
+      "FPts": 17.5,
+      "dropped_by": "Newcastle UN-HINGED",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 3,
+      "rank": 21
+    },
+    {
+      "gw": 13,
+      "player": "Ben White",
+      "FPts": 17.5,
+      "dropped_by": "Schadenasty's (Rafa)",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 10,
+      "rank": 21
+    },
+    {
+      "gw": 2,
+      "player": "Bobby Thomas",
+      "FPts": 17.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 23
+    },
+    {
+      "gw": 5,
+      "player": "Senne Lammens",
+      "FPts": 15.0,
+      "dropped_by": "Thottenham Hotsluts",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 1,
+      "rank": 24
+    },
+    {
+      "gw": 5,
+      "player": "Keane Lewis-Potter",
+      "FPts": 14.5,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 2,
+      "rank": 25
+    },
+    {
+      "gw": 8,
+      "player": "Jack Rudoni",
+      "FPts": 14.5,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 7,
+      "rank": 25
+    },
+    {
+      "gw": 11,
+      "player": "Chris Richards",
+      "FPts": 14.5,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 10,
+      "rank": 25
+    },
+    {
+      "gw": 12,
+      "player": "Emiliano Martinez",
+      "FPts": 14.5,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 11,
+      "rank": 25
+    },
+    {
+      "gw": 13,
+      "player": "Chris Richards",
+      "FPts": 14.5,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 12,
+      "rank": 25
+    },
+    {
+      "gw": 2,
+      "player": "Evanilson",
+      "FPts": 14.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 30
+    },
+    {
+      "gw": 3,
+      "player": "Matty Cash",
+      "FPts": 14.0,
+      "dropped_by": "Newcastle UN-HINGED",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 1,
+      "rank": 30
+    },
+    {
+      "gw": 15,
+      "player": "Joao Gomes",
+      "FPts": 14.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 14,
+      "rank": 30
+    },
+    {
+      "gw": 10,
+      "player": "Bart Verbruggen",
+      "FPts": 13.5,
+      "dropped_by": "Newcastle UN-HINGED",
+      "new_team": "West Thom United",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 6,
+      "rank": 33
+    },
+    {
+      "gw": 13,
+      "player": "Tatsuhiro Sakamoto",
+      "FPts": 13.5,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 12,
+      "rank": 33
+    },
+    {
+      "gw": 4,
+      "player": "Oliver McBurnie",
+      "FPts": 13.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 2,
+      "rank": 35
+    },
+    {
+      "gw": 14,
+      "player": "Justin Kluivert",
+      "FPts": 12.0,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 13,
+      "rank": 36
+    },
+    {
+      "gw": 9,
+      "player": "Chris Richards",
+      "FPts": 11.5,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 8,
+      "week_picked": 1,
+      "rank": 37
+    },
+    {
+      "gw": 9,
+      "player": "Matheus Nunes",
+      "FPts": 11.5,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 5,
+      "rank": 37
+    },
+    {
+      "gw": 13,
+      "player": "Omar Marmoush",
+      "FPts": 11.5,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 12,
+      "rank": 37
+    },
+    {
+      "gw": 3,
+      "player": "Ross Barkley",
+      "FPts": 11.0,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 2,
+      "rank": 40
+    },
+    {
+      "gw": 3,
+      "player": "Benjamin Sesko",
+      "FPts": 11.0,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 1,
+      "rank": 40
+    },
+    {
+      "gw": 5,
+      "player": "Mikkel Damsgaard",
+      "FPts": 11.0,
+      "dropped_by": "ZacBurn Rovers FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 1,
+      "rank": 40
+    },
+    {
+      "gw": 10,
+      "player": "Dan Burn",
+      "FPts": 11.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 9,
+      "rank": 40
+    },
+    {
+      "gw": 12,
+      "player": "Mamadou Sangaré",
+      "FPts": 11.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 10,
+      "rank": 40
+    },
+    {
+      "gw": 3,
+      "player": "Alexis Mac Allister",
+      "FPts": 10.5,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 1,
+      "rank": 45
+    },
+    {
+      "gw": 3,
+      "player": "Hayden Hackney",
+      "FPts": 10.5,
+      "dropped_by": "ZacBurn Rovers FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 1,
+      "rank": 45
+    },
+    {
+      "gw": 11,
+      "player": "Boubacar Kamara",
+      "FPts": 10.5,
+      "dropped_by": "ZacBurn Rovers FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 8,
+      "rank": 45
+    },
+    {
+      "gw": 13,
+      "player": "Robin Roefs",
+      "FPts": 10.5,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 12,
+      "rank": 45
+    },
+    {
+      "gw": 14,
+      "player": "Sean Longstaff",
+      "FPts": 10.5,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 13,
+      "rank": 45
+    },
+    {
+      "gw": 6,
+      "player": "Victor Muñoz",
+      "FPts": 10.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 2,
+      "rank": 50
+    },
+    {
+      "gw": 8,
+      "player": "Mamadou Sangaré",
+      "FPts": 10.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 6,
+      "week_picked": 2,
+      "rank": 50
+    },
+    {
+      "gw": 15,
+      "player": "Ben White",
+      "FPts": 10.0,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 14,
+      "rank": 50
+    },
+    {
+      "gw": 2,
+      "player": "Harvey Barnes",
+      "FPts": 9.5,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 53
+    },
+    {
+      "gw": 2,
+      "player": "Dango Ouattara",
+      "FPts": 9.5,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 53
+    },
+    {
+      "gw": 7,
+      "player": "John Egan",
+      "FPts": 9.5,
+      "dropped_by": "Newcastle UN-HINGED",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 5,
+      "week_picked": 2,
+      "rank": 53
+    },
+    {
+      "gw": 8,
+      "player": "Regan Slater",
+      "FPts": 9.5,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 4,
+      "rank": 53
+    },
+    {
+      "gw": 9,
+      "player": "Shea Charles",
+      "FPts": 9.5,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 5,
+      "rank": 53
+    },
+    {
+      "gw": 12,
+      "player": "Justin Kluivert",
+      "FPts": 9.5,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 8,
+      "rank": 53
+    },
+    {
+      "gw": 2,
+      "player": "Alex Iwobi",
+      "FPts": 9.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 59
+    },
+    {
+      "gw": 2,
+      "player": "Nikola Milenkovic",
+      "FPts": 9.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 59
+    },
+    {
+      "gw": 2,
+      "player": "Caleb Yirenkyi",
+      "FPts": 9.0,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 59
+    },
+    {
+      "gw": 6,
+      "player": "Diogo Dalot",
+      "FPts": 9.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 3,
+      "rank": 59
+    },
+    {
+      "gw": 13,
+      "player": "Jaidon Anthony",
+      "FPts": 9.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 12,
+      "rank": 59
+    },
+    {
+      "gw": 15,
+      "player": "Chris Richards",
+      "FPts": 9.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 14,
+      "rank": 59
+    },
+    {
+      "gw": 3,
+      "player": "Dara O'Shea",
+      "FPts": 8.5,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 2,
+      "rank": 65
+    },
+    {
+      "gw": 6,
+      "player": "Matias Fernandez-Pardo",
+      "FPts": 8.5,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 4,
+      "rank": 65
+    },
+    {
+      "gw": 8,
+      "player": "Jay da Silva",
+      "FPts": 8.5,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 7,
+      "rank": 65
+    },
+    {
+      "gw": 9,
+      "player": "Amad Diallo",
+      "FPts": 8.5,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 7,
+      "rank": 65
+    },
+    {
+      "gw": 9,
+      "player": "Emersonn",
+      "FPts": 8.5,
+      "dropped_by": "ZacBurn Rovers FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 8,
+      "week_picked": 1,
+      "rank": 65
+    },
+    {
+      "gw": 12,
+      "player": "Jair Cunha",
+      "FPts": 8.5,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 11,
+      "rank": 65
+    },
+    {
+      "gw": 13,
+      "player": "Youri Tielemans",
+      "FPts": 8.5,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 11,
+      "rank": 65
+    },
+    {
+      "gw": 13,
+      "player": "Milos Kerkez",
+      "FPts": 8.5,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 10,
+      "rank": 65
+    },
+    {
+      "gw": 15,
+      "player": "Emiliano Buendia",
+      "FPts": 8.5,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 14,
+      "rank": 65
+    },
+    {
+      "gw": 5,
+      "player": "Djordje Petrovic",
+      "FPts": 8.0,
+      "dropped_by": "ZacBurn Rovers FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 1,
+      "rank": 74
+    },
+    {
+      "gw": 8,
+      "player": "Myles Lewis-Skelly",
+      "FPts": 8.0,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 7,
+      "week_picked": 1,
+      "rank": 74
+    },
+    {
+      "gw": 9,
+      "player": "Anan Khalaili",
+      "FPts": 8.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 6,
+      "week_picked": 3,
+      "rank": 74
+    },
+    {
+      "gw": 10,
+      "player": "Moises Caicedo",
+      "FPts": 8.0,
+      "dropped_by": "Schadenasty's (Rafa)",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 9,
+      "week_picked": 1,
+      "rank": 74
+    },
+    {
+      "gw": 4,
+      "player": "Harry Maguire",
+      "FPts": 7.5,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 3,
+      "rank": 78
+    },
+    {
+      "gw": 6,
+      "player": "Daizen Maeda",
+      "FPts": 7.5,
+      "dropped_by": "ZacBurn Rovers FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 5,
+      "week_picked": 1,
+      "rank": 78
+    },
+    {
+      "gw": 10,
+      "player": "Gabriel Gudmundsson",
+      "FPts": 7.5,
+      "dropped_by": "Newcastle UN-HINGED",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 7,
+      "rank": 78
+    },
+    {
+      "gw": 10,
+      "player": "Estevao",
+      "FPts": 7.5,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 9,
+      "rank": 78
+    },
+    {
+      "gw": 11,
+      "player": "Harry Wilson",
+      "FPts": 7.5,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 10,
+      "rank": 78
+    },
+    {
+      "gw": 11,
+      "player": "Abdul Fatawu",
+      "FPts": 7.5,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 10,
+      "week_picked": 1,
+      "rank": 78
+    },
+    {
+      "gw": 14,
+      "player": "Brandon Thomas-Asante",
+      "FPts": 7.5,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 13,
+      "rank": 78
+    },
+    {
+      "gw": 6,
+      "player": "Granit Xhaka",
+      "FPts": 7.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "NikkiPSG FC",
+      "dropped_after_n_weeks": 5,
+      "week_picked": 1,
+      "rank": 85
+    },
+    {
+      "gw": 7,
+      "player": "Leif Davis",
+      "FPts": 7.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 6,
+      "week_picked": 1,
+      "rank": 85
+    },
+    {
+      "gw": 8,
+      "player": "Eberechi Eze",
+      "FPts": 7.0,
+      "dropped_by": "Mattchester United",
+      "new_team": "Benford FC",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 7,
+      "rank": 85
+    },
+    {
+      "gw": 10,
+      "player": "Marco Palestra",
+      "FPts": 7.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 9,
+      "rank": 85
+    },
+    {
+      "gw": 12,
+      "player": "Bart Verbruggen",
+      "FPts": 7.0,
+      "dropped_by": "West Thom United",
+      "new_team": "ZacBurn Rovers FC",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 10,
+      "rank": 85
+    },
+    {
+      "gw": 13,
+      "player": "Noah Okafor",
+      "FPts": 7.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 12,
+      "rank": 85
+    },
+    {
+      "gw": 6,
+      "player": "Trai Hume",
+      "FPts": 6.5,
+      "dropped_by": "ZacBurn Rovers FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 3,
+      "rank": 91
+    },
+    {
+      "gw": 7,
+      "player": "Amad Diallo",
+      "FPts": 6.5,
+      "dropped_by": "Newcastle UN-HINGED",
+      "new_team": "Mattchester United",
+      "dropped_after_n_weeks": 6,
+      "week_picked": 1,
+      "rank": 91
+    },
+    {
+      "gw": 9,
+      "player": "Daichi Kamada",
+      "FPts": 6.5,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 5,
+      "week_picked": 4,
+      "rank": 91
+    },
+    {
+      "gw": 12,
+      "player": "Ethan Pinnock",
+      "FPts": 6.5,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 11,
+      "rank": 91
+    },
+    {
+      "gw": 3,
+      "player": "Nicolas Jackson",
+      "FPts": 6.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Benford FC",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 1,
+      "rank": 95
+    },
+    {
+      "gw": 4,
+      "player": "Jaidon Anthony",
+      "FPts": 6.0,
+      "dropped_by": "Schadenasty's (Rafa)",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 1,
+      "rank": 95
+    },
+    {
+      "gw": 10,
+      "player": "Nico González",
+      "FPts": 6.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 8,
+      "rank": 95
+    },
+    {
+      "gw": 4,
+      "player": "Thomas Meunier",
+      "FPts": 5.5,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 3,
+      "rank": 98
+    },
+    {
+      "gw": 9,
+      "player": "John Egan",
+      "FPts": 5.5,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 8,
+      "rank": 98
+    },
+    {
+      "gw": 15,
+      "player": "Brian Brobbey",
+      "FPts": 5.5,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 9,
+      "week_picked": 6,
+      "rank": 98
+    },
+    {
+      "gw": 3,
+      "player": "Emiliano Buendia",
+      "FPts": 5.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 1,
+      "rank": 101
+    },
+    {
+      "gw": 4,
+      "player": "Adam Wharton",
+      "FPts": 5.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 1,
+      "rank": 101
+    },
+    {
+      "gw": 4,
+      "player": "Ibrahim Mbaye",
+      "FPts": 5.0,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 3,
+      "rank": 101
+    },
+    {
+      "gw": 7,
+      "player": "Jaidon Anthony",
+      "FPts": 5.0,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 5,
+      "rank": 101
+    },
+    {
+      "gw": 8,
+      "player": "Ryan Giles",
+      "FPts": 5.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 5,
+      "week_picked": 3,
+      "rank": 101
+    },
+    {
+      "gw": 11,
+      "player": "Jordan Henderson",
+      "FPts": 5.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 7,
+      "rank": 101
+    },
+    {
+      "gw": 14,
+      "player": "Luca Williams-Barnett",
+      "FPts": 5.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 13,
+      "rank": 101
+    },
+    {
+      "gw": 3,
+      "player": "Ola Aina",
+      "FPts": 4.5,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 1,
+      "rank": 108
+    },
+    {
+      "gw": 3,
+      "player": "Nilson Angulo",
+      "FPts": 4.5,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 2,
+      "rank": 108
+    },
+    {
+      "gw": 6,
+      "player": "Kobbie Mainoo",
+      "FPts": 4.5,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 5,
+      "rank": 108
+    },
+    {
+      "gw": 10,
+      "player": "Diogo Dalot",
+      "FPts": 4.5,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 9,
+      "rank": 108
+    },
+    {
+      "gw": 12,
+      "player": "Mats Wieffer",
+      "FPts": 4.5,
+      "dropped_by": "ZacBurn Rovers FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 11,
+      "week_picked": 1,
+      "rank": 108
+    },
+    {
+      "gw": 12,
+      "player": "Patrick Dorgu",
+      "FPts": 4.5,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 11,
+      "rank": 108
+    },
+    {
+      "gw": 2,
+      "player": "Brian Brobbey",
+      "FPts": 4.0,
+      "dropped_by": "ZacBurn Rovers FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 114
+    },
+    {
+      "gw": 13,
+      "player": "Romeo Lavia",
+      "FPts": 4.0,
+      "dropped_by": "Schadenasty's (Rafa)",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 10,
+      "week_picked": 3,
+      "rank": 114
+    },
+    {
+      "gw": 14,
+      "player": "Abdul Fatawu",
+      "FPts": 4.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 13,
+      "rank": 114
+    },
+    {
+      "gw": 2,
+      "player": "John McGinn",
+      "FPts": 3.5,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 117
+    },
+    {
+      "gw": 4,
+      "player": "Dan Ndoye",
+      "FPts": 3.5,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 3,
+      "rank": 117
+    },
+    {
+      "gw": 5,
+      "player": "Noah Sadiki",
+      "FPts": 3.5,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 3,
+      "rank": 117
+    },
+    {
+      "gw": 6,
+      "player": "Lukas Hornícek",
+      "FPts": 3.5,
+      "dropped_by": "Newcastle UN-HINGED",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 3,
+      "rank": 117
+    },
+    {
+      "gw": 9,
+      "player": "Dan Ndoye",
+      "FPts": 3.5,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 8,
+      "rank": 117
+    },
+    {
+      "gw": 10,
+      "player": "Nico O'Reilly",
+      "FPts": 3.5,
+      "dropped_by": "ZacBurn Rovers FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 9,
+      "week_picked": 1,
+      "rank": 117
+    },
+    {
+      "gw": 15,
+      "player": "Matty Cash",
+      "FPts": 3.5,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 14,
+      "rank": 117
+    },
+    {
+      "gw": 4,
+      "player": "Milos Kerkez",
+      "FPts": 3.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 1,
+      "rank": 124
+    },
+    {
+      "gw": 10,
+      "player": "Joe Willock",
+      "FPts": 3.0,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 9,
+      "rank": 124
+    },
+    {
+      "gw": 12,
+      "player": "David Affengruber",
+      "FPts": 3.0,
+      "dropped_by": "ZacBurn Rovers FC",
+      "new_team": "West Thom United",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 10,
+      "rank": 124
+    },
+    {
+      "gw": 14,
+      "player": "Patrick Dorgu",
+      "FPts": 3.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 13,
+      "rank": 124
+    },
+    {
+      "gw": 15,
+      "player": "Gianluigi Donnarumma",
+      "FPts": 3.0,
+      "dropped_by": "ZacBurn Rovers FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 10,
+      "week_picked": 5,
+      "rank": 124
+    },
+    {
+      "gw": 9,
+      "player": "Gonzalo García",
+      "FPts": 2.5,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 8,
+      "week_picked": 1,
+      "rank": 129
+    },
+    {
+      "gw": 10,
+      "player": "Dango Ouattara",
+      "FPts": 2.5,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 9,
+      "rank": 129
+    },
+    {
+      "gw": 3,
+      "player": "Jaka Bijol",
+      "FPts": 2.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 2,
+      "rank": 131
+    },
+    {
+      "gw": 4,
+      "player": "Dango Ouattara",
+      "FPts": 2.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 3,
+      "rank": 131
+    },
+    {
+      "gw": 5,
+      "player": "Viktor Gyökeres",
+      "FPts": 2.0,
+      "dropped_by": "Newcastle UN-HINGED",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 1,
+      "rank": 131
+    },
+    {
+      "gw": 5,
+      "player": "Robin Roefs",
+      "FPts": 2.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 1,
+      "rank": 131
+    },
+    {
+      "gw": 6,
+      "player": "Ayyoub Bouaddi",
+      "FPts": 2.0,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 4,
+      "rank": 131
+    },
+    {
+      "gw": 10,
+      "player": "Mathias Jensen",
+      "FPts": 2.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 6,
+      "rank": 131
+    },
+    {
+      "gw": 12,
+      "player": "Levi Colwill",
+      "FPts": 2.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 8,
+      "rank": 131
+    },
+    {
+      "gw": 2,
+      "player": "Rio Ngumoha",
+      "FPts": 1.5,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 138
+    },
+    {
+      "gw": 5,
+      "player": "Eberechi Eze",
+      "FPts": 1.5,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 1,
+      "rank": 138
+    },
+    {
+      "gw": 13,
+      "player": "Andrew Robertson",
+      "FPts": 1.5,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 11,
+      "week_picked": 2,
+      "rank": 138
+    },
+    {
+      "gw": 13,
+      "player": "Georginio Rutter",
+      "FPts": 1.5,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 11,
+      "rank": 138
+    },
+    {
+      "gw": 14,
+      "player": "Rio Ngumoha",
+      "FPts": 1.5,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 12,
+      "rank": 138
+    },
+    {
+      "gw": 15,
+      "player": "Adam Smith",
+      "FPts": 1.5,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 14,
+      "rank": 138
+    },
+    {
+      "gw": 2,
+      "player": "Bart Verbruggen",
+      "FPts": 1.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 144
+    },
+    {
+      "gw": 2,
+      "player": "Ferdi Kadioglu",
+      "FPts": 1.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 144
+    },
+    {
+      "gw": 3,
+      "player": "Piero Hincapié",
+      "FPts": 1.0,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 1,
+      "rank": 144
+    },
+    {
+      "gw": 7,
+      "player": "Malick Yalcouye",
+      "FPts": 1.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 3,
+      "rank": 144
+    },
+    {
+      "gw": 9,
+      "player": "Liam Delap",
+      "FPts": 1.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 6,
+      "rank": 144
+    },
+    {
+      "gw": 12,
+      "player": "Tyrique George",
+      "FPts": 1.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 9,
+      "rank": 144
+    },
+    {
+      "gw": 12,
+      "player": "Harrison Armstrong",
+      "FPts": 1.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 10,
+      "rank": 144
+    },
+    {
+      "gw": 3,
+      "player": "Igor Jesus",
+      "FPts": 0.5,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 1,
+      "rank": 151
+    },
+    {
+      "gw": 8,
+      "player": "Louie Koumas",
+      "FPts": 0.5,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 7,
+      "rank": 151
+    },
+    {
+      "gw": 15,
+      "player": "William Osula",
+      "FPts": 0.5,
+      "dropped_by": "Schadenasty's (Rafa)",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 14,
+      "rank": 151
+    },
+    {
+      "gw": 15,
+      "player": "Georginio Rutter",
+      "FPts": 0.5,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 14,
+      "rank": 151
+    },
+    {
+      "gw": 2,
+      "player": "William Saliba",
+      "FPts": 0.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 2,
+      "player": "Pascal Struijk",
+      "FPts": 0.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 2,
+      "player": "Ollie Watkins",
+      "FPts": 0.0,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 2,
+      "player": "Rayan Ait-Nouri",
+      "FPts": 0.0,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 2,
+      "player": "Jean-Philippe Mateta",
+      "FPts": 0.0,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 2,
+      "player": "Marcos Senesi",
+      "FPts": 0.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 2,
+      "player": "Matheus Nunes",
+      "FPts": 0.0,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 2,
+      "player": "Andrey Santos",
+      "FPts": 0.0,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 2,
+      "player": "Estevao",
+      "FPts": 0.0,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 3,
+      "player": "Dominic Solanke",
+      "FPts": 0.0,
+      "dropped_by": "Benford FC",
+      "new_team": "Thottenham Hotsluts",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 3,
+      "player": "Richarlison",
+      "FPts": 0.0,
+      "dropped_by": "Thottenham Hotsluts",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 3,
+      "player": "Levi Colwill",
+      "FPts": 0.0,
+      "dropped_by": "Newcastle UN-HINGED",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 3,
+      "player": "Noni Madueke",
+      "FPts": 0.0,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 3,
+      "player": "Yankuba Minteh",
+      "FPts": 0.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 2,
+      "rank": 155
+    },
+    {
+      "gw": 3,
+      "player": "Federico Chiesa",
+      "FPts": 0.0,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 4,
+      "player": "Anthony Elanga",
+      "FPts": 0.0,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 2,
+      "rank": 155
+    },
+    {
+      "gw": 4,
+      "player": "William Osula",
+      "FPts": 0.0,
+      "dropped_by": "Schadenasty's (Rafa)",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 4,
+      "player": "Omar Alderete",
+      "FPts": 0.0,
+      "dropped_by": "ZacBurn Rovers FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 2,
+      "rank": 155
+    },
+    {
+      "gw": 5,
+      "player": "Ben White",
+      "FPts": 0.0,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 5,
+      "player": "Reece James",
+      "FPts": 0.0,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 5,
+      "player": "Eli Kroupi",
+      "FPts": 0.0,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 4,
+      "rank": 155
+    },
+    {
+      "gw": 5,
+      "player": "Jorrel Hato",
+      "FPts": 0.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 5,
+      "player": "Amar Dedic",
+      "FPts": 0.0,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 3,
+      "rank": 155
+    },
+    {
+      "gw": 6,
+      "player": "Danny Welbeck",
+      "FPts": 0.0,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 5,
+      "rank": 155
+    },
+    {
+      "gw": 6,
+      "player": "Kaoru Mitoma",
+      "FPts": 0.0,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 5,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 7,
+      "player": "Harry Wilson",
+      "FPts": 0.0,
+      "dropped_by": "Schadenasty's (Rafa)",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 6,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 7,
+      "player": "William Saliba",
+      "FPts": 0.0,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 5,
+      "rank": 155
+    },
+    {
+      "gw": 7,
+      "player": "Ismaila Sarr",
+      "FPts": 0.0,
+      "dropped_by": "ZacBurn Rovers FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 6,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 7,
+      "player": "Justin Kluivert",
+      "FPts": 0.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 4,
+      "rank": 155
+    },
+    {
+      "gw": 7,
+      "player": "Ryan Gravenberch",
+      "FPts": 0.0,
+      "dropped_by": "Schadenasty's (Rafa)",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 6,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 7,
+      "player": "Jannik Schuster",
+      "FPts": 0.0,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 6,
+      "rank": 155
+    },
+    {
+      "gw": 8,
+      "player": "Emiliano Martinez",
+      "FPts": 0.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 5,
+      "rank": 155
+    },
+    {
+      "gw": 8,
+      "player": "Danny Ballard",
+      "FPts": 0.0,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 7,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 8,
+      "player": "Vitaly Janelt",
+      "FPts": 0.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 6,
+      "week_picked": 2,
+      "rank": 155
+    },
+    {
+      "gw": 8,
+      "player": "Nathan Collins",
+      "FPts": 0.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 5,
+      "week_picked": 3,
+      "rank": 155
+    },
+    {
+      "gw": 8,
+      "player": "Cristhian Mosquera",
+      "FPts": 0.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 7,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 9,
+      "player": "Ben White",
+      "FPts": 0.0,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 6,
+      "rank": 155
+    },
+    {
+      "gw": 9,
+      "player": "Marc Guehi",
+      "FPts": 0.0,
+      "dropped_by": "Newcastle UN-HINGED",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 8,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 9,
+      "player": "Ferdi Kadioglu",
+      "FPts": 0.0,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 7,
+      "rank": 155
+    },
+    {
+      "gw": 9,
+      "player": "Jorrel Hato",
+      "FPts": 0.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 8,
+      "rank": 155
+    },
+    {
+      "gw": 10,
+      "player": "Matty Cash",
+      "FPts": 0.0,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 9,
+      "rank": 155
+    },
+    {
+      "gw": 10,
+      "player": "Anthony Elanga",
+      "FPts": 0.0,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 8,
+      "rank": 155
+    },
+    {
+      "gw": 10,
+      "player": "Valentino Livramento",
+      "FPts": 0.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 9,
+      "rank": 155
+    },
+    {
+      "gw": 10,
+      "player": "Sven Botman",
+      "FPts": 0.0,
+      "dropped_by": "ZacBurn Rovers FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 9,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 11,
+      "player": "Archie Gray",
+      "FPts": 0.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 10,
+      "rank": 155
+    },
+    {
+      "gw": 11,
+      "player": "Mike Penders",
+      "FPts": 0.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 3,
+      "week_picked": 8,
+      "rank": 155
+    },
+    {
+      "gw": 12,
+      "player": "Taiwo Awoniyi",
+      "FPts": 0.0,
+      "dropped_by": "ZacBurn Rovers FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 11,
+      "rank": 155
+    },
+    {
+      "gw": 12,
+      "player": "Estevao",
+      "FPts": 0.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 11,
+      "rank": 155
+    },
+    {
+      "gw": 12,
+      "player": "Costinha",
+      "FPts": 0.0,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 10,
+      "rank": 155
+    },
+    {
+      "gw": 13,
+      "player": "Phil Foden",
+      "FPts": 0.0,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 12,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 13,
+      "player": "Timothy Castagne",
+      "FPts": 0.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 11,
+      "week_picked": 2,
+      "rank": 155
+    },
+    {
+      "gw": 13,
+      "player": "Wesley Fofana",
+      "FPts": 0.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 12,
+      "rank": 155
+    },
+    {
+      "gw": 13,
+      "player": "Valentino Livramento",
+      "FPts": 0.0,
+      "dropped_by": "Mattchester United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 12,
+      "rank": 155
+    },
+    {
+      "gw": 13,
+      "player": "William Osula",
+      "FPts": 0.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 5,
+      "week_picked": 8,
+      "rank": 155
+    },
+    {
+      "gw": 13,
+      "player": "Oscar Bobb",
+      "FPts": 0.0,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 9,
+      "rank": 155
+    },
+    {
+      "gw": 13,
+      "player": "Yankuba Minteh",
+      "FPts": 0.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 9,
+      "rank": 155
+    },
+    {
+      "gw": 13,
+      "player": "Michael Svoboda",
+      "FPts": 0.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 12,
+      "rank": 155
+    },
+    {
+      "gw": 14,
+      "player": "Granit Xhaka",
+      "FPts": 0.0,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 8,
+      "week_picked": 6,
+      "rank": 155
+    },
+    {
+      "gw": 14,
+      "player": "Konstantinos Tsimikas",
+      "FPts": 0.0,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 13,
+      "rank": 155
+    },
+    {
+      "gw": 14,
+      "player": "Liam Delap",
+      "FPts": 0.0,
+      "dropped_by": "Schadenasty's (Rafa)",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 13,
+      "rank": 155
+    },
+    {
+      "gw": 14,
+      "player": "Destiny Udogie",
+      "FPts": 0.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 13,
+      "rank": 155
+    },
+    {
+      "gw": 14,
+      "player": "Maxence Lacroix",
+      "FPts": 0.0,
+      "dropped_by": "Schadenasty's (Rafa)",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 13,
+      "week_picked": 1,
+      "rank": 155
+    },
+    {
+      "gw": 14,
+      "player": "Eli Kroupi",
+      "FPts": 0.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 4,
+      "week_picked": 10,
+      "rank": 155
+    },
+    {
+      "gw": 15,
+      "player": "Mikel Merino",
+      "FPts": 0.0,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 14,
+      "rank": 155
+    },
+    {
+      "gw": 15,
+      "player": "Joshua King",
+      "FPts": 0.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 13,
+      "week_picked": 2,
+      "rank": 155
+    },
+    {
+      "gw": 15,
+      "player": "Noah Okafor",
+      "FPts": 0.0,
+      "dropped_by": "NikkiPSG FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 14,
+      "rank": 155
+    },
+    {
+      "gw": 3,
+      "player": "Patrick Dorgu",
+      "FPts": -0.5,
+      "dropped_by": "Cheasle FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 1,
+      "rank": 221
+    },
+    {
+      "gw": 6,
+      "player": "Tyrique George",
+      "FPts": -0.5,
+      "dropped_by": "ZacBurn Rovers FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 4,
+      "rank": 221
+    },
+    {
+      "gw": 10,
+      "player": "Eberechi Eze",
+      "FPts": -0.5,
+      "dropped_by": "Benford FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 2,
+      "week_picked": 8,
+      "rank": 221
+    },
+    {
+      "gw": 10,
+      "player": "James Mcatee",
+      "FPts": -0.5,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 6,
+      "week_picked": 4,
+      "rank": 221
+    },
+    {
+      "gw": 11,
+      "player": "Omar Marmoush",
+      "FPts": -0.5,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 10,
+      "week_picked": 1,
+      "rank": 221
+    },
+    {
+      "gw": 8,
+      "player": "Marco Palestra",
+      "FPts": -2.0,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 7,
+      "week_picked": 1,
+      "rank": 226
+    },
+    {
+      "gw": 9,
+      "player": "Jean-Philippe Mateta",
+      "FPts": -3.5,
+      "dropped_by": "West Thom United",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 8,
+      "rank": 227
+    }
+  ]
+}
