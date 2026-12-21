@@ -142,9 +142,22 @@ def _table(data, caption):
     return next((t for t in data.get('tableList', []) if t.get('caption') == caption), None)
 
 
+def current_team_names(league_id, latest_gw):
+    """teamId -> (name, shortName) as of latest_gw.
+
+    Managers can rename their teams mid-season. Everything below names each team by
+    its name as of the latest gameweek, matched on its Fantrax teamId, so a renamed team
+    stays one team (one line, one color) across the whole season, whatever name Fantrax
+    shows for earlier gameweeks. get_standings is cached, so this costs no extra request.
+    """
+    info = get_standings(league_id, latest_gw).get('fantasyTeamInfo', {})
+    return {tid: (ti.get('name'), ti.get('shortName')) for tid, ti in info.items()}
+
+
 def fetch_standings(league_id, latest_gw):
     """Standings after each gameweek, 1..latest_gw. Returns (DataFrame, team_info)."""
     records, team_info = [], {}
+    current = current_team_names(league_id, latest_gw)
     for period in range(1, latest_gw + 1):
         data = get_standings(league_id, period)
         team_info = data.get('fantasyTeamInfo', {})
@@ -157,13 +170,16 @@ def fetch_standings(league_id, latest_gw):
             cells = row.get('cells', [])
             cell = lambda i: cells[i].get('content') if len(cells) > i else None
             team_cell = fixed[1] if len(fixed) > 1 else {}
-            ti = team_info.get(team_cell.get('teamId'), {})
+            team_id = team_cell.get('teamId')
+            ti = team_info.get(team_id, {})
+            # current name for this teamId (see current_team_names), else what the table says
+            name, short = current.get(team_id, (team_cell.get('content'), ti.get('shortName')))
             records.append({
                 'gw': period,
                 'rank': fixed[0].get('content') if fixed else None,
-                'teamId': team_cell.get('teamId'),
-                'team': team_cell.get('content'),
-                'shortName': ti.get('shortName'),
+                'teamId': team_id,
+                'team': name,
+                'shortName': short,
                 'logo': ti.get('logoUrl512'),
                 # header order for cells: W, D, L, Points, Win%, WW, FPtsF, FPtsA, Streak
                 'W': cell(0), 'D': cell(1), 'L': cell(2), 'Points': cell(3), 'Win%': cell(4),
@@ -178,9 +194,12 @@ def fetch_standings(league_id, latest_gw):
 def fetch_matchups(league_id, latest_gw):
     """Every head-to-head matchup, gameweeks 1..latest_gw. Returns (DataFrame, team_info)."""
     records, team_info = [], {}
+    current = current_team_names(league_id, latest_gw)
     for period in range(1, latest_gw + 1):
         data = get_standings(league_id, period)
         team_info = data.get('fantasyTeamInfo', {})
+        # this gameweek's team names -> current names, matched on teamId (see current_team_names)
+        to_current = {ti.get('name'): current[tid][0] for tid, ti in team_info.items() if tid in current}
         tbl = _table(data, f'Gameweek {period}')
         if not tbl:
             print(f'Period {period}: Head-to-head table not found')
@@ -189,8 +208,8 @@ def fetch_matchups(league_id, latest_gw):
             c = row['cells']
             records.append({
                 'gw': period,
-                'away_team': c[0]['content'],
-                'home_team': c[2]['content'],
+                'away_team': to_current.get(c[0]['content'], c[0]['content']),
+                'home_team': to_current.get(c[2]['content'], c[2]['content']),
                 'away_score': float(str(c[1]['content']).replace(',', '')),
                 'home_score': float(str(c[3]['content']).replace(',', '')),
             })
@@ -269,9 +288,15 @@ def _scorer_rows(obj):
 ROSTER_STATUS = {'1': 'Active', '2': 'Reserve', '3': 'Injured reserve', '9': 'Minors'}
 
 
-def fetch_rosters(league_id, period):
-    """Who was on each fantasy team in one gameweek. One row per rostered player."""
+def fetch_rosters(league_id, period, names_as_of=None):
+    """Who was on each fantasy team in one gameweek. One row per rostered player.
+
+    names_as_of: a gameweek (usually the latest) whose team names to use for every
+    gameweek, so a renamed team keeps one name (see current_team_names). Leave it out
+    to use the names Fantrax shows for `period`.
+    """
     teams = get_standings(league_id, period).get('fantasyTeamInfo', {})
+    current = current_team_names(league_id, names_as_of) if names_as_of else {}
     rows = []
     for team_id, info in teams.items():
         data = get_team_roster(league_id, team_id, period)
@@ -280,8 +305,8 @@ def fetch_rosters(league_id, period):
             rows.append({
                 'gw': period,
                 'player_id': row['scorer']['scorerId'],
-                'fantasy_team': info.get('name'),
-                'fantasy_team_short': info.get('shortName'),
+                'fantasy_team': current.get(team_id, (info.get('name'),))[0],
+                'fantasy_team_short': current.get(team_id, (None, info.get('shortName')))[1],
                 'roster_status': ROSTER_STATUS.get(status, status or None),
             })
     if teams and not rows:
