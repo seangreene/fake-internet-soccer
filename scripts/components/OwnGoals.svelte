@@ -6,8 +6,8 @@
 -->
 <script>
   import { LayerCake, Svg } from 'layercake';
-  import { scaleBand, scaleSqrt, scaleLinear } from 'd3-scale';
-  import { range, extent } from 'd3-array';
+  import { scaleBand, scaleSqrt } from 'd3-scale';
+  import { range } from 'd3-array';
 
   import ScatterSvg from './Scatter.svelte';
   import RangeLines from './RangeLines.svelte';
@@ -81,11 +81,8 @@
 
   const fmtPoints = (n) => n.toLocaleString('en-US', { maximumFractionDigits: 1 });
 
-  $: pointsColor = scaleLinear()
-    .domain(extent(chartData, (d) => d.points))
-    .range(['#f4c7a1', '#b2182b']);
-
-  const fill = (d) => pointsColor(d.points);
+  // Every dot the same red (the darkest red of the old points-based color scale)
+  const fill = '#b2182b';
 
 </script>
 
