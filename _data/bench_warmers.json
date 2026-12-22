@@ -132,7 +132,7 @@
       "gw": 16,
       "FPts": 0.0,
       "roster_status": "Injured reserve",
-      "pos_avg": 11.8
+      "pos_avg": 13.1
     },
     {
       "rank": 2,
@@ -603,9 +603,9 @@
       "pos": "M",
       "fantasy_team": "Newcastle UN-HINGED",
       "gw": 16,
-      "FPts": 24.0,
+      "FPts": 23.5,
       "roster_status": "Reserve",
-      "pos_avg": 14.0
+      "pos_avg": 14.3
     },
     {
       "rank": 5,
@@ -715,7 +715,7 @@
       "gw": 16,
       "FPts": 11.5,
       "roster_status": "Reserve",
-      "pos_avg": 14.0
+      "pos_avg": 14.3
     },
     {
       "rank": 6,
@@ -891,7 +891,7 @@
       "gw": 16,
       "FPts": 3.0,
       "roster_status": "Reserve",
-      "pos_avg": 11.8
+      "pos_avg": 13.1
     },
     {
       "rank": 7,
@@ -1067,7 +1067,7 @@
       "gw": 16,
       "FPts": 17.5,
       "roster_status": "Active",
-      "pos_avg": 11.8
+      "pos_avg": 13.1
     },
     {
       "rank": 8,
@@ -1353,7 +1353,7 @@
       "gw": 16,
       "FPts": 5.5,
       "roster_status": "Active",
-      "pos_avg": 14.0
+      "pos_avg": 14.3
     },
     {
       "rank": 10,
@@ -1474,7 +1474,7 @@
       "gw": 16,
       "FPts": 6.5,
       "roster_status": "Reserve",
-      "pos_avg": 14.0
+      "pos_avg": 14.3
     }
   ],
   "stacked": [
@@ -1566,7 +1566,7 @@
       "benched": 8,
       "started": 8,
       "injured_reserve": 0,
-      "bench_pts": 80.5
+      "bench_pts": 80.0
     },
     {
       "player": "Ruben Dias",

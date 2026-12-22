@@ -10,7 +10,7 @@ rank,player,team,pos,fantasy_team,gw,FPts,roster_status,pos_avg
 1,Oliver McBurnie,HUL,F,Deloo City AFC,13,17.5,Active,11.3
 1,Oliver McBurnie,HUL,F,Deloo City AFC,14,0.0,Reserve,11.4
 1,Oliver McBurnie,HUL,F,Deloo City AFC,15,12.0,Active,11.1
-1,Oliver McBurnie,HUL,F,Deloo City AFC,16,0.0,Injured reserve,11.8
+1,Oliver McBurnie,HUL,F,Deloo City AFC,16,0.0,Injured reserve,13.1
 2,Nobel Mendy,HUL,D,Deloo City AFC,2,8.5,Active,12.0
 2,Nobel Mendy,HUL,D,Deloo City AFC,3,20.0,Reserve,12.2
 2,Nobel Mendy,HUL,D,Deloo City AFC,4,5.5,Reserve,15.0
@@ -53,7 +53,7 @@ rank,player,team,pos,fantasy_team,gw,FPts,roster_status,pos_avg
 4,Johan Manzambi,AVL,M,Newcastle UN-HINGED,13,7.0,Active,13.3
 4,Johan Manzambi,AVL,M,Newcastle UN-HINGED,14,5.5,Reserve,12.2
 4,Johan Manzambi,AVL,M,Newcastle UN-HINGED,15,21.0,Reserve,14.1
-4,Johan Manzambi,AVL,M,Newcastle UN-HINGED,16,24.0,Reserve,14.0
+4,Johan Manzambi,AVL,M,Newcastle UN-HINGED,16,23.5,Reserve,14.3
 5,Adam Wharton,CRY,M,Newcastle UN-HINGED,7,7.5,Reserve,10.8
 5,Adam Wharton,CRY,M,Newcastle UN-HINGED,8,8.5,Active,10.5
 5,Adam Wharton,CRY,M,Newcastle UN-HINGED,9,7.5,Reserve,12.4
@@ -63,7 +63,7 @@ rank,player,team,pos,fantasy_team,gw,FPts,roster_status,pos_avg
 5,Adam Wharton,CRY,M,Newcastle UN-HINGED,13,1.5,Reserve,13.3
 5,Adam Wharton,CRY,M,Newcastle UN-HINGED,14,2.5,Reserve,12.2
 5,Adam Wharton,CRY,M,Newcastle UN-HINGED,15,7.0,Reserve,14.1
-5,Adam Wharton,CRY,M,Newcastle UN-HINGED,16,11.5,Reserve,14.0
+5,Adam Wharton,CRY,M,Newcastle UN-HINGED,16,11.5,Reserve,14.3
 6,Rayan,BOU,F,Benford FC,1,8.0,Active,11.1
 6,Rayan,BOU,F,Benford FC,2,7.5,Reserve,13.8
 6,Rayan,BOU,F,Benford FC,3,7.0,Reserve,10.0
@@ -79,7 +79,7 @@ rank,player,team,pos,fantasy_team,gw,FPts,roster_status,pos_avg
 6,Rayan,BOU,F,Benford FC,13,10.0,Reserve,11.3
 6,Rayan,BOU,F,Benford FC,14,15.5,Active,11.4
 6,Rayan,BOU,F,Benford FC,15,4.0,Active,11.1
-6,Rayan,BOU,F,Benford FC,16,3.0,Reserve,11.8
+6,Rayan,BOU,F,Benford FC,16,3.0,Reserve,13.1
 7,Kai Havertz,ARS,F,Cheasle FC,1,18.5,Active,11.1
 7,Kai Havertz,ARS,F,Cheasle FC,2,5.0,Active,13.8
 7,Kai Havertz,ARS,F,Cheasle FC,3,23.5,Reserve,10.0
@@ -95,7 +95,7 @@ rank,player,team,pos,fantasy_team,gw,FPts,roster_status,pos_avg
 7,Kai Havertz,ARS,F,Cheasle FC,13,-0.5,Reserve,11.3
 7,Kai Havertz,ARS,F,Cheasle FC,14,3.5,Active,11.4
 7,Kai Havertz,ARS,F,Cheasle FC,15,17.0,Reserve,11.1
-7,Kai Havertz,ARS,F,Cheasle FC,16,17.5,Active,11.8
+7,Kai Havertz,ARS,F,Cheasle FC,16,17.5,Active,13.1
 8,Daniel Munoz,NOT,D,ZacBurn Rovers FC,1,5.0,Reserve,12.6
 8,Daniel Munoz,NOT,D,ZacBurn Rovers FC,2,0.0,Reserve,12.0
 8,Daniel Munoz,NOT,D,ZacBurn Rovers FC,3,2.0,Reserve,12.2
@@ -121,7 +121,7 @@ rank,player,team,pos,fantasy_team,gw,FPts,roster_status,pos_avg
 9,John McGinn,AVL,M,Newcastle UN-HINGED,13,9.5,Active,13.3
 9,John McGinn,AVL,M,Newcastle UN-HINGED,14,13.0,Active,12.2
 9,John McGinn,AVL,M,Newcastle UN-HINGED,15,27.5,Active,14.1
-9,John McGinn,AVL,M,Newcastle UN-HINGED,16,5.5,Active,14.0
+9,John McGinn,AVL,M,Newcastle UN-HINGED,16,5.5,Active,14.3
 10,Alex Iwobi,FUL,M,Deloo City AFC,6,14.5,Reserve,12.4
 10,Alex Iwobi,FUL,M,Deloo City AFC,7,29.5,Reserve,10.8
 10,Alex Iwobi,FUL,M,Deloo City AFC,8,10.5,Reserve,10.5
@@ -132,4 +132,4 @@ rank,player,team,pos,fantasy_team,gw,FPts,roster_status,pos_avg
 10,Alex Iwobi,FUL,M,Deloo City AFC,13,7.5,Active,13.3
 10,Alex Iwobi,FUL,M,Deloo City AFC,14,6.5,Active,12.2
 10,Alex Iwobi,FUL,M,Deloo City AFC,15,2.5,Reserve,14.1
-10,Alex Iwobi,FUL,M,Deloo City AFC,16,6.5,Reserve,14.0
+10,Alex Iwobi,FUL,M,Deloo City AFC,16,6.5,Reserve,14.3

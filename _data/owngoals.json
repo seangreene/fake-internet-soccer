@@ -1083,18 +1083,6 @@
       "rank": 84
     },
     {
-      "gw": 16,
-      "player": "Moises Caicedo",
-      "pos": "M",
-      "team": "CHE",
-      "FPts": 7.5,
-      "dropped_by": "Seanhampton FC",
-      "new_team": "Free agent",
-      "dropped_after_n_weeks": 1,
-      "week_picked": 15,
-      "rank": 84
-    },
-    {
       "gw": 6,
       "player": "Granit Xhaka",
       "pos": "M",
@@ -1104,7 +1092,7 @@
       "new_team": "Deloo City AFC",
       "dropped_after_n_weeks": 5,
       "week_picked": 1,
-      "rank": 92
+      "rank": 91
     },
     {
       "gw": 7,
@@ -1116,7 +1104,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 6,
       "week_picked": 1,
-      "rank": 92
+      "rank": 91
     },
     {
       "gw": 8,
@@ -1128,7 +1116,7 @@
       "new_team": "Benford FC",
       "dropped_after_n_weeks": 1,
       "week_picked": 7,
-      "rank": 92
+      "rank": 91
     },
     {
       "gw": 10,
@@ -1140,7 +1128,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 9,
-      "rank": 92
+      "rank": 91
     },
     {
       "gw": 12,
@@ -1152,7 +1140,7 @@
       "new_team": "ZacBurn Rovers FC",
       "dropped_after_n_weeks": 2,
       "week_picked": 10,
-      "rank": 92
+      "rank": 91
     },
     {
       "gw": 13,
@@ -1164,7 +1152,19 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 1,
       "week_picked": 12,
-      "rank": 92
+      "rank": 91
+    },
+    {
+      "gw": 16,
+      "player": "Moises Caicedo",
+      "pos": "M",
+      "team": "CHE",
+      "FPts": 7.0,
+      "dropped_by": "Seanhampton FC",
+      "new_team": "Free agent",
+      "dropped_after_n_weeks": 1,
+      "week_picked": 15,
+      "rank": 91
     },
     {
       "gw": 16,
@@ -1176,7 +1176,7 @@
       "new_team": "Free agent",
       "dropped_after_n_weeks": 8,
       "week_picked": 8,
-      "rank": 92
+      "rank": 91
     },
     {
       "gw": 6,
