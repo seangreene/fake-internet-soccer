@@ -26,8 +26,11 @@
   export let tickGutter = 0;
   /** Horizontal offset of the label in pixels */
   export let dx = 0;
-  /** Vertical offset of the label in pixels */
-  export let dy = 12;
+  /** Vertical offset of the label in pixels. Defaults to 12 below the axis at the bottom, -6 above it at the top */
+  export let dy = undefined;
+  /** 'bottom' (default) or 'top': which edge of the chart the axis sits on. At the top, the labels
+   *  go above the chart and the gridlines run down from it. */
+  export let position = 'bottom';
 
   // reactive, so the anchors update when the ticks do
   $: textAnchor = (i) => {
@@ -39,6 +42,11 @@
   };
 
   $: tickLen = tickMarks === true ? (tickMarkLength ?? 6) : 0;
+  $: top = position === 'top';
+  // the edge the axis sits on, and which way is "outward" (away from the chart) from it
+  $: axisY = top ? ($yRange ? Math.min(...$yRange) : 0) : ($yRange ? Math.max(...$yRange) : $height);
+  $: out = top ? -1 : 1;
+  $: labelDy = dy ?? (top ? -6 : 12);
   $: isBandwidth = typeof $xScale.bandwidth === 'function';
   $: tickVals = Array.isArray(ticks)
     ? ticks
@@ -54,19 +62,20 @@
 
 <g class="axis x-axis" class:snapLabels>
   {#if showBaseline === true}
-    <line class="baseline" y1={$height} y2={$height} x1="0" x2={$width} />
+    <line class="baseline" y1={axisY} y2={axisY} x1="0" x2={$width} />
   {/if}
 
   {#each tickVals as tick, i (tick)}
-    <!-- Fall back to the chart height if the chart has no y dimension -->
-    <g class="tick tick-{i}" transform="translate({$xScale(tick)},{$yRange ? Math.max(...$yRange) : $height})">
+    <!-- Without a y dimension, the axis falls back to the chart's top or bottom edge -->
+    <g class="tick tick-{i}" transform="translate({$xScale(tick)},{axisY})">
       {#if gridlines === true}
-        <line class="gridline" x1={halfBand} x2={halfBand} y1={-$height} y2="0" />
+        <!-- across the chart: up from the bottom axis, down from the top one -->
+        <line class="gridline" x1={halfBand} x2={halfBand} y1={-out * $height} y2="0" />
       {/if}
       {#if tickMarks === true}
-        <line class="tick-mark" x1={halfBand} x2={halfBand} y1={tickGutter} y2={tickGutter + tickLen} />
+        <line class="tick-mark" x1={halfBand} x2={halfBand} y1={out * tickGutter} y2={out * (tickGutter + tickLen)} />
       {/if}
-      <text x={halfBand} y={tickGutter + tickLen} {dx} {dy} text-anchor={textAnchor(i)}>{formatTick(tick)}</text>
+      <text x={halfBand} y={out * (tickGutter + tickLen)} {dx} dy={labelDy} text-anchor={textAnchor(i)}>{formatTick(tick)}</text>
     </g>
   {/each}
 </g>

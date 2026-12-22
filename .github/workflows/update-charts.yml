@@ -1,7 +1,7 @@
 name: Update charts
 
 # Runs the season notebooks (`make update`, then `make players` for the bus page and
-# `make bench` for the bench-warmers page and `make fumbles` for the fumbles graphic),
+# `make bench` for the bench-warmers page and `make owngoals` for the own-goals page),
 # commits the refreshed data, then kicks off "Deploy to production" so the site
 # picks up the new chart versions and data.
 #
@@ -67,8 +67,8 @@ jobs:
         run: make bench
 
       # Also uses the player stats
-      - name: Fumbles (dropped players)
-        run: make fumbles
+      - name: Own goals (dropped players)
+        run: make owngoals
 
       - name: Keep executed notebooks for debugging
         if: always()

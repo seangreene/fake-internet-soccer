@@ -1,0 +1,36 @@
+.owngoals-chart {
+  width: 100%;
+  height: 820px; // 15 rows with three-line labels
+
+  &.scatter {
+
+
+    // narrow screens: each row is a three-line label with its dots underneath
+    &.stack-labels {
+      height: 1040px;
+    }
+  }
+
+  &.stacked {
+    height: 480px; // 10 bars with two-line labels
+
+    // narrow screens: each bar has its two-line label above it
+    &.stack-labels {
+      height: 560px;
+    }
+  }  
+}
+// Narrow screens: the labels sit above each row, where the vertical rules run through them.
+// A white outline behind the letters keeps them readable over the lines.
+.owngoals-chart.stack-labels .y-axis text {
+  paint-order: stroke;
+  stroke: #fff;
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+
+
+.range-lines line {
+  stroke: #626262;
+  stroke-width: 3px;
+}

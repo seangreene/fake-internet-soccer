@@ -30,6 +30,9 @@ url: /bus/
 
 title: Benchwarmers
 url: /benchwarmers/
+
+title: Own goals
+url: /own-goals/
 []
 
 # park the bus bus metadata
@@ -48,9 +51,9 @@ bar_chart_hed: Rostered for the vibes
 bar_chart_label: Most weeks on the bench
 {}
 
-{fumbles}
-headline: What was he thinking?
-description: They clearly didn’t fit the system.
-label: Points scored following a drop or trade
-
+{owngoals}
+headline: Own goals
+description: They clearly just needed time to adapt to the system. But their managers ran out of patience and were promptly proven wrong.
+label: Most points the week after a drop or trade
+note: Gray lines show how long a player was rostered.
 {}

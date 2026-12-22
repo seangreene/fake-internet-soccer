@@ -13,6 +13,7 @@
 @use './components/radial-arcs';
 @use './components/tooltip';
 @use './components/scatter';
+@use './components/point-labels';
 @use './components/axis';
 
 @use 'emoji.scss';
@@ -163,6 +164,11 @@ span.red-card {
         // top/bottom only, so it doesn't cancel the centering (auto) left/right margins
         margin-top: 0;
         margin-bottom: 0;
+      }
+      &.note {
+        flex-basis: 100%;
+        font-size: 0.9em;
+        color: #666;        
       }
     }
 

@@ -25,6 +25,8 @@
   /** Optional: (d) => a value to draw as an outline ring centered on the dot, sized with the
    *  same r scale as the dots; return null for no ring */
   export let ring = null;
+  /** false: plain dots, with no hover, tap or keyboard focus (for a chart with no tooltip) */
+  export let interactive = true;
   /** Accessible name for each dot, as a function of the row */
   export let label = () => '';
 
@@ -55,25 +57,37 @@
 
 <g class="scatter-group">
   {#each $data as d}
-    <circle
-      class="dot"
-      class:active={d === active}
-      cx={cx(d)}
-      cy={cy(d)}
-      r={radius(d)}
-      fill={fillOf(d)}
-      {stroke}
-      stroke-width={strokeWidth}
-      tabindex="0"
-      role="button"
-      aria-label={label(d)}
-      on:pointerenter={(e) => e.pointerType === 'mouse' && show(d)}
-      on:pointerleave={(e) => e.pointerType === 'mouse' && hide()}
-      on:click={() => show(d)}
-      on:focus={() => show(d)}
-      on:blur={hide}
-      on:keydown={(e) => (e.key === 'Enter' || e.key === ' ') && show(d)}
-    />
+    {#if interactive}
+      <circle
+        class="dot interactive"
+        class:active={d === active}
+        cx={cx(d)}
+        cy={cy(d)}
+        r={radius(d)}
+        fill={fillOf(d)}
+        {stroke}
+        stroke-width={strokeWidth}
+        tabindex="0"
+        role="button"
+        aria-label={label(d)}
+        on:pointerenter={(e) => e.pointerType === 'mouse' && show(d)}
+        on:pointerleave={(e) => e.pointerType === 'mouse' && hide()}
+        on:click={() => show(d)}
+        on:focus={() => show(d)}
+        on:blur={hide}
+        on:keydown={(e) => (e.key === 'Enter' || e.key === ' ') && show(d)}
+      />
+    {:else}
+      <circle
+        class="dot"
+        cx={cx(d)}
+        cy={cy(d)}
+        r={radius(d)}
+        fill={fillOf(d)}
+        {stroke}
+        stroke-width={strokeWidth}
+      />
+    {/if}
   {/each}
   <!-- Rings go on top of every dot so a neighbor never covers one. They ignore the pointer,
        so hovering still hits the dot underneath. -->

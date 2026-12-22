@@ -1,10 +1,12 @@
 {
   "season": "16",
   "latest_gw": 15,
-  "fumbles": [
+  "owngoals": [
     {
       "gw": 15,
       "player": "Christos Tzolis",
+      "pos": "F",
+      "team": "ARS",
       "FPts": 28.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -15,6 +17,8 @@
     {
       "gw": 15,
       "player": "Dan Burn",
+      "pos": "D",
+      "team": "NEW",
       "FPts": 27.5,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -25,6 +29,8 @@
     {
       "gw": 15,
       "player": "James Trafford",
+      "pos": "G",
+      "team": "LEE",
       "FPts": 27.0,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -35,6 +41,8 @@
     {
       "gw": 14,
       "player": "Jean-Philippe Mateta",
+      "pos": "F",
+      "team": "CRY",
       "FPts": 26.5,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -45,6 +53,8 @@
     {
       "gw": 13,
       "player": "Ferdi Kadioglu",
+      "pos": "D",
+      "team": "BHA",
       "FPts": 26.0,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -55,6 +65,8 @@
     {
       "gw": 9,
       "player": "Yasin Ayari",
+      "pos": "M",
+      "team": "BHA",
       "FPts": 25.5,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -65,6 +77,8 @@
     {
       "gw": 4,
       "player": "Vitalii Mykolenko",
+      "pos": "D",
+      "team": "EVE",
       "FPts": 25.0,
       "dropped_by": "West Thom United",
       "new_team": "Schadenasty's (Rafa)",
@@ -75,6 +89,8 @@
     {
       "gw": 3,
       "player": "Jayden Bogle",
+      "pos": "D",
+      "team": "LEE",
       "FPts": 24.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -85,6 +101,8 @@
     {
       "gw": 15,
       "player": "Alysson",
+      "pos": "F",
+      "team": "AVL",
       "FPts": 24.0,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -95,6 +113,8 @@
     {
       "gw": 3,
       "player": "Gianluigi Donnarumma",
+      "pos": "G",
+      "team": "MCI",
       "FPts": 21.5,
       "dropped_by": "Newcastle UN-HINGED",
       "new_team": "Free agent",
@@ -105,6 +125,8 @@
     {
       "gw": 7,
       "player": "Antonio Silva",
+      "pos": "D",
+      "team": "BOU",
       "FPts": 21.5,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -115,6 +137,8 @@
     {
       "gw": 8,
       "player": "Julio Enciso",
+      "pos": "M",
+      "team": "IPS",
       "FPts": 21.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -125,6 +149,8 @@
     {
       "gw": 11,
       "player": "Malick Thiaw",
+      "pos": "D",
+      "team": "NEW",
       "FPts": 21.0,
       "dropped_by": "Schadenasty's (Rafa)",
       "new_team": "Free agent",
@@ -135,6 +161,8 @@
     {
       "gw": 5,
       "player": "Bobby Thomas",
+      "pos": "D",
+      "team": "COV",
       "FPts": 20.5,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -145,6 +173,8 @@
     {
       "gw": 2,
       "player": "Youri Tielemans",
+      "pos": "M",
+      "team": "MUN",
       "FPts": 19.5,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -155,6 +185,8 @@
     {
       "gw": 5,
       "player": "Kristoffer Ajer",
+      "pos": "D",
+      "team": "BRF",
       "FPts": 19.0,
       "dropped_by": "West Thom United",
       "new_team": "NikkiPSG FC",
@@ -165,6 +197,8 @@
     {
       "gw": 4,
       "player": "Justin Kluivert",
+      "pos": "M",
+      "team": "BOU",
       "FPts": 18.5,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Cheasle FC",
@@ -175,6 +209,8 @@
     {
       "gw": 5,
       "player": "Thierno Barry",
+      "pos": "F",
+      "team": "EVE",
       "FPts": 18.5,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Newcastle UN-HINGED",
@@ -185,6 +221,8 @@
     {
       "gw": 15,
       "player": "Milos Kerkez",
+      "pos": "D",
+      "team": "LIV",
       "FPts": 18.5,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -195,6 +233,8 @@
     {
       "gw": 3,
       "player": "Jeremy Jacquet",
+      "pos": "D",
+      "team": "LIV",
       "FPts": 18.0,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -205,6 +245,8 @@
     {
       "gw": 7,
       "player": "Youri Tielemans",
+      "pos": "M",
+      "team": "MUN",
       "FPts": 17.5,
       "dropped_by": "Newcastle UN-HINGED",
       "new_team": "Free agent",
@@ -215,6 +257,8 @@
     {
       "gw": 13,
       "player": "Ben White",
+      "pos": "D",
+      "team": "ARS",
       "FPts": 17.5,
       "dropped_by": "Schadenasty's (Rafa)",
       "new_team": "Free agent",
@@ -225,6 +269,8 @@
     {
       "gw": 2,
       "player": "Bobby Thomas",
+      "pos": "D",
+      "team": "COV",
       "FPts": 17.0,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -235,6 +281,8 @@
     {
       "gw": 5,
       "player": "Senne Lammens",
+      "pos": "G",
+      "team": "MUN",
       "FPts": 15.0,
       "dropped_by": "Thottenham Hotsluts",
       "new_team": "Free agent",
@@ -245,6 +293,8 @@
     {
       "gw": 5,
       "player": "Keane Lewis-Potter",
+      "pos": "M",
+      "team": "BRF",
       "FPts": 14.5,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -255,6 +305,8 @@
     {
       "gw": 8,
       "player": "Jack Rudoni",
+      "pos": "M",
+      "team": "COV",
       "FPts": 14.5,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -265,6 +317,8 @@
     {
       "gw": 11,
       "player": "Chris Richards",
+      "pos": "D",
+      "team": "CRY",
       "FPts": 14.5,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -275,6 +329,8 @@
     {
       "gw": 12,
       "player": "Emiliano Martinez",
+      "pos": "G",
+      "team": "CHE",
       "FPts": 14.5,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -285,6 +341,8 @@
     {
       "gw": 13,
       "player": "Chris Richards",
+      "pos": "D",
+      "team": "CRY",
       "FPts": 14.5,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -295,6 +353,8 @@
     {
       "gw": 2,
       "player": "Evanilson",
+      "pos": "F",
+      "team": "BOU",
       "FPts": 14.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -305,6 +365,8 @@
     {
       "gw": 3,
       "player": "Matty Cash",
+      "pos": "D",
+      "team": "AVL",
       "FPts": 14.0,
       "dropped_by": "Newcastle UN-HINGED",
       "new_team": "Free agent",
@@ -315,6 +377,8 @@
     {
       "gw": 15,
       "player": "Joao Gomes",
+      "pos": "M",
+      "team": "AVL",
       "FPts": 14.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -325,6 +389,8 @@
     {
       "gw": 10,
       "player": "Bart Verbruggen",
+      "pos": "G",
+      "team": "BHA",
       "FPts": 13.5,
       "dropped_by": "Newcastle UN-HINGED",
       "new_team": "West Thom United",
@@ -335,6 +401,8 @@
     {
       "gw": 13,
       "player": "Tatsuhiro Sakamoto",
+      "pos": "M",
+      "team": "COV",
       "FPts": 13.5,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -345,6 +413,8 @@
     {
       "gw": 4,
       "player": "Oliver McBurnie",
+      "pos": "F",
+      "team": "HUL",
       "FPts": 13.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -355,6 +425,8 @@
     {
       "gw": 14,
       "player": "Justin Kluivert",
+      "pos": "M",
+      "team": "BOU",
       "FPts": 12.0,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -365,6 +437,8 @@
     {
       "gw": 9,
       "player": "Chris Richards",
+      "pos": "D",
+      "team": "CRY",
       "FPts": 11.5,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -375,6 +449,8 @@
     {
       "gw": 9,
       "player": "Matheus Nunes",
+      "pos": "D",
+      "team": "MCI",
       "FPts": 11.5,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -385,6 +461,8 @@
     {
       "gw": 13,
       "player": "Omar Marmoush",
+      "pos": "F",
+      "team": "TOT",
       "FPts": 11.5,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -395,6 +473,8 @@
     {
       "gw": 3,
       "player": "Ross Barkley",
+      "pos": "M",
+      "team": "AVL",
       "FPts": 11.0,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -405,6 +485,8 @@
     {
       "gw": 3,
       "player": "Benjamin Sesko",
+      "pos": "F",
+      "team": "MUN",
       "FPts": 11.0,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -415,6 +497,8 @@
     {
       "gw": 5,
       "player": "Mikkel Damsgaard",
+      "pos": "M",
+      "team": "BRF",
       "FPts": 11.0,
       "dropped_by": "ZacBurn Rovers FC",
       "new_team": "Free agent",
@@ -425,6 +509,8 @@
     {
       "gw": 10,
       "player": "Dan Burn",
+      "pos": "D",
+      "team": "NEW",
       "FPts": 11.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -435,6 +521,8 @@
     {
       "gw": 12,
       "player": "Mamadou Sangaré",
+      "pos": "M",
+      "team": "BRF",
       "FPts": 11.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -445,6 +533,8 @@
     {
       "gw": 3,
       "player": "Alexis Mac Allister",
+      "pos": "M",
+      "team": "LIV",
       "FPts": 10.5,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -455,6 +545,8 @@
     {
       "gw": 3,
       "player": "Hayden Hackney",
+      "pos": "M",
+      "team": "EVE",
       "FPts": 10.5,
       "dropped_by": "ZacBurn Rovers FC",
       "new_team": "Free agent",
@@ -465,6 +557,8 @@
     {
       "gw": 11,
       "player": "Boubacar Kamara",
+      "pos": "M",
+      "team": "AVL",
       "FPts": 10.5,
       "dropped_by": "ZacBurn Rovers FC",
       "new_team": "Free agent",
@@ -475,6 +569,8 @@
     {
       "gw": 13,
       "player": "Robin Roefs",
+      "pos": "G",
+      "team": "SUN",
       "FPts": 10.5,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -485,6 +581,8 @@
     {
       "gw": 14,
       "player": "Sean Longstaff",
+      "pos": "M",
+      "team": "LEE",
       "FPts": 10.5,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -495,6 +593,8 @@
     {
       "gw": 6,
       "player": "Victor Muñoz",
+      "pos": "F",
+      "team": "LIV",
       "FPts": 10.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -505,6 +605,8 @@
     {
       "gw": 8,
       "player": "Mamadou Sangaré",
+      "pos": "M",
+      "team": "BRF",
       "FPts": 10.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -515,6 +617,8 @@
     {
       "gw": 15,
       "player": "Ben White",
+      "pos": "D",
+      "team": "ARS",
       "FPts": 10.0,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -525,6 +629,8 @@
     {
       "gw": 2,
       "player": "Harvey Barnes",
+      "pos": "M",
+      "team": "NEW",
       "FPts": 9.5,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -535,6 +641,8 @@
     {
       "gw": 2,
       "player": "Dango Ouattara",
+      "pos": "M",
+      "team": "BRF",
       "FPts": 9.5,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -545,6 +653,8 @@
     {
       "gw": 7,
       "player": "John Egan",
+      "pos": "D",
+      "team": "HUL",
       "FPts": 9.5,
       "dropped_by": "Newcastle UN-HINGED",
       "new_team": "Free agent",
@@ -555,6 +665,8 @@
     {
       "gw": 8,
       "player": "Regan Slater",
+      "pos": "M",
+      "team": "HUL",
       "FPts": 9.5,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -565,6 +677,8 @@
     {
       "gw": 9,
       "player": "Shea Charles",
+      "pos": "D",
+      "team": "FUL",
       "FPts": 9.5,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -575,6 +689,8 @@
     {
       "gw": 12,
       "player": "Justin Kluivert",
+      "pos": "M",
+      "team": "BOU",
       "FPts": 9.5,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -585,6 +701,8 @@
     {
       "gw": 2,
       "player": "Alex Iwobi",
+      "pos": "M",
+      "team": "FUL",
       "FPts": 9.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -595,6 +713,8 @@
     {
       "gw": 2,
       "player": "Nikola Milenkovic",
+      "pos": "D",
+      "team": "NOT",
       "FPts": 9.0,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -605,6 +725,8 @@
     {
       "gw": 2,
       "player": "Caleb Yirenkyi",
+      "pos": "M",
+      "team": "COV",
       "FPts": 9.0,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -615,6 +737,8 @@
     {
       "gw": 6,
       "player": "Diogo Dalot",
+      "pos": "D",
+      "team": "MUN",
       "FPts": 9.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -625,6 +749,8 @@
     {
       "gw": 13,
       "player": "Jaidon Anthony",
+      "pos": "M",
+      "team": "BRF",
       "FPts": 9.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -635,6 +761,8 @@
     {
       "gw": 15,
       "player": "Chris Richards",
+      "pos": "D",
+      "team": "CRY",
       "FPts": 9.0,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -645,6 +773,8 @@
     {
       "gw": 3,
       "player": "Dara O'Shea",
+      "pos": "D",
+      "team": "IPS",
       "FPts": 8.5,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -655,6 +785,8 @@
     {
       "gw": 6,
       "player": "Matias Fernandez-Pardo",
+      "pos": "F",
+      "team": "NEW",
       "FPts": 8.5,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -665,6 +797,8 @@
     {
       "gw": 8,
       "player": "Jay da Silva",
+      "pos": "D",
+      "team": "COV",
       "FPts": 8.5,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -675,6 +809,8 @@
     {
       "gw": 9,
       "player": "Amad Diallo",
+      "pos": "M",
+      "team": "MUN",
       "FPts": 8.5,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -685,6 +821,8 @@
     {
       "gw": 9,
       "player": "Emersonn",
+      "pos": "F",
+      "team": "IPS",
       "FPts": 8.5,
       "dropped_by": "ZacBurn Rovers FC",
       "new_team": "Free agent",
@@ -695,6 +833,8 @@
     {
       "gw": 12,
       "player": "Jair Cunha",
+      "pos": "D",
+      "team": "NOT",
       "FPts": 8.5,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -705,6 +845,8 @@
     {
       "gw": 13,
       "player": "Youri Tielemans",
+      "pos": "M",
+      "team": "MUN",
       "FPts": 8.5,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -715,6 +857,8 @@
     {
       "gw": 13,
       "player": "Milos Kerkez",
+      "pos": "D",
+      "team": "LIV",
       "FPts": 8.5,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -725,6 +869,8 @@
     {
       "gw": 15,
       "player": "Emiliano Buendia",
+      "pos": "M",
+      "team": "AVL",
       "FPts": 8.5,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -735,6 +881,8 @@
     {
       "gw": 5,
       "player": "Djordje Petrovic",
+      "pos": "G",
+      "team": "BOU",
       "FPts": 8.0,
       "dropped_by": "ZacBurn Rovers FC",
       "new_team": "Free agent",
@@ -745,6 +893,8 @@
     {
       "gw": 8,
       "player": "Myles Lewis-Skelly",
+      "pos": "M",
+      "team": "ARS",
       "FPts": 8.0,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -755,6 +905,8 @@
     {
       "gw": 9,
       "player": "Anan Khalaili",
+      "pos": "D",
+      "team": "CRY",
       "FPts": 8.0,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -765,6 +917,8 @@
     {
       "gw": 10,
       "player": "Moises Caicedo",
+      "pos": "M",
+      "team": "CHE",
       "FPts": 8.0,
       "dropped_by": "Schadenasty's (Rafa)",
       "new_team": "Free agent",
@@ -775,6 +929,8 @@
     {
       "gw": 4,
       "player": "Harry Maguire",
+      "pos": "D",
+      "team": "MUN",
       "FPts": 7.5,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -785,6 +941,8 @@
     {
       "gw": 6,
       "player": "Daizen Maeda",
+      "pos": "F",
+      "team": "IPS",
       "FPts": 7.5,
       "dropped_by": "ZacBurn Rovers FC",
       "new_team": "Free agent",
@@ -795,6 +953,8 @@
     {
       "gw": 10,
       "player": "Gabriel Gudmundsson",
+      "pos": "D",
+      "team": "LEE",
       "FPts": 7.5,
       "dropped_by": "Newcastle UN-HINGED",
       "new_team": "Free agent",
@@ -805,6 +965,8 @@
     {
       "gw": 10,
       "player": "Estevao",
+      "pos": "F",
+      "team": "CHE",
       "FPts": 7.5,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -815,6 +977,8 @@
     {
       "gw": 11,
       "player": "Harry Wilson",
+      "pos": "M",
+      "team": "LEE",
       "FPts": 7.5,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -825,6 +989,8 @@
     {
       "gw": 11,
       "player": "Abdul Fatawu",
+      "pos": "F",
+      "team": "IPS",
       "FPts": 7.5,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -835,6 +1001,8 @@
     {
       "gw": 14,
       "player": "Brandon Thomas-Asante",
+      "pos": "F",
+      "team": "COV",
       "FPts": 7.5,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -845,6 +1013,8 @@
     {
       "gw": 6,
       "player": "Granit Xhaka",
+      "pos": "M",
+      "team": "SUN",
       "FPts": 7.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "NikkiPSG FC",
@@ -855,6 +1025,8 @@
     {
       "gw": 7,
       "player": "Leif Davis",
+      "pos": "D",
+      "team": "IPS",
       "FPts": 7.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -865,6 +1037,8 @@
     {
       "gw": 8,
       "player": "Eberechi Eze",
+      "pos": "M",
+      "team": "ARS",
       "FPts": 7.0,
       "dropped_by": "Mattchester United",
       "new_team": "Benford FC",
@@ -875,6 +1049,8 @@
     {
       "gw": 10,
       "player": "Marco Palestra",
+      "pos": "D",
+      "team": "CHE",
       "FPts": 7.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -885,6 +1061,8 @@
     {
       "gw": 12,
       "player": "Bart Verbruggen",
+      "pos": "G",
+      "team": "BHA",
       "FPts": 7.0,
       "dropped_by": "West Thom United",
       "new_team": "ZacBurn Rovers FC",
@@ -895,6 +1073,8 @@
     {
       "gw": 13,
       "player": "Noah Okafor",
+      "pos": "F",
+      "team": "LEE",
       "FPts": 7.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -905,6 +1085,8 @@
     {
       "gw": 6,
       "player": "Trai Hume",
+      "pos": "D",
+      "team": "SUN",
       "FPts": 6.5,
       "dropped_by": "ZacBurn Rovers FC",
       "new_team": "Free agent",
@@ -915,6 +1097,8 @@
     {
       "gw": 7,
       "player": "Amad Diallo",
+      "pos": "M",
+      "team": "MUN",
       "FPts": 6.5,
       "dropped_by": "Newcastle UN-HINGED",
       "new_team": "Mattchester United",
@@ -925,6 +1109,8 @@
     {
       "gw": 9,
       "player": "Daichi Kamada",
+      "pos": "M",
+      "team": "CRY",
       "FPts": 6.5,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -935,6 +1121,8 @@
     {
       "gw": 12,
       "player": "Ethan Pinnock",
+      "pos": "D",
+      "team": "COV",
       "FPts": 6.5,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -945,6 +1133,8 @@
     {
       "gw": 3,
       "player": "Nicolas Jackson",
+      "pos": "F",
+      "team": "AVL",
       "FPts": 6.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Benford FC",
@@ -955,6 +1145,8 @@
     {
       "gw": 4,
       "player": "Jaidon Anthony",
+      "pos": "M",
+      "team": "BRF",
       "FPts": 6.0,
       "dropped_by": "Schadenasty's (Rafa)",
       "new_team": "Free agent",
@@ -965,6 +1157,8 @@
     {
       "gw": 10,
       "player": "Nico González",
+      "pos": "M",
+      "team": "NEW",
       "FPts": 6.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -975,6 +1169,8 @@
     {
       "gw": 4,
       "player": "Thomas Meunier",
+      "pos": "D",
+      "team": "SUN",
       "FPts": 5.5,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -985,6 +1181,8 @@
     {
       "gw": 9,
       "player": "John Egan",
+      "pos": "D",
+      "team": "HUL",
       "FPts": 5.5,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -995,6 +1193,8 @@
     {
       "gw": 15,
       "player": "Brian Brobbey",
+      "pos": "F",
+      "team": "SUN",
       "FPts": 5.5,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -1005,6 +1205,8 @@
     {
       "gw": 3,
       "player": "Emiliano Buendia",
+      "pos": "M",
+      "team": "AVL",
       "FPts": 5.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -1015,6 +1217,8 @@
     {
       "gw": 4,
       "player": "Adam Wharton",
+      "pos": "M",
+      "team": "CRY",
       "FPts": 5.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -1025,6 +1229,8 @@
     {
       "gw": 4,
       "player": "Ibrahim Mbaye",
+      "pos": "F",
+      "team": "AVL",
       "FPts": 5.0,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -1035,6 +1241,8 @@
     {
       "gw": 7,
       "player": "Jaidon Anthony",
+      "pos": "M",
+      "team": "BRF",
       "FPts": 5.0,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -1045,6 +1253,8 @@
     {
       "gw": 8,
       "player": "Ryan Giles",
+      "pos": "D",
+      "team": "HUL",
       "FPts": 5.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -1055,6 +1265,8 @@
     {
       "gw": 11,
       "player": "Jordan Henderson",
+      "pos": "M",
+      "team": "CHE",
       "FPts": 5.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -1065,6 +1277,8 @@
     {
       "gw": 14,
       "player": "Luca Williams-Barnett",
+      "pos": "M",
+      "team": "TOT",
       "FPts": 5.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -1075,6 +1289,8 @@
     {
       "gw": 3,
       "player": "Ola Aina",
+      "pos": "D",
+      "team": "NOT",
       "FPts": 4.5,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -1085,6 +1301,8 @@
     {
       "gw": 3,
       "player": "Nilson Angulo",
+      "pos": "M",
+      "team": "SUN",
       "FPts": 4.5,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -1095,6 +1313,8 @@
     {
       "gw": 6,
       "player": "Kobbie Mainoo",
+      "pos": "M",
+      "team": "MUN",
       "FPts": 4.5,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -1105,6 +1325,8 @@
     {
       "gw": 10,
       "player": "Diogo Dalot",
+      "pos": "D",
+      "team": "MUN",
       "FPts": 4.5,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -1115,6 +1337,8 @@
     {
       "gw": 12,
       "player": "Mats Wieffer",
+      "pos": "D",
+      "team": "BHA",
       "FPts": 4.5,
       "dropped_by": "ZacBurn Rovers FC",
       "new_team": "Free agent",
@@ -1125,6 +1349,8 @@
     {
       "gw": 12,
       "player": "Patrick Dorgu",
+      "pos": "D",
+      "team": "MUN",
       "FPts": 4.5,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -1135,6 +1361,8 @@
     {
       "gw": 2,
       "player": "Brian Brobbey",
+      "pos": "F",
+      "team": "SUN",
       "FPts": 4.0,
       "dropped_by": "ZacBurn Rovers FC",
       "new_team": "Free agent",
@@ -1145,6 +1373,8 @@
     {
       "gw": 13,
       "player": "Romeo Lavia",
+      "pos": "M",
+      "team": "CHE",
       "FPts": 4.0,
       "dropped_by": "Schadenasty's (Rafa)",
       "new_team": "Free agent",
@@ -1155,6 +1385,8 @@
     {
       "gw": 14,
       "player": "Abdul Fatawu",
+      "pos": "F",
+      "team": "IPS",
       "FPts": 4.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -1165,6 +1397,8 @@
     {
       "gw": 2,
       "player": "John McGinn",
+      "pos": "M",
+      "team": "AVL",
       "FPts": 3.5,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -1175,6 +1409,8 @@
     {
       "gw": 4,
       "player": "Dan Ndoye",
+      "pos": "F",
+      "team": "NOT",
       "FPts": 3.5,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -1185,6 +1421,8 @@
     {
       "gw": 5,
       "player": "Noah Sadiki",
+      "pos": "M",
+      "team": "SUN",
       "FPts": 3.5,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -1195,6 +1433,8 @@
     {
       "gw": 6,
       "player": "Lukas Hornícek",
+      "pos": "G",
+      "team": "NEW",
       "FPts": 3.5,
       "dropped_by": "Newcastle UN-HINGED",
       "new_team": "Free agent",
@@ -1205,6 +1445,8 @@
     {
       "gw": 9,
       "player": "Dan Ndoye",
+      "pos": "F",
+      "team": "NOT",
       "FPts": 3.5,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -1215,6 +1457,8 @@
     {
       "gw": 10,
       "player": "Nico O'Reilly",
+      "pos": "D",
+      "team": "MCI",
       "FPts": 3.5,
       "dropped_by": "ZacBurn Rovers FC",
       "new_team": "Free agent",
@@ -1225,6 +1469,8 @@
     {
       "gw": 15,
       "player": "Matty Cash",
+      "pos": "D",
+      "team": "AVL",
       "FPts": 3.5,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -1235,6 +1481,8 @@
     {
       "gw": 4,
       "player": "Milos Kerkez",
+      "pos": "D",
+      "team": "LIV",
       "FPts": 3.0,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -1245,6 +1493,8 @@
     {
       "gw": 10,
       "player": "Joe Willock",
+      "pos": "M",
+      "team": "NEW",
       "FPts": 3.0,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -1255,6 +1505,8 @@
     {
       "gw": 12,
       "player": "David Affengruber",
+      "pos": "D",
+      "team": "FUL",
       "FPts": 3.0,
       "dropped_by": "ZacBurn Rovers FC",
       "new_team": "West Thom United",
@@ -1265,6 +1517,8 @@
     {
       "gw": 14,
       "player": "Patrick Dorgu",
+      "pos": "D",
+      "team": "MUN",
       "FPts": 3.0,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -1275,6 +1529,8 @@
     {
       "gw": 15,
       "player": "Gianluigi Donnarumma",
+      "pos": "G",
+      "team": "MCI",
       "FPts": 3.0,
       "dropped_by": "ZacBurn Rovers FC",
       "new_team": "Free agent",
@@ -1285,6 +1541,8 @@
     {
       "gw": 9,
       "player": "Gonzalo García",
+      "pos": "F",
+      "team": "FUL",
       "FPts": 2.5,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -1295,6 +1553,8 @@
     {
       "gw": 10,
       "player": "Dango Ouattara",
+      "pos": "M",
+      "team": "BRF",
       "FPts": 2.5,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -1305,6 +1565,8 @@
     {
       "gw": 3,
       "player": "Jaka Bijol",
+      "pos": "D",
+      "team": "LEE",
       "FPts": 2.0,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -1315,6 +1577,8 @@
     {
       "gw": 4,
       "player": "Dango Ouattara",
+      "pos": "M",
+      "team": "BRF",
       "FPts": 2.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -1325,6 +1589,8 @@
     {
       "gw": 5,
       "player": "Viktor Gyökeres",
+      "pos": "F",
+      "team": "ARS",
       "FPts": 2.0,
       "dropped_by": "Newcastle UN-HINGED",
       "new_team": "Free agent",
@@ -1335,6 +1601,8 @@
     {
       "gw": 5,
       "player": "Robin Roefs",
+      "pos": "G",
+      "team": "SUN",
       "FPts": 2.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -1345,6 +1613,8 @@
     {
       "gw": 6,
       "player": "Ayyoub Bouaddi",
+      "pos": "M",
+      "team": "MCI",
       "FPts": 2.0,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -1355,6 +1625,8 @@
     {
       "gw": 10,
       "player": "Mathias Jensen",
+      "pos": "M",
+      "team": "BRF",
       "FPts": 2.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -1365,6 +1637,8 @@
     {
       "gw": 12,
       "player": "Levi Colwill",
+      "pos": "D",
+      "team": "CHE",
       "FPts": 2.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -1375,6 +1649,8 @@
     {
       "gw": 2,
       "player": "Rio Ngumoha",
+      "pos": "F",
+      "team": "LIV",
       "FPts": 1.5,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -1385,6 +1661,8 @@
     {
       "gw": 5,
       "player": "Eberechi Eze",
+      "pos": "M",
+      "team": "ARS",
       "FPts": 1.5,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -1395,6 +1673,8 @@
     {
       "gw": 13,
       "player": "Andrew Robertson",
+      "pos": "D",
+      "team": "TOT",
       "FPts": 1.5,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -1405,6 +1685,8 @@
     {
       "gw": 13,
       "player": "Georginio Rutter",
+      "pos": "F",
+      "team": "BHA",
       "FPts": 1.5,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -1415,6 +1697,8 @@
     {
       "gw": 14,
       "player": "Rio Ngumoha",
+      "pos": "F",
+      "team": "LIV",
       "FPts": 1.5,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -1425,6 +1709,8 @@
     {
       "gw": 15,
       "player": "Adam Smith",
+      "pos": "D",
+      "team": "BOU",
       "FPts": 1.5,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -1435,6 +1721,8 @@
     {
       "gw": 2,
       "player": "Bart Verbruggen",
+      "pos": "G",
+      "team": "BHA",
       "FPts": 1.0,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -1445,6 +1733,8 @@
     {
       "gw": 2,
       "player": "Ferdi Kadioglu",
+      "pos": "D",
+      "team": "BHA",
       "FPts": 1.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -1455,6 +1745,8 @@
     {
       "gw": 3,
       "player": "Piero Hincapié",
+      "pos": "D",
+      "team": "ARS",
       "FPts": 1.0,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -1465,6 +1757,8 @@
     {
       "gw": 7,
       "player": "Malick Yalcouye",
+      "pos": "M",
+      "team": "BHA",
       "FPts": 1.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -1475,6 +1769,8 @@
     {
       "gw": 9,
       "player": "Liam Delap",
+      "pos": "F",
+      "team": "NOT",
       "FPts": 1.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -1485,6 +1781,8 @@
     {
       "gw": 12,
       "player": "Tyrique George",
+      "pos": "F",
+      "team": "EVE",
       "FPts": 1.0,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -1495,6 +1793,8 @@
     {
       "gw": 12,
       "player": "Harrison Armstrong",
+      "pos": "M",
+      "team": "EVE",
       "FPts": 1.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -1505,6 +1805,8 @@
     {
       "gw": 3,
       "player": "Igor Jesus",
+      "pos": "F",
+      "team": "NOT",
       "FPts": 0.5,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -1515,6 +1817,8 @@
     {
       "gw": 8,
       "player": "Louie Koumas",
+      "pos": "F",
+      "team": "LIV",
       "FPts": 0.5,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -1525,6 +1829,8 @@
     {
       "gw": 15,
       "player": "William Osula",
+      "pos": "F",
+      "team": "NEW",
       "FPts": 0.5,
       "dropped_by": "Schadenasty's (Rafa)",
       "new_team": "Free agent",
@@ -1535,6 +1841,8 @@
     {
       "gw": 15,
       "player": "Georginio Rutter",
+      "pos": "F",
+      "team": "BHA",
       "FPts": 0.5,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -1545,6 +1853,8 @@
     {
       "gw": 2,
       "player": "William Saliba",
+      "pos": "D",
+      "team": "ARS",
       "FPts": 0.0,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -1555,6 +1865,8 @@
     {
       "gw": 2,
       "player": "Pascal Struijk",
+      "pos": "D",
+      "team": "BHA",
       "FPts": 0.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -1565,6 +1877,8 @@
     {
       "gw": 2,
       "player": "Ollie Watkins",
+      "pos": "F",
+      "team": "AVL",
       "FPts": 0.0,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -1575,6 +1889,8 @@
     {
       "gw": 2,
       "player": "Rayan Ait-Nouri",
+      "pos": "D",
+      "team": "MCI",
       "FPts": 0.0,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -1585,6 +1901,8 @@
     {
       "gw": 2,
       "player": "Jean-Philippe Mateta",
+      "pos": "F",
+      "team": "CRY",
       "FPts": 0.0,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -1595,6 +1913,8 @@
     {
       "gw": 2,
       "player": "Marcos Senesi",
+      "pos": "D",
+      "team": "TOT",
       "FPts": 0.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -1605,6 +1925,8 @@
     {
       "gw": 2,
       "player": "Matheus Nunes",
+      "pos": "D",
+      "team": "MCI",
       "FPts": 0.0,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -1615,6 +1937,8 @@
     {
       "gw": 2,
       "player": "Andrey Santos",
+      "pos": "M",
+      "team": "MUN",
       "FPts": 0.0,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -1625,6 +1949,8 @@
     {
       "gw": 2,
       "player": "Estevao",
+      "pos": "F",
+      "team": "CHE",
       "FPts": 0.0,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -1635,6 +1961,8 @@
     {
       "gw": 3,
       "player": "Dominic Solanke",
+      "pos": "F",
+      "team": "TOT",
       "FPts": 0.0,
       "dropped_by": "Benford FC",
       "new_team": "Thottenham Hotsluts",
@@ -1645,6 +1973,8 @@
     {
       "gw": 3,
       "player": "Richarlison",
+      "pos": "F",
+      "team": "TOT",
       "FPts": 0.0,
       "dropped_by": "Thottenham Hotsluts",
       "new_team": "Free agent",
@@ -1655,6 +1985,8 @@
     {
       "gw": 3,
       "player": "Levi Colwill",
+      "pos": "D",
+      "team": "CHE",
       "FPts": 0.0,
       "dropped_by": "Newcastle UN-HINGED",
       "new_team": "Free agent",
@@ -1665,6 +1997,8 @@
     {
       "gw": 3,
       "player": "Noni Madueke",
+      "pos": "M",
+      "team": "ARS",
       "FPts": 0.0,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -1675,6 +2009,8 @@
     {
       "gw": 3,
       "player": "Yankuba Minteh",
+      "pos": "M",
+      "team": "BHA",
       "FPts": 0.0,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -1685,6 +2021,8 @@
     {
       "gw": 3,
       "player": "Federico Chiesa",
+      "pos": "F",
+      "team": "LIV",
       "FPts": 0.0,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -1695,6 +2033,8 @@
     {
       "gw": 4,
       "player": "Anthony Elanga",
+      "pos": "F",
+      "team": "NEW",
       "FPts": 0.0,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -1705,6 +2045,8 @@
     {
       "gw": 4,
       "player": "William Osula",
+      "pos": "F",
+      "team": "NEW",
       "FPts": 0.0,
       "dropped_by": "Schadenasty's (Rafa)",
       "new_team": "Free agent",
@@ -1715,6 +2057,8 @@
     {
       "gw": 4,
       "player": "Omar Alderete",
+      "pos": "D",
+      "team": "SUN",
       "FPts": 0.0,
       "dropped_by": "ZacBurn Rovers FC",
       "new_team": "Free agent",
@@ -1725,6 +2069,8 @@
     {
       "gw": 5,
       "player": "Ben White",
+      "pos": "D",
+      "team": "ARS",
       "FPts": 0.0,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -1735,6 +2081,8 @@
     {
       "gw": 5,
       "player": "Reece James",
+      "pos": "D",
+      "team": "CHE",
       "FPts": 0.0,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -1745,6 +2093,8 @@
     {
       "gw": 5,
       "player": "Eli Kroupi",
+      "pos": "F",
+      "team": "BOU",
       "FPts": 0.0,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -1755,6 +2105,8 @@
     {
       "gw": 5,
       "player": "Jorrel Hato",
+      "pos": "D",
+      "team": "CHE",
       "FPts": 0.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -1765,6 +2117,8 @@
     {
       "gw": 5,
       "player": "Amar Dedic",
+      "pos": "D",
+      "team": "NEW",
       "FPts": 0.0,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -1775,6 +2129,8 @@
     {
       "gw": 6,
       "player": "Danny Welbeck",
+      "pos": "F",
+      "team": "CHE",
       "FPts": 0.0,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -1785,6 +2141,8 @@
     {
       "gw": 6,
       "player": "Kaoru Mitoma",
+      "pos": "M",
+      "team": "BHA",
       "FPts": 0.0,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -1795,6 +2153,8 @@
     {
       "gw": 7,
       "player": "Harry Wilson",
+      "pos": "M",
+      "team": "LEE",
       "FPts": 0.0,
       "dropped_by": "Schadenasty's (Rafa)",
       "new_team": "Free agent",
@@ -1805,6 +2165,8 @@
     {
       "gw": 7,
       "player": "William Saliba",
+      "pos": "D",
+      "team": "ARS",
       "FPts": 0.0,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -1815,6 +2177,8 @@
     {
       "gw": 7,
       "player": "Ismaila Sarr",
+      "pos": "M",
+      "team": "CRY",
       "FPts": 0.0,
       "dropped_by": "ZacBurn Rovers FC",
       "new_team": "Free agent",
@@ -1825,6 +2189,8 @@
     {
       "gw": 7,
       "player": "Justin Kluivert",
+      "pos": "M",
+      "team": "BOU",
       "FPts": 0.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -1835,6 +2201,8 @@
     {
       "gw": 7,
       "player": "Ryan Gravenberch",
+      "pos": "M",
+      "team": "LIV",
       "FPts": 0.0,
       "dropped_by": "Schadenasty's (Rafa)",
       "new_team": "Free agent",
@@ -1845,6 +2213,8 @@
     {
       "gw": 7,
       "player": "Jannik Schuster",
+      "pos": "D",
+      "team": "BRF",
       "FPts": 0.0,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -1855,6 +2225,8 @@
     {
       "gw": 8,
       "player": "Emiliano Martinez",
+      "pos": "G",
+      "team": "CHE",
       "FPts": 0.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -1865,6 +2237,8 @@
     {
       "gw": 8,
       "player": "Danny Ballard",
+      "pos": "D",
+      "team": "SUN",
       "FPts": 0.0,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -1875,6 +2249,8 @@
     {
       "gw": 8,
       "player": "Vitaly Janelt",
+      "pos": "M",
+      "team": "BRF",
       "FPts": 0.0,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -1885,6 +2261,8 @@
     {
       "gw": 8,
       "player": "Nathan Collins",
+      "pos": "D",
+      "team": "BRF",
       "FPts": 0.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -1895,6 +2273,8 @@
     {
       "gw": 8,
       "player": "Cristhian Mosquera",
+      "pos": "D",
+      "team": "ARS",
       "FPts": 0.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -1905,6 +2285,8 @@
     {
       "gw": 9,
       "player": "Ben White",
+      "pos": "D",
+      "team": "ARS",
       "FPts": 0.0,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -1915,6 +2297,8 @@
     {
       "gw": 9,
       "player": "Marc Guehi",
+      "pos": "D",
+      "team": "MCI",
       "FPts": 0.0,
       "dropped_by": "Newcastle UN-HINGED",
       "new_team": "Free agent",
@@ -1925,6 +2309,8 @@
     {
       "gw": 9,
       "player": "Ferdi Kadioglu",
+      "pos": "D",
+      "team": "BHA",
       "FPts": 0.0,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -1935,6 +2321,8 @@
     {
       "gw": 9,
       "player": "Jorrel Hato",
+      "pos": "D",
+      "team": "CHE",
       "FPts": 0.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -1945,6 +2333,8 @@
     {
       "gw": 10,
       "player": "Matty Cash",
+      "pos": "D",
+      "team": "AVL",
       "FPts": 0.0,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -1955,6 +2345,8 @@
     {
       "gw": 10,
       "player": "Anthony Elanga",
+      "pos": "F",
+      "team": "NEW",
       "FPts": 0.0,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -1965,6 +2357,8 @@
     {
       "gw": 10,
       "player": "Valentino Livramento",
+      "pos": "D",
+      "team": "NEW",
       "FPts": 0.0,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -1975,6 +2369,8 @@
     {
       "gw": 10,
       "player": "Sven Botman",
+      "pos": "D",
+      "team": "NEW",
       "FPts": 0.0,
       "dropped_by": "ZacBurn Rovers FC",
       "new_team": "Free agent",
@@ -1985,6 +2381,8 @@
     {
       "gw": 11,
       "player": "Archie Gray",
+      "pos": "M",
+      "team": "TOT",
       "FPts": 0.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -1995,6 +2393,8 @@
     {
       "gw": 11,
       "player": "Mike Penders",
+      "pos": "G",
+      "team": "CHE",
       "FPts": 0.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -2005,6 +2405,8 @@
     {
       "gw": 12,
       "player": "Taiwo Awoniyi",
+      "pos": "F",
+      "team": "COV",
       "FPts": 0.0,
       "dropped_by": "ZacBurn Rovers FC",
       "new_team": "Free agent",
@@ -2015,6 +2417,8 @@
     {
       "gw": 12,
       "player": "Estevao",
+      "pos": "F",
+      "team": "CHE",
       "FPts": 0.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -2025,6 +2429,8 @@
     {
       "gw": 12,
       "player": "Costinha",
+      "pos": "D",
+      "team": "BHA",
       "FPts": 0.0,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -2035,6 +2441,8 @@
     {
       "gw": 13,
       "player": "Phil Foden",
+      "pos": "M",
+      "team": "MCI",
       "FPts": 0.0,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -2045,6 +2453,8 @@
     {
       "gw": 13,
       "player": "Timothy Castagne",
+      "pos": "D",
+      "team": "FUL",
       "FPts": 0.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -2055,6 +2465,8 @@
     {
       "gw": 13,
       "player": "Wesley Fofana",
+      "pos": "D",
+      "team": "CHE",
       "FPts": 0.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -2065,6 +2477,8 @@
     {
       "gw": 13,
       "player": "Valentino Livramento",
+      "pos": "D",
+      "team": "NEW",
       "FPts": 0.0,
       "dropped_by": "Mattchester United",
       "new_team": "Free agent",
@@ -2075,6 +2489,8 @@
     {
       "gw": 13,
       "player": "William Osula",
+      "pos": "F",
+      "team": "NEW",
       "FPts": 0.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -2085,6 +2501,8 @@
     {
       "gw": 13,
       "player": "Oscar Bobb",
+      "pos": "M",
+      "team": "FUL",
       "FPts": 0.0,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -2095,6 +2513,8 @@
     {
       "gw": 13,
       "player": "Yankuba Minteh",
+      "pos": "M",
+      "team": "BHA",
       "FPts": 0.0,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -2105,6 +2525,8 @@
     {
       "gw": 13,
       "player": "Michael Svoboda",
+      "pos": "D",
+      "team": "BHA",
       "FPts": 0.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -2115,6 +2537,8 @@
     {
       "gw": 14,
       "player": "Granit Xhaka",
+      "pos": "M",
+      "team": "SUN",
       "FPts": 0.0,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -2125,6 +2549,8 @@
     {
       "gw": 14,
       "player": "Konstantinos Tsimikas",
+      "pos": "D",
+      "team": "LIV",
       "FPts": 0.0,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -2135,6 +2561,8 @@
     {
       "gw": 14,
       "player": "Liam Delap",
+      "pos": "F",
+      "team": "NOT",
       "FPts": 0.0,
       "dropped_by": "Schadenasty's (Rafa)",
       "new_team": "Free agent",
@@ -2145,6 +2573,8 @@
     {
       "gw": 14,
       "player": "Destiny Udogie",
+      "pos": "D",
+      "team": "TOT",
       "FPts": 0.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -2155,6 +2585,8 @@
     {
       "gw": 14,
       "player": "Maxence Lacroix",
+      "pos": "D",
+      "team": "CHE",
       "FPts": 0.0,
       "dropped_by": "Schadenasty's (Rafa)",
       "new_team": "Free agent",
@@ -2165,6 +2597,8 @@
     {
       "gw": 14,
       "player": "Eli Kroupi",
+      "pos": "F",
+      "team": "BOU",
       "FPts": 0.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -2175,6 +2609,8 @@
     {
       "gw": 15,
       "player": "Mikel Merino",
+      "pos": "M",
+      "team": "ARS",
       "FPts": 0.0,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -2185,6 +2621,8 @@
     {
       "gw": 15,
       "player": "Joshua King",
+      "pos": "M",
+      "team": "FUL",
       "FPts": 0.0,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -2195,6 +2633,8 @@
     {
       "gw": 15,
       "player": "Noah Okafor",
+      "pos": "F",
+      "team": "LEE",
       "FPts": 0.0,
       "dropped_by": "NikkiPSG FC",
       "new_team": "Free agent",
@@ -2205,6 +2645,8 @@
     {
       "gw": 3,
       "player": "Patrick Dorgu",
+      "pos": "D",
+      "team": "MUN",
       "FPts": -0.5,
       "dropped_by": "Cheasle FC",
       "new_team": "Free agent",
@@ -2215,6 +2657,8 @@
     {
       "gw": 6,
       "player": "Tyrique George",
+      "pos": "F",
+      "team": "EVE",
       "FPts": -0.5,
       "dropped_by": "ZacBurn Rovers FC",
       "new_team": "Free agent",
@@ -2225,6 +2669,8 @@
     {
       "gw": 10,
       "player": "Eberechi Eze",
+      "pos": "M",
+      "team": "ARS",
       "FPts": -0.5,
       "dropped_by": "Benford FC",
       "new_team": "Free agent",
@@ -2235,6 +2681,8 @@
     {
       "gw": 10,
       "player": "James Mcatee",
+      "pos": "M",
+      "team": "NOT",
       "FPts": -0.5,
       "dropped_by": "Seanhampton FC",
       "new_team": "Free agent",
@@ -2245,6 +2693,8 @@
     {
       "gw": 11,
       "player": "Omar Marmoush",
+      "pos": "F",
+      "team": "TOT",
       "FPts": -0.5,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -2255,6 +2705,8 @@
     {
       "gw": 8,
       "player": "Marco Palestra",
+      "pos": "D",
+      "team": "CHE",
       "FPts": -2.0,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",
@@ -2265,6 +2717,8 @@
     {
       "gw": 9,
       "player": "Jean-Philippe Mateta",
+      "pos": "F",
+      "team": "CRY",
       "FPts": -3.5,
       "dropped_by": "West Thom United",
       "new_team": "Free agent",

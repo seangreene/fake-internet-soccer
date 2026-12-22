@@ -3,7 +3,7 @@ const entrypoints = [
   'app',
   'bus',
   'benchwarmers',
-  'fumbles'
+  'owngoals'
 ];
 
 export default {

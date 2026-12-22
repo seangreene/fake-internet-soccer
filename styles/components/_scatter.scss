@@ -1,7 +1,7 @@
 // Scatter dots: scripts/components/Scatter.svelte
 
-.scatter-group .dot {
-  cursor: pointer;
+.scatter-group .dot.interactive {
+  cursor: pointer; // only dots that open a tooltip (Scatter's `interactive`, the default)
 
   // the dot with the tooltip open (pointed at, tapped or focused)
   &.active {
