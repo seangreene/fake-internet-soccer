@@ -5,7 +5,7 @@
   Styles: styles/benchwarmers.scss
 -->
 <script>
-  import { LayerCake, Svg, Html } from 'layercake';
+  import { LayerCake, Svg } from 'layercake';
   import { scaleBand, scaleSqrt, scaleLinear } from 'd3-scale';
   import { range, extent } from 'd3-array';
 
@@ -14,10 +14,6 @@
   import PointLabels from './PointLabels.svelte';
   import AxisX from './AxisX.svelte';
   import AxisY from './AxisY.svelte';
-
-  import SizeLegend from './SizeLegend.svelte';
-  import Tooltip from './Tooltip.svelte';
-  import { statusColors } from '../utils/player_status.js';
 
   /** bench_warmers.json's `scatter` rows: { rank, player, team, pos, fantasy_team, gw, FPts, roster_status } */
   export let data;
@@ -77,9 +73,6 @@
   $: maxPoints = Math.max(...chartData.map((d) => d.points));
   $: rDomain = [0, maxPoints];
   $: rRange = [0, rMax];
-  $: radius = scaleSqrt().domain(rDomain).range(rRange).clamp(true);
-  // Round sample values for the key, kept to ones the data actually reaches
-  $: sizeKeyValues = [5, 15, 25].filter((v) => v <= maxPoints);
 
   // Rules and labels on the odd gameweeks (1, 3, 5...), like the bar chart
   $: latestGw = Math.max(...chartData.map((d) => d.gw));
@@ -101,7 +94,6 @@
     x={xKey}
     y={yKey}
     r={rKey}
-    rScale={scaleSqrt().clamp(true)}
     {rDomain}
     {rRange}
     xPadding={[scalePadding, scalePadding]}
