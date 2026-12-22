@@ -22,7 +22,6 @@
   /** bench_warmers.json's `scatter` rows: { rank, player, team, pos, fantasy_team, gw, FPts, roster_status } */
   export let data;
 
-  $: console.log(data)
 
   // 1. Clean up the rows. Layer Cake wants them flat: one row per dot (player + gameweek).
   //    No grouping needed: the y scale puts each player's dots on his own row.
