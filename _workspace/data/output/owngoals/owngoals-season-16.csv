@@ -4,7 +4,7 @@ gw,player,pos,team,FPts,dropped_by,new_team,dropped_after_n_weeks,week_picked,ra
 15,James Trafford,G,LEE,27.0,Mattchester United,Free agent,14,1,3
 14,Jean-Philippe Mateta,F,CRY,26.5,Mattchester United,Free agent,1,13,4
 13,Ferdi Kadioglu,D,BHA,26.0,Benford FC,Free agent,1,12,5
-9,Yasin Ayari,M,BHA,25.5,NikkiPSG FC,Free agent,1,8,6
+9,Yasin Ayari,M,BHA,25.5,Deloo City AFC,Free agent,1,8,6
 4,Vitalii Mykolenko,D,EVE,25.0,West Thom United,Schadenasty's (Rafa),1,3,7
 3,Jayden Bogle,D,LEE,24.0,Cheasle FC,Free agent,1,2,8
 15,Alysson,F,AVL,24.0,West Thom United,Free agent,4,11,8
@@ -13,216 +13,234 @@ gw,player,pos,team,FPts,dropped_by,new_team,dropped_after_n_weeks,week_picked,ra
 8,Julio Enciso,M,IPS,21.0,Cheasle FC,Free agent,7,1,12
 11,Malick Thiaw,D,NEW,21.0,Schadenasty's (Rafa),Free agent,10,1,12
 5,Bobby Thomas,D,COV,20.5,West Thom United,Free agent,1,4,14
-2,Youri Tielemans,M,MUN,19.5,Cheasle FC,Free agent,1,1,15
-5,Kristoffer Ajer,D,BRF,19.0,West Thom United,NikkiPSG FC,2,3,16
-4,Justin Kluivert,M,BOU,18.5,NikkiPSG FC,Cheasle FC,1,3,17
-5,Thierno Barry,F,EVE,18.5,NikkiPSG FC,Newcastle UN-HINGED,3,2,17
-15,Milos Kerkez,D,LIV,18.5,NikkiPSG FC,Free agent,1,14,17
-3,Jeremy Jacquet,D,LIV,18.0,NikkiPSG FC,Free agent,2,1,20
-7,Youri Tielemans,M,MUN,17.5,Newcastle UN-HINGED,Free agent,4,3,21
-13,Ben White,D,ARS,17.5,Schadenasty's (Rafa),Free agent,3,10,21
-2,Bobby Thomas,D,COV,17.0,West Thom United,Free agent,1,1,23
-5,Senne Lammens,G,MUN,15.0,Thottenham Hotsluts,Free agent,4,1,24
-5,Keane Lewis-Potter,M,BRF,14.5,Mattchester United,Free agent,3,2,25
-8,Jack Rudoni,M,COV,14.5,Benford FC,Free agent,1,7,25
-11,Chris Richards,D,CRY,14.5,West Thom United,Free agent,1,10,25
-12,Emiliano Martinez,G,CHE,14.5,Cheasle FC,Free agent,1,11,25
-13,Chris Richards,D,CRY,14.5,West Thom United,Free agent,1,12,25
-2,Evanilson,F,BOU,14.0,Cheasle FC,Free agent,1,1,30
-3,Matty Cash,D,AVL,14.0,Newcastle UN-HINGED,Free agent,2,1,30
-15,Joao Gomes,M,AVL,14.0,Seanhampton FC,Free agent,1,14,30
-10,Bart Verbruggen,G,BHA,13.5,Newcastle UN-HINGED,West Thom United,4,6,33
-13,Tatsuhiro Sakamoto,M,COV,13.5,Seanhampton FC,Free agent,1,12,33
-4,Oliver McBurnie,F,HUL,13.0,Seanhampton FC,Free agent,2,2,35
-14,Justin Kluivert,M,BOU,12.0,NikkiPSG FC,Free agent,1,13,36
-9,Chris Richards,D,CRY,11.5,Seanhampton FC,Free agent,8,1,37
-9,Matheus Nunes,D,MCI,11.5,West Thom United,Free agent,4,5,37
-13,Omar Marmoush,F,TOT,11.5,NikkiPSG FC,Free agent,1,12,37
-3,Ross Barkley,M,AVL,11.0,Benford FC,Free agent,1,2,40
-3,Benjamin Sesko,F,MUN,11.0,Mattchester United,Free agent,2,1,40
-5,Mikkel Damsgaard,M,BRF,11.0,ZacBurn Rovers FC,Free agent,4,1,40
-10,Dan Burn,D,NEW,11.0,Seanhampton FC,Free agent,1,9,40
-12,Mamadou Sangaré,M,BRF,11.0,Seanhampton FC,Free agent,2,10,40
-3,Alexis Mac Allister,M,LIV,10.5,NikkiPSG FC,Free agent,2,1,45
-3,Hayden Hackney,M,EVE,10.5,ZacBurn Rovers FC,Free agent,2,1,45
-11,Boubacar Kamara,M,AVL,10.5,ZacBurn Rovers FC,Free agent,3,8,45
-13,Robin Roefs,G,SUN,10.5,Cheasle FC,Free agent,1,12,45
-14,Sean Longstaff,M,LEE,10.5,Seanhampton FC,Free agent,1,13,45
-6,Victor Muñoz,F,LIV,10.0,Cheasle FC,Free agent,4,2,50
-8,Mamadou Sangaré,M,BRF,10.0,Seanhampton FC,Free agent,6,2,50
-15,Ben White,D,ARS,10.0,NikkiPSG FC,Free agent,1,14,50
-2,Harvey Barnes,M,NEW,9.5,West Thom United,Free agent,1,1,53
-2,Dango Ouattara,M,BRF,9.5,Seanhampton FC,Free agent,1,1,53
-7,John Egan,D,HUL,9.5,Newcastle UN-HINGED,Free agent,5,2,53
-8,Regan Slater,M,HUL,9.5,NikkiPSG FC,Free agent,4,4,53
-9,Shea Charles,D,FUL,9.5,West Thom United,Free agent,4,5,53
-12,Justin Kluivert,M,BOU,9.5,Mattchester United,Free agent,4,8,53
-2,Alex Iwobi,M,FUL,9.0,Seanhampton FC,Free agent,1,1,59
-2,Nikola Milenkovic,D,NOT,9.0,West Thom United,Free agent,1,1,59
-2,Caleb Yirenkyi,M,COV,9.0,Mattchester United,Free agent,1,1,59
-6,Diogo Dalot,D,MUN,9.0,Cheasle FC,Free agent,3,3,59
-13,Jaidon Anthony,M,BRF,9.0,Cheasle FC,Free agent,1,12,59
-15,Chris Richards,D,CRY,9.0,West Thom United,Free agent,1,14,59
-3,Dara O'Shea,D,IPS,8.5,West Thom United,Free agent,1,2,65
-6,Matias Fernandez-Pardo,F,NEW,8.5,Benford FC,Free agent,2,4,65
-8,Jay da Silva,D,COV,8.5,Cheasle FC,Free agent,1,7,65
-9,Amad Diallo,M,MUN,8.5,Mattchester United,Free agent,2,7,65
-9,Emersonn,F,IPS,8.5,ZacBurn Rovers FC,Free agent,8,1,65
-12,Jair Cunha,D,NOT,8.5,NikkiPSG FC,Free agent,1,11,65
-13,Youri Tielemans,M,MUN,8.5,Mattchester United,Free agent,2,11,65
-13,Milos Kerkez,D,LIV,8.5,Benford FC,Free agent,3,10,65
-15,Emiliano Buendia,M,AVL,8.5,Mattchester United,Free agent,1,14,65
-5,Djordje Petrovic,G,BOU,8.0,ZacBurn Rovers FC,Free agent,4,1,74
-8,Myles Lewis-Skelly,M,ARS,8.0,NikkiPSG FC,Free agent,7,1,74
-9,Anan Khalaili,D,CRY,8.0,West Thom United,Free agent,6,3,74
-10,Moises Caicedo,M,CHE,8.0,Schadenasty's (Rafa),Free agent,9,1,74
-4,Harry Maguire,D,MUN,7.5,NikkiPSG FC,Free agent,1,3,78
-6,Daizen Maeda,F,IPS,7.5,ZacBurn Rovers FC,Free agent,5,1,78
-10,Gabriel Gudmundsson,D,LEE,7.5,Newcastle UN-HINGED,Free agent,3,7,78
-10,Estevao,F,CHE,7.5,West Thom United,Free agent,1,9,78
-11,Harry Wilson,M,LEE,7.5,Mattchester United,Free agent,1,10,78
-11,Abdul Fatawu,F,IPS,7.5,Cheasle FC,Free agent,10,1,78
-14,Brandon Thomas-Asante,F,COV,7.5,West Thom United,Free agent,1,13,78
-6,Granit Xhaka,M,SUN,7.0,Seanhampton FC,NikkiPSG FC,5,1,85
-7,Leif Davis,D,IPS,7.0,Cheasle FC,Free agent,6,1,85
-8,Eberechi Eze,M,ARS,7.0,Mattchester United,Benford FC,1,7,85
-10,Marco Palestra,D,CHE,7.0,Cheasle FC,Free agent,1,9,85
-12,Bart Verbruggen,G,BHA,7.0,West Thom United,ZacBurn Rovers FC,2,10,85
-13,Noah Okafor,F,LEE,7.0,Cheasle FC,Free agent,1,12,85
-6,Trai Hume,D,SUN,6.5,ZacBurn Rovers FC,Free agent,3,3,91
-7,Amad Diallo,M,MUN,6.5,Newcastle UN-HINGED,Mattchester United,6,1,91
-9,Daichi Kamada,M,CRY,6.5,Seanhampton FC,Free agent,5,4,91
-12,Ethan Pinnock,D,COV,6.5,West Thom United,Free agent,1,11,91
-3,Nicolas Jackson,F,AVL,6.0,Cheasle FC,Benford FC,2,1,95
-4,Jaidon Anthony,M,BRF,6.0,Schadenasty's (Rafa),Free agent,3,1,95
-10,Nico González,M,NEW,6.0,Seanhampton FC,Free agent,2,8,95
-4,Thomas Meunier,D,SUN,5.5,Cheasle FC,Free agent,1,3,98
-9,John Egan,D,HUL,5.5,Cheasle FC,Free agent,1,8,98
-15,Brian Brobbey,F,SUN,5.5,Seanhampton FC,Free agent,9,6,98
-3,Emiliano Buendia,M,AVL,5.0,Seanhampton FC,Free agent,2,1,101
-4,Adam Wharton,M,CRY,5.0,Seanhampton FC,Free agent,3,1,101
-4,Ibrahim Mbaye,F,AVL,5.0,NikkiPSG FC,Free agent,1,3,101
-7,Jaidon Anthony,M,BRF,5.0,Benford FC,Free agent,2,5,101
-8,Ryan Giles,D,HUL,5.0,Seanhampton FC,Free agent,5,3,101
-11,Jordan Henderson,M,CHE,5.0,Cheasle FC,Free agent,4,7,101
-14,Luca Williams-Barnett,M,TOT,5.0,Seanhampton FC,Free agent,1,13,101
-3,Ola Aina,D,NOT,4.5,Cheasle FC,Free agent,2,1,108
-3,Nilson Angulo,M,SUN,4.5,Benford FC,Free agent,1,2,108
-6,Kobbie Mainoo,M,MUN,4.5,NikkiPSG FC,Free agent,1,5,108
-10,Diogo Dalot,D,MUN,4.5,Mattchester United,Free agent,1,9,108
-12,Mats Wieffer,D,BHA,4.5,ZacBurn Rovers FC,Free agent,11,1,108
-12,Patrick Dorgu,D,MUN,4.5,Mattchester United,Free agent,1,11,108
-2,Brian Brobbey,F,SUN,4.0,ZacBurn Rovers FC,Free agent,1,1,114
-13,Romeo Lavia,M,CHE,4.0,Schadenasty's (Rafa),Free agent,10,3,114
-14,Abdul Fatawu,F,IPS,4.0,Cheasle FC,Free agent,1,13,114
-2,John McGinn,M,AVL,3.5,NikkiPSG FC,Free agent,1,1,117
-4,Dan Ndoye,F,NOT,3.5,NikkiPSG FC,Free agent,1,3,117
-5,Noah Sadiki,M,SUN,3.5,NikkiPSG FC,Free agent,2,3,117
-6,Lukas Hornícek,G,NEW,3.5,Newcastle UN-HINGED,Free agent,3,3,117
-9,Dan Ndoye,F,NOT,3.5,Mattchester United,Free agent,1,8,117
-10,Nico O'Reilly,D,MCI,3.5,ZacBurn Rovers FC,Free agent,9,1,117
-15,Matty Cash,D,AVL,3.5,West Thom United,Free agent,1,14,117
-4,Milos Kerkez,D,LIV,3.0,West Thom United,Free agent,3,1,124
-10,Joe Willock,M,NEW,3.0,Benford FC,Free agent,1,9,124
-12,David Affengruber,D,FUL,3.0,ZacBurn Rovers FC,West Thom United,2,10,124
-14,Patrick Dorgu,D,MUN,3.0,West Thom United,Free agent,1,13,124
-15,Gianluigi Donnarumma,G,MCI,3.0,ZacBurn Rovers FC,Free agent,10,5,124
-9,Gonzalo García,F,FUL,2.5,West Thom United,Free agent,8,1,129
-10,Dango Ouattara,M,BRF,2.5,Mattchester United,Free agent,1,9,129
-3,Jaka Bijol,D,LEE,2.0,West Thom United,Free agent,1,2,131
-4,Dango Ouattara,M,BRF,2.0,Cheasle FC,Free agent,1,3,131
-5,Viktor Gyökeres,F,ARS,2.0,Newcastle UN-HINGED,Free agent,4,1,131
-5,Robin Roefs,G,SUN,2.0,Cheasle FC,Free agent,4,1,131
-6,Ayyoub Bouaddi,M,MCI,2.0,NikkiPSG FC,Free agent,2,4,131
-10,Mathias Jensen,M,BRF,2.0,Cheasle FC,Free agent,4,6,131
-12,Levi Colwill,D,CHE,2.0,Seanhampton FC,Free agent,4,8,131
-2,Rio Ngumoha,F,LIV,1.5,Seanhampton FC,Free agent,1,1,138
-5,Eberechi Eze,M,ARS,1.5,Benford FC,Free agent,4,1,138
-13,Andrew Robertson,D,TOT,1.5,Seanhampton FC,Free agent,11,2,138
-13,Georginio Rutter,F,BHA,1.5,Cheasle FC,Free agent,2,11,138
-14,Rio Ngumoha,F,LIV,1.5,West Thom United,Free agent,2,12,138
-15,Adam Smith,D,BOU,1.5,Cheasle FC,Free agent,1,14,138
-2,Bart Verbruggen,G,BHA,1.0,West Thom United,Free agent,1,1,144
-2,Ferdi Kadioglu,D,BHA,1.0,Seanhampton FC,Free agent,1,1,144
-3,Piero Hincapié,D,ARS,1.0,NikkiPSG FC,Free agent,2,1,144
-7,Malick Yalcouye,M,BHA,1.0,Seanhampton FC,Free agent,4,3,144
-9,Liam Delap,F,NOT,1.0,Cheasle FC,Free agent,3,6,144
-12,Tyrique George,F,EVE,1.0,West Thom United,Free agent,3,9,144
-12,Harrison Armstrong,M,EVE,1.0,Seanhampton FC,Free agent,2,10,144
-3,Igor Jesus,F,NOT,0.5,NikkiPSG FC,Free agent,2,1,151
-8,Louie Koumas,F,LIV,0.5,Seanhampton FC,Free agent,1,7,151
-15,William Osula,F,NEW,0.5,Schadenasty's (Rafa),Free agent,1,14,151
-15,Georginio Rutter,F,BHA,0.5,West Thom United,Free agent,1,14,151
-2,William Saliba,D,ARS,0.0,West Thom United,Free agent,1,1,155
-2,Pascal Struijk,D,BHA,0.0,Seanhampton FC,Free agent,1,1,155
-2,Ollie Watkins,F,AVL,0.0,Benford FC,Free agent,1,1,155
-2,Rayan Ait-Nouri,D,MCI,0.0,NikkiPSG FC,Free agent,1,1,155
-2,Jean-Philippe Mateta,F,CRY,0.0,NikkiPSG FC,Free agent,1,1,155
-2,Marcos Senesi,D,TOT,0.0,Seanhampton FC,Free agent,1,1,155
-2,Matheus Nunes,D,MCI,0.0,Benford FC,Free agent,1,1,155
-2,Andrey Santos,M,MUN,0.0,Mattchester United,Free agent,1,1,155
-2,Estevao,F,CHE,0.0,Benford FC,Free agent,1,1,155
-3,Dominic Solanke,F,TOT,0.0,Benford FC,Thottenham Hotsluts,2,1,155
-3,Richarlison,F,TOT,0.0,Thottenham Hotsluts,Free agent,2,1,155
-3,Levi Colwill,D,CHE,0.0,Newcastle UN-HINGED,Free agent,2,1,155
-3,Noni Madueke,M,ARS,0.0,NikkiPSG FC,Free agent,2,1,155
-3,Yankuba Minteh,M,BHA,0.0,West Thom United,Free agent,1,2,155
-3,Federico Chiesa,F,LIV,0.0,NikkiPSG FC,Free agent,2,1,155
-4,Anthony Elanga,F,NEW,0.0,Benford FC,Free agent,2,2,155
-4,William Osula,F,NEW,0.0,Schadenasty's (Rafa),Free agent,3,1,155
-4,Omar Alderete,D,SUN,0.0,ZacBurn Rovers FC,Free agent,2,2,155
-5,Ben White,D,ARS,0.0,Mattchester United,Free agent,4,1,155
-5,Reece James,D,CHE,0.0,Benford FC,Free agent,4,1,155
-5,Eli Kroupi,F,BOU,0.0,NikkiPSG FC,Free agent,1,4,155
-5,Jorrel Hato,D,CHE,0.0,Cheasle FC,Free agent,4,1,155
-5,Amar Dedic,D,NEW,0.0,Benford FC,Free agent,2,3,155
-6,Danny Welbeck,F,CHE,0.0,Mattchester United,Free agent,1,5,155
-6,Kaoru Mitoma,M,BHA,0.0,Mattchester United,Free agent,5,1,155
-7,Harry Wilson,M,LEE,0.0,Schadenasty's (Rafa),Free agent,6,1,155
-7,William Saliba,D,ARS,0.0,Mattchester United,Free agent,2,5,155
-7,Ismaila Sarr,M,CRY,0.0,ZacBurn Rovers FC,Free agent,6,1,155
-7,Justin Kluivert,M,BOU,0.0,Cheasle FC,Free agent,3,4,155
-7,Ryan Gravenberch,M,LIV,0.0,Schadenasty's (Rafa),Free agent,6,1,155
-7,Jannik Schuster,D,BRF,0.0,Mattchester United,Free agent,1,6,155
-8,Emiliano Martinez,G,CHE,0.0,Cheasle FC,Free agent,3,5,155
-8,Danny Ballard,D,SUN,0.0,Mattchester United,Free agent,7,1,155
-8,Vitaly Janelt,M,BRF,0.0,West Thom United,Free agent,6,2,155
-8,Nathan Collins,D,BRF,0.0,Cheasle FC,Free agent,5,3,155
-8,Cristhian Mosquera,D,ARS,0.0,Seanhampton FC,Free agent,7,1,155
-9,Ben White,D,ARS,0.0,Mattchester United,Free agent,3,6,155
-9,Marc Guehi,D,MCI,0.0,Newcastle UN-HINGED,Free agent,8,1,155
-9,Ferdi Kadioglu,D,BHA,0.0,Benford FC,Free agent,2,7,155
-9,Jorrel Hato,D,CHE,0.0,Cheasle FC,Free agent,1,8,155
-10,Matty Cash,D,AVL,0.0,Benford FC,Free agent,1,9,155
-10,Anthony Elanga,F,NEW,0.0,NikkiPSG FC,Free agent,2,8,155
-10,Valentino Livramento,D,NEW,0.0,West Thom United,Free agent,1,9,155
-10,Sven Botman,D,NEW,0.0,ZacBurn Rovers FC,Free agent,9,1,155
-11,Archie Gray,M,TOT,0.0,Seanhampton FC,Free agent,1,10,155
-11,Mike Penders,G,CHE,0.0,Cheasle FC,Free agent,3,8,155
-12,Taiwo Awoniyi,F,COV,0.0,ZacBurn Rovers FC,Free agent,1,11,155
-12,Estevao,F,CHE,0.0,Cheasle FC,Free agent,1,11,155
-12,Costinha,D,BHA,0.0,Benford FC,Free agent,2,10,155
-13,Phil Foden,M,MCI,0.0,Benford FC,Free agent,12,1,155
-13,Timothy Castagne,D,FUL,0.0,Seanhampton FC,Free agent,11,2,155
-13,Wesley Fofana,D,CHE,0.0,Seanhampton FC,Free agent,1,12,155
-13,Valentino Livramento,D,NEW,0.0,Mattchester United,Free agent,1,12,155
-13,William Osula,F,NEW,0.0,Seanhampton FC,Free agent,5,8,155
-13,Oscar Bobb,M,FUL,0.0,NikkiPSG FC,Free agent,4,9,155
-13,Yankuba Minteh,M,BHA,0.0,West Thom United,Free agent,4,9,155
-13,Michael Svoboda,D,BHA,0.0,Cheasle FC,Free agent,1,12,155
-14,Granit Xhaka,M,SUN,0.0,NikkiPSG FC,Free agent,8,6,155
-14,Konstantinos Tsimikas,D,LIV,0.0,Benford FC,Free agent,1,13,155
-14,Liam Delap,F,NOT,0.0,Schadenasty's (Rafa),Free agent,1,13,155
-14,Destiny Udogie,D,TOT,0.0,Seanhampton FC,Free agent,1,13,155
-14,Maxence Lacroix,D,CHE,0.0,Schadenasty's (Rafa),Free agent,13,1,155
-14,Eli Kroupi,F,BOU,0.0,Cheasle FC,Free agent,4,10,155
-15,Mikel Merino,M,ARS,0.0,Cheasle FC,Free agent,1,14,155
-15,Joshua King,M,FUL,0.0,Seanhampton FC,Free agent,13,2,155
-15,Noah Okafor,F,LEE,0.0,NikkiPSG FC,Free agent,1,14,155
-3,Patrick Dorgu,D,MUN,-0.5,Cheasle FC,Free agent,2,1,221
-6,Tyrique George,F,EVE,-0.5,ZacBurn Rovers FC,Free agent,2,4,221
-10,Eberechi Eze,M,ARS,-0.5,Benford FC,Free agent,2,8,221
-10,James Mcatee,M,NOT,-0.5,Seanhampton FC,Free agent,6,4,221
-11,Omar Marmoush,F,TOT,-0.5,West Thom United,Free agent,10,1,221
-8,Marco Palestra,D,CHE,-2.0,West Thom United,Free agent,7,1,226
-9,Jean-Philippe Mateta,F,CRY,-3.5,West Thom United,Free agent,1,8,227
+16,Jayden Bogle,D,LEE,20.5,Cheasle FC,Free agent,11,5,14
+2,Youri Tielemans,M,MUN,19.5,Cheasle FC,Free agent,1,1,16
+5,Kristoffer Ajer,D,BRF,19.0,West Thom United,Deloo City AFC,2,3,17
+4,Justin Kluivert,M,BOU,18.5,Deloo City AFC,Cheasle FC,1,3,18
+5,Thierno Barry,F,EVE,18.5,Deloo City AFC,Newcastle UN-HINGED,3,2,18
+15,Milos Kerkez,D,LIV,18.5,Deloo City AFC,Free agent,1,14,18
+3,Jeremy Jacquet,D,LIV,18.0,Deloo City AFC,Free agent,2,1,21
+7,Youri Tielemans,M,MUN,17.5,Newcastle UN-HINGED,Free agent,4,3,22
+13,Ben White,D,ARS,17.5,Schadenasty's (Rafa),Free agent,3,10,22
+2,Bobby Thomas,D,COV,17.0,West Thom United,Free agent,1,1,24
+16,Ethan Pinnock,D,COV,15.5,Schadenasty's (Rafa),Free agent,3,13,25
+5,Senne Lammens,G,MUN,15.0,Thottenham Hotsluts,Free agent,4,1,26
+16,Stephen Mfuni,D,COV,15.0,Mattchester United,Free agent,3,13,26
+5,Keane Lewis-Potter,M,BRF,14.5,Mattchester United,Free agent,3,2,28
+8,Jack Rudoni,M,COV,14.5,Benford FC,Free agent,1,7,28
+11,Chris Richards,D,CRY,14.5,West Thom United,Free agent,1,10,28
+12,Emiliano Martinez,G,CHE,14.5,Cheasle FC,Free agent,1,11,28
+13,Chris Richards,D,CRY,14.5,West Thom United,Free agent,1,12,28
+2,Evanilson,F,BOU,14.0,Cheasle FC,Free agent,1,1,33
+3,Matty Cash,D,AVL,14.0,Newcastle UN-HINGED,Free agent,2,1,33
+15,Joao Gomes,M,AVL,14.0,Seanhampton FC,Free agent,1,14,33
+10,Bart Verbruggen,G,BHA,13.5,Newcastle UN-HINGED,West Thom United,4,6,36
+13,Tatsuhiro Sakamoto,M,COV,13.5,Seanhampton FC,Free agent,1,12,36
+16,Diogo Dalot,D,MUN,13.5,West Thom United,Free agent,1,15,36
+4,Oliver McBurnie,F,HUL,13.0,Seanhampton FC,Free agent,2,2,39
+14,Justin Kluivert,M,BOU,12.0,Deloo City AFC,Free agent,1,13,40
+9,Chris Richards,D,CRY,11.5,Seanhampton FC,Free agent,8,1,41
+9,Matheus Nunes,D,MCI,11.5,West Thom United,Free agent,4,5,41
+13,Omar Marmoush,F,TOT,11.5,Deloo City AFC,Free agent,1,12,41
+3,Ross Barkley,M,AVL,11.0,Benford FC,Free agent,1,2,44
+3,Benjamin Sesko,F,MUN,11.0,Mattchester United,Free agent,2,1,44
+5,Mikkel Damsgaard,M,BRF,11.0,ZacBurn Rovers FC,Free agent,4,1,44
+10,Dan Burn,D,NEW,11.0,Seanhampton FC,Free agent,1,9,44
+12,Mamadou Sangaré,M,BRF,11.0,Seanhampton FC,Free agent,2,10,44
+16,Regan Slater,M,HUL,11.0,Seanhampton FC,West Thom United,4,12,44
+3,Alexis Mac Allister,M,LIV,10.5,Deloo City AFC,Free agent,2,1,50
+3,Hayden Hackney,M,EVE,10.5,ZacBurn Rovers FC,Free agent,2,1,50
+11,Boubacar Kamara,M,AVL,10.5,ZacBurn Rovers FC,Free agent,3,8,50
+13,Robin Roefs,G,SUN,10.5,Cheasle FC,Free agent,1,12,50
+14,Sean Longstaff,M,LEE,10.5,Seanhampton FC,Free agent,1,13,50
+6,Victor Muñoz,F,LIV,10.0,Cheasle FC,Free agent,4,2,55
+8,Mamadou Sangaré,M,BRF,10.0,Seanhampton FC,Free agent,6,2,55
+15,Ben White,D,ARS,10.0,Deloo City AFC,Free agent,1,14,55
+2,Harvey Barnes,M,NEW,9.5,West Thom United,Free agent,1,1,58
+2,Dango Ouattara,M,BRF,9.5,Seanhampton FC,Free agent,1,1,58
+7,John Egan,D,HUL,9.5,Newcastle UN-HINGED,Free agent,5,2,58
+8,Regan Slater,M,HUL,9.5,Deloo City AFC,Free agent,4,4,58
+9,Shea Charles,D,FUL,9.5,West Thom United,Free agent,4,5,58
+12,Justin Kluivert,M,BOU,9.5,Mattchester United,Free agent,4,8,58
+16,Lukas Hornícek,G,NEW,9.5,Cheasle FC,Free agent,3,13,58
+2,Alex Iwobi,M,FUL,9.0,Seanhampton FC,Free agent,1,1,65
+2,Nikola Milenkovic,D,NOT,9.0,West Thom United,Free agent,1,1,65
+2,Caleb Yirenkyi,M,COV,9.0,Mattchester United,Free agent,1,1,65
+6,Diogo Dalot,D,MUN,9.0,Cheasle FC,Free agent,3,3,65
+13,Jaidon Anthony,M,BRF,9.0,Cheasle FC,Free agent,1,12,65
+15,Chris Richards,D,CRY,9.0,West Thom United,Free agent,1,14,65
+3,Dara O'Shea,D,IPS,8.5,West Thom United,Free agent,1,2,71
+6,Matias Fernandez-Pardo,F,NEW,8.5,Benford FC,Free agent,2,4,71
+8,Jay da Silva,D,COV,8.5,Cheasle FC,Free agent,1,7,71
+9,Amad Diallo,M,MUN,8.5,Mattchester United,Free agent,2,7,71
+9,Emersonn,F,IPS,8.5,ZacBurn Rovers FC,Free agent,8,1,71
+12,Jair Cunha,D,NOT,8.5,Deloo City AFC,Free agent,1,11,71
+13,Youri Tielemans,M,MUN,8.5,Mattchester United,Free agent,2,11,71
+13,Milos Kerkez,D,LIV,8.5,Benford FC,Free agent,3,10,71
+15,Emiliano Buendia,M,AVL,8.5,Mattchester United,Free agent,1,14,71
+5,Djordje Petrovic,G,BOU,8.0,ZacBurn Rovers FC,Free agent,4,1,80
+8,Myles Lewis-Skelly,M,ARS,8.0,Deloo City AFC,Free agent,7,1,80
+9,Anan Khalaili,D,CRY,8.0,West Thom United,Free agent,6,3,80
+10,Moises Caicedo,M,CHE,8.0,Schadenasty's (Rafa),Free agent,9,1,80
+4,Harry Maguire,D,MUN,7.5,Deloo City AFC,Free agent,1,3,84
+6,Daizen Maeda,F,IPS,7.5,ZacBurn Rovers FC,Free agent,5,1,84
+10,Gabriel Gudmundsson,D,LEE,7.5,Newcastle UN-HINGED,Free agent,3,7,84
+10,Estevao,F,CHE,7.5,West Thom United,Free agent,1,9,84
+11,Harry Wilson,M,LEE,7.5,Mattchester United,Free agent,1,10,84
+11,Abdul Fatawu,F,IPS,7.5,Cheasle FC,Free agent,10,1,84
+14,Brandon Thomas-Asante,F,COV,7.5,West Thom United,Free agent,1,13,84
+16,Moises Caicedo,M,CHE,7.5,Seanhampton FC,Free agent,1,15,84
+6,Granit Xhaka,M,SUN,7.0,Seanhampton FC,Deloo City AFC,5,1,92
+7,Leif Davis,D,IPS,7.0,Cheasle FC,Free agent,6,1,92
+8,Eberechi Eze,M,ARS,7.0,Mattchester United,Benford FC,1,7,92
+10,Marco Palestra,D,CHE,7.0,Cheasle FC,Free agent,1,9,92
+12,Bart Verbruggen,G,BHA,7.0,West Thom United,ZacBurn Rovers FC,2,10,92
+13,Noah Okafor,F,LEE,7.0,Cheasle FC,Free agent,1,12,92
+16,Milan van Ewijk,D,COV,7.0,Seanhampton FC,Free agent,8,8,92
+6,Trai Hume,D,SUN,6.5,ZacBurn Rovers FC,Free agent,3,3,99
+7,Amad Diallo,M,MUN,6.5,Newcastle UN-HINGED,Mattchester United,6,1,99
+9,Daichi Kamada,M,CRY,6.5,Seanhampton FC,Free agent,5,4,99
+12,Ethan Pinnock,D,COV,6.5,West Thom United,Free agent,1,11,99
+3,Nicolas Jackson,F,AVL,6.0,Cheasle FC,Benford FC,2,1,103
+4,Jaidon Anthony,M,BRF,6.0,Schadenasty's (Rafa),Free agent,3,1,103
+10,Nico González,M,NEW,6.0,Seanhampton FC,Free agent,2,8,103
+4,Thomas Meunier,D,SUN,5.5,Cheasle FC,Free agent,1,3,106
+9,John Egan,D,HUL,5.5,Cheasle FC,Free agent,1,8,106
+15,Brian Brobbey,F,SUN,5.5,Seanhampton FC,Free agent,9,6,106
+16,Jack Grealish,M,EVE,5.5,Mattchester United,Free agent,15,1,106
+3,Emiliano Buendia,M,AVL,5.0,Seanhampton FC,Free agent,2,1,110
+4,Adam Wharton,M,CRY,5.0,Seanhampton FC,Free agent,3,1,110
+4,Ibrahim Mbaye,F,AVL,5.0,Deloo City AFC,Free agent,1,3,110
+7,Jaidon Anthony,M,BRF,5.0,Benford FC,Free agent,2,5,110
+8,Ryan Giles,D,HUL,5.0,Seanhampton FC,Free agent,5,3,110
+11,Jordan Henderson,M,CHE,5.0,Cheasle FC,Free agent,4,7,110
+14,Luca Williams-Barnett,M,TOT,5.0,Seanhampton FC,Free agent,1,13,110
+3,Ola Aina,D,NOT,4.5,Cheasle FC,Free agent,2,1,117
+3,Nilson Angulo,M,SUN,4.5,Benford FC,Free agent,1,2,117
+6,Kobbie Mainoo,M,MUN,4.5,Deloo City AFC,Free agent,1,5,117
+10,Diogo Dalot,D,MUN,4.5,Mattchester United,Free agent,1,9,117
+12,Mats Wieffer,D,BHA,4.5,ZacBurn Rovers FC,Free agent,11,1,117
+12,Patrick Dorgu,D,MUN,4.5,Mattchester United,Free agent,1,11,117
+2,Brian Brobbey,F,SUN,4.0,ZacBurn Rovers FC,Free agent,1,1,123
+13,Romeo Lavia,M,CHE,4.0,Schadenasty's (Rafa),Free agent,10,3,123
+14,Abdul Fatawu,F,IPS,4.0,Cheasle FC,Free agent,1,13,123
+2,John McGinn,M,AVL,3.5,Deloo City AFC,Free agent,1,1,126
+4,Dan Ndoye,F,NOT,3.5,Deloo City AFC,Free agent,1,3,126
+5,Noah Sadiki,M,SUN,3.5,Deloo City AFC,Free agent,2,3,126
+6,Lukas Hornícek,G,NEW,3.5,Newcastle UN-HINGED,Free agent,3,3,126
+9,Dan Ndoye,F,NOT,3.5,Mattchester United,Free agent,1,8,126
+10,Nico O'Reilly,D,MCI,3.5,ZacBurn Rovers FC,Free agent,9,1,126
+15,Matty Cash,D,AVL,3.5,West Thom United,Free agent,1,14,126
+4,Milos Kerkez,D,LIV,3.0,West Thom United,Free agent,3,1,133
+10,Joe Willock,M,NEW,3.0,Benford FC,Free agent,1,9,133
+12,David Affengruber,D,FUL,3.0,ZacBurn Rovers FC,West Thom United,2,10,133
+14,Patrick Dorgu,D,MUN,3.0,West Thom United,Free agent,1,13,133
+15,Gianluigi Donnarumma,G,MCI,3.0,ZacBurn Rovers FC,Free agent,10,5,133
+9,Gonzalo García,F,FUL,2.5,West Thom United,Free agent,8,1,138
+10,Dango Ouattara,M,BRF,2.5,Mattchester United,Free agent,1,9,138
+3,Jaka Bijol,D,LEE,2.0,West Thom United,Free agent,1,2,140
+4,Dango Ouattara,M,BRF,2.0,Cheasle FC,Free agent,1,3,140
+5,Viktor Gyökeres,F,ARS,2.0,Newcastle UN-HINGED,Free agent,4,1,140
+5,Robin Roefs,G,SUN,2.0,Cheasle FC,Free agent,4,1,140
+6,Ayyoub Bouaddi,M,MCI,2.0,Deloo City AFC,Free agent,2,4,140
+10,Mathias Jensen,M,BRF,2.0,Cheasle FC,Free agent,4,6,140
+12,Levi Colwill,D,CHE,2.0,Seanhampton FC,Free agent,4,8,140
+16,Youri Tielemans,M,MUN,2.0,Mattchester United,Free agent,1,15,140
+16,Leif Davis,D,IPS,2.0,Seanhampton FC,Free agent,3,13,140
+16,Kevin,F,FUL,2.0,Seanhampton FC,Free agent,1,15,140
+2,Rio Ngumoha,F,LIV,1.5,Seanhampton FC,Free agent,1,1,150
+5,Eberechi Eze,M,ARS,1.5,Benford FC,Free agent,4,1,150
+13,Andrew Robertson,D,TOT,1.5,Seanhampton FC,Free agent,11,2,150
+13,Georginio Rutter,F,BHA,1.5,Cheasle FC,Free agent,2,11,150
+14,Rio Ngumoha,F,LIV,1.5,West Thom United,Free agent,2,12,150
+15,Adam Smith,D,BOU,1.5,Cheasle FC,Free agent,1,14,150
+2,Bart Verbruggen,G,BHA,1.0,West Thom United,Free agent,1,1,156
+2,Ferdi Kadioglu,D,BHA,1.0,Seanhampton FC,Free agent,1,1,156
+3,Piero Hincapié,D,ARS,1.0,Deloo City AFC,Free agent,2,1,156
+7,Malick Yalcouye,M,BHA,1.0,Seanhampton FC,Free agent,4,3,156
+9,Liam Delap,F,NOT,1.0,Cheasle FC,Free agent,3,6,156
+12,Tyrique George,F,EVE,1.0,West Thom United,Free agent,3,9,156
+12,Harrison Armstrong,M,EVE,1.0,Seanhampton FC,Free agent,2,10,156
+3,Igor Jesus,F,NOT,0.5,Deloo City AFC,Free agent,2,1,163
+8,Louie Koumas,F,LIV,0.5,Seanhampton FC,Free agent,1,7,163
+15,William Osula,F,NEW,0.5,Schadenasty's (Rafa),Free agent,1,14,163
+15,Georginio Rutter,F,BHA,0.5,West Thom United,Free agent,1,14,163
+16,Yoane Wissa,F,NEW,0.5,Newcastle UN-HINGED,Free agent,15,1,163
+2,William Saliba,D,ARS,0.0,West Thom United,Free agent,1,1,168
+2,Pascal Struijk,D,BHA,0.0,Seanhampton FC,Free agent,1,1,168
+2,Ollie Watkins,F,AVL,0.0,Benford FC,Free agent,1,1,168
+2,Rayan Ait-Nouri,D,MCI,0.0,Deloo City AFC,Free agent,1,1,168
+2,Jean-Philippe Mateta,F,CRY,0.0,Deloo City AFC,Free agent,1,1,168
+2,Marcos Senesi,D,TOT,0.0,Seanhampton FC,Free agent,1,1,168
+2,Matheus Nunes,D,MCI,0.0,Benford FC,Free agent,1,1,168
+2,Andrey Santos,M,MUN,0.0,Mattchester United,Free agent,1,1,168
+2,Estevao,F,CHE,0.0,Benford FC,Free agent,1,1,168
+3,Dominic Solanke,F,TOT,0.0,Benford FC,Thottenham Hotsluts,2,1,168
+3,Richarlison,F,TOT,0.0,Thottenham Hotsluts,Free agent,2,1,168
+3,Levi Colwill,D,CHE,0.0,Newcastle UN-HINGED,Free agent,2,1,168
+3,Noni Madueke,M,ARS,0.0,Deloo City AFC,Free agent,2,1,168
+3,Yankuba Minteh,M,BHA,0.0,West Thom United,Free agent,1,2,168
+3,Federico Chiesa,F,LIV,0.0,Deloo City AFC,Free agent,2,1,168
+4,Anthony Elanga,F,NEW,0.0,Benford FC,Free agent,2,2,168
+4,William Osula,F,NEW,0.0,Schadenasty's (Rafa),Free agent,3,1,168
+4,Omar Alderete,D,SUN,0.0,ZacBurn Rovers FC,Free agent,2,2,168
+5,Ben White,D,ARS,0.0,Mattchester United,Free agent,4,1,168
+5,Reece James,D,CHE,0.0,Benford FC,Free agent,4,1,168
+5,Eli Kroupi,F,BOU,0.0,Deloo City AFC,Free agent,1,4,168
+5,Jorrel Hato,D,CHE,0.0,Cheasle FC,Free agent,4,1,168
+5,Amar Dedic,D,NEW,0.0,Benford FC,Free agent,2,3,168
+6,Danny Welbeck,F,CHE,0.0,Mattchester United,Free agent,1,5,168
+6,Kaoru Mitoma,M,BHA,0.0,Mattchester United,Free agent,5,1,168
+7,Harry Wilson,M,LEE,0.0,Schadenasty's (Rafa),Free agent,6,1,168
+7,William Saliba,D,ARS,0.0,Mattchester United,Free agent,2,5,168
+7,Ismaila Sarr,M,CRY,0.0,ZacBurn Rovers FC,Free agent,6,1,168
+7,Justin Kluivert,M,BOU,0.0,Cheasle FC,Free agent,3,4,168
+7,Ryan Gravenberch,M,LIV,0.0,Schadenasty's (Rafa),Free agent,6,1,168
+7,Jannik Schuster,D,BRF,0.0,Mattchester United,Free agent,1,6,168
+8,Emiliano Martinez,G,CHE,0.0,Cheasle FC,Free agent,3,5,168
+8,Danny Ballard,D,SUN,0.0,Mattchester United,Free agent,7,1,168
+8,Vitaly Janelt,M,BRF,0.0,West Thom United,Free agent,6,2,168
+8,Nathan Collins,D,BRF,0.0,Cheasle FC,Free agent,5,3,168
+8,Cristhian Mosquera,D,ARS,0.0,Seanhampton FC,Free agent,7,1,168
+9,Ben White,D,ARS,0.0,Mattchester United,Free agent,3,6,168
+9,Marc Guehi,D,MCI,0.0,Newcastle UN-HINGED,Free agent,8,1,168
+9,Ferdi Kadioglu,D,BHA,0.0,Benford FC,Free agent,2,7,168
+9,Jorrel Hato,D,CHE,0.0,Cheasle FC,Free agent,1,8,168
+10,Matty Cash,D,AVL,0.0,Benford FC,Free agent,1,9,168
+10,Anthony Elanga,F,NEW,0.0,Deloo City AFC,Free agent,2,8,168
+10,Valentino Livramento,D,NEW,0.0,West Thom United,Free agent,1,9,168
+10,Sven Botman,D,NEW,0.0,ZacBurn Rovers FC,Free agent,9,1,168
+11,Archie Gray,M,TOT,0.0,Seanhampton FC,Free agent,1,10,168
+11,Mike Penders,G,CHE,0.0,Cheasle FC,Free agent,3,8,168
+12,Taiwo Awoniyi,F,COV,0.0,ZacBurn Rovers FC,Free agent,1,11,168
+12,Estevao,F,CHE,0.0,Cheasle FC,Free agent,1,11,168
+12,Costinha,D,BHA,0.0,Benford FC,Free agent,2,10,168
+13,Phil Foden,M,MCI,0.0,Benford FC,Free agent,12,1,168
+13,Timothy Castagne,D,FUL,0.0,Seanhampton FC,Free agent,11,2,168
+13,Wesley Fofana,D,CHE,0.0,Seanhampton FC,Free agent,1,12,168
+13,Valentino Livramento,D,NEW,0.0,Mattchester United,Free agent,1,12,168
+13,William Osula,F,NEW,0.0,Seanhampton FC,Free agent,5,8,168
+13,Oscar Bobb,M,FUL,0.0,Deloo City AFC,Free agent,4,9,168
+13,Yankuba Minteh,M,BHA,0.0,West Thom United,Free agent,4,9,168
+13,Michael Svoboda,D,BHA,0.0,Cheasle FC,Free agent,1,12,168
+14,Granit Xhaka,M,SUN,0.0,Deloo City AFC,Free agent,8,6,168
+14,Konstantinos Tsimikas,D,LIV,0.0,Benford FC,Free agent,1,13,168
+14,Liam Delap,F,NOT,0.0,Schadenasty's (Rafa),Free agent,1,13,168
+14,Destiny Udogie,D,TOT,0.0,Seanhampton FC,Free agent,1,13,168
+14,Maxence Lacroix,D,CHE,0.0,Schadenasty's (Rafa),Free agent,13,1,168
+14,Eli Kroupi,F,BOU,0.0,Cheasle FC,Free agent,4,10,168
+15,Mikel Merino,M,ARS,0.0,Cheasle FC,Free agent,1,14,168
+15,Joshua King,M,FUL,0.0,Seanhampton FC,Free agent,13,2,168
+15,Noah Okafor,F,LEE,0.0,Deloo City AFC,Free agent,1,14,168
+16,Granit Xhaka,M,SUN,0.0,Deloo City AFC,Free agent,1,15,168
+16,Neco Williams,D,NOT,0.0,West Thom United,Free agent,15,1,168
+16,Xavi Simons,M,TOT,0.0,West Thom United,Free agent,1,15,168
+16,Emmanuel Emegha,F,CHE,0.0,Cheasle FC,Free agent,3,13,168
+16,Ibrahim Mbaye,F,AVL,0.0,West Thom United,Free agent,1,15,168
+3,Patrick Dorgu,D,MUN,-0.5,Cheasle FC,Free agent,2,1,239
+6,Tyrique George,F,EVE,-0.5,ZacBurn Rovers FC,Free agent,2,4,239
+10,Eberechi Eze,M,ARS,-0.5,Benford FC,Free agent,2,8,239
+10,James Mcatee,M,NOT,-0.5,Seanhampton FC,Free agent,6,4,239
+11,Omar Marmoush,F,TOT,-0.5,West Thom United,Free agent,10,1,239
+8,Marco Palestra,D,CHE,-2.0,West Thom United,Free agent,7,1,244
+9,Jean-Philippe Mateta,F,CRY,-3.5,West Thom United,Free agent,1,8,245
