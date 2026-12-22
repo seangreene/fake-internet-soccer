@@ -41,7 +41,9 @@
     chartData.map((d) => [
       d.row,
       [
-        `${d.player} (${d.pos}, ${d.team})`, // like the bench page: "Player (pos, PL club)"
+        // like the bench page: "Player (pos, PL club)". On narrow screens the points go on this
+        // line too, instead of above the dot, so the label can sit right above its own dot.
+        `${d.player} (${d.pos}, ${d.team})` + (stackLabels ? ` · ${fmtPoints(d.points)} pts` : ''),
         `${d.manager} → ${d.new_team}`,
       ],
     ])
@@ -62,10 +64,9 @@
   $: stackLabels = width > 0 && width < 640;
   $: rMax = stackLabels ? 8 : 12;
 
-  // Dots are one size; their points are written above them (PointLabels)
+  // Dots are one size; their points are written above them on wide screens (PointLabels)
+  // and in the row label on narrow ones
   const dotR = 7;
-  // How far a narrow screen's row label sits above its dot: dot + points label + gap
-  const pointLabelHeight = 14;
 
   // Circle size = fantasy points that week (square-root scale, so area tracks points).
   // Built here, not left to Layer Cake, so the size key uses the exact same scale.
@@ -122,12 +123,15 @@
         format={(rank) => names.get(rank)}
         labelPosition={stackLabels ? 'above' : 'even'}
         tickGutter={stackLabels ? 0 : 12}
-        dy={stackLabels ? -(dotR + pointLabelHeight + 6) : 0}
+        dy={stackLabels ? -(dotR + 6) : 0}
       />
       <RangeLines />
       <!-- No tooltip on this chart, so the dots aren't clickable -->
       <ScatterSvg r={dotR} {fill} interactive={false} />
-      <PointLabels r={dotR} text={(d) => fmtPoints(d.points)} />
+      <!-- Points above each dot on wide screens; narrow screens put them in the row label -->
+      {#if !stackLabels}
+        <PointLabels r={dotR} text={(d) => fmtPoints(d.points)} />
+      {/if}
     </Svg>
 
   </LayerCake>
