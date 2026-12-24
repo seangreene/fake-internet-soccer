@@ -55,15 +55,15 @@
   "16": {
     "standings": {
       "chart_id": "a1old",
-      "version": 42
+      "version": 43
     },
     "h2h": {
       "chart_id": "FoX4v",
-      "version": 47
+      "version": 48
     },
     "thumpings": {
       "chart_id": "m3QuG",
-      "version": 35
+      "version": 36
     }
   }
 }
