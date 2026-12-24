@@ -7,7 +7,7 @@
 <script>
   import { LayerCake, Svg, Html } from 'layercake';
   import { scaleBand, scaleSqrt } from 'd3-scale';
-  import { range, rollup, sum } from 'd3-array';
+  import { rollup, sum } from 'd3-array';
 
   import ScatterSvg from './Scatter.svelte';
   import AxisX from './AxisX.svelte';
@@ -16,6 +16,7 @@
   import SizeLegend from './SizeLegend.svelte';
   import Tooltip from './Tooltip.svelte';
   import { statusColors } from '../utils/player_status.js';
+  import { weekTicks } from '../utils/weeks.js';
 
   /** bench_warmers.json's `scatter` rows: { rank, player, team, pos, fantasy_team, gw, FPts, roster_status } */
   export let data;
@@ -79,9 +80,10 @@
   // Round sample values for the key, kept to ones the data actually reaches
   $: sizeKeyValues = [5, 15, 30].filter((v) => v <= maxPoints);
 
-  // Rules and labels on the odd gameweeks (1, 3, 5...), like the bar chart
+  // Rules and labels on every other gameweek, counted back from the latest (utils/weeks.js),
+  // so the latest week is always labeled
   $: latestGw = Math.max(...chartData.map((d) => d.gw));
-  $: oddWeeks = range(1, latestGw + 1, 2);
+  $: weeks = weekTicks(latestGw);
 
   const fill = (d) => statusColors[d.roster_status] ?? '#ccc';
 
@@ -123,7 +125,7 @@
 
 <div class="bench-chart scatter" class:stack-labels={stackLabels} bind:clientWidth={width}>
   <LayerCake
-    padding={{ top: stackLabels ? 30 : 10, right: 5, bottom: 20, left: stackLabels ? 0 : 300 }}
+    padding={{ top: stackLabels ? 70 : 30, right: 5, bottom: 10, left: stackLabels ? 0 : 300 }}
     x={xKey}
     y={yKey}
     r={rKey}
@@ -136,7 +138,15 @@
     data={chartData}
   >
     <Svg>
-      <AxisX ticks={oddWeeks} />
+      <!-- On top, like the own-goals chart, so the week numbers sit right above the first rows.
+           On narrow screens they go higher (dy) to clear the first row's label, and the first and
+           last are pinned to the edges (snapLabels) so the first isn't cut off. -->
+      <AxisX
+        position="top"
+        ticks={weeks}
+        dy={stackLabels ? -34 : -6}
+        snapLabels={stackLabels && weeks[0] === 1}
+      />
       <!-- stacked: labels sit above the dots, lifted clear of the biggest one plus a 6px gap -->
       <!-- gridlines: a rule along each row, through the middle of its dots.
            tickGutter: room between the labels and week 1's biggest dots (desktop) -->

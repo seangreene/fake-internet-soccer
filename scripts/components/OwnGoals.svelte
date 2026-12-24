@@ -5,9 +5,9 @@
   Styles: styles/benchwarmers.scss
 -->
 <script>
+  import { weekTicks } from '../utils/weeks.js';
   import { LayerCake, Svg } from 'layercake';
   import { scaleBand, scaleSqrt } from 'd3-scale';
-  import { range } from 'd3-array';
 
   import ScatterSvg from './Scatter.svelte';
   import RangeLines from './RangeLines.svelte';
@@ -17,6 +17,9 @@
 
   /** bench_warmers.json's `scatter` rows: { rank, player, team, pos, fantasy_team, gw, FPts, roster_status } */
   export let data;
+  /** The season's latest gameweek (owngoals.json's latest_gw), so the axis always runs to it,
+   *  like the bench chart's, even when no top-15 drop happened that week */
+  export let latestGw = undefined;
 
 
   // 1. Clean up the rows. Layer Cake wants them flat: one row per dot (player + gameweek).
@@ -75,9 +78,10 @@
   $: rDomain = [0, maxPoints];
   $: rRange = [0, rMax];
 
-  // Rules and labels on the odd gameweeks (1, 3, 5...), like the bar chart
-  $: latestGw = Math.max(...chartData.map((d) => d.gw));
-  $: oddWeeks = range(1, latestGw + 1, 2);
+  // Rules and labels on every other gameweek, counted back from the latest (utils/weeks.js),
+  // so the latest week is always labeled
+  $: lastGw = latestGw ?? Math.max(...chartData.map((d) => d.gw));
+  $: weeks = weekTicks(lastGw);
 
   const fmtPoints = (n) => n.toLocaleString('en-US', { maximumFractionDigits: 1 });
 
@@ -96,7 +100,7 @@
     {rRange}
     xPadding={[scalePadding, scalePadding]}
     yScale={scaleBand().paddingInner(0.05)}
-    xDomain={[1, latestGw]}
+    xDomain={[1, lastGw]}
     yDomain={rows}
     data={chartData}
   >
@@ -108,10 +112,10 @@
            edges (snapLabels) so "GW 1" isn't cut off -->
       <AxisX
         position="top"
-        ticks={oddWeeks}
+        ticks={weeks}
         format={(gw) => (gw === 1 ? `${gw}` : gw)}
         dy={stackLabels ? -34 : -6}
-        snapLabels={stackLabels}
+        snapLabels={stackLabels && weeks[0] === 1}
       />
       <!-- stacked: labels sit above the dots, lifted clear of the biggest one plus a 6px gap -->
       <!-- gridlines: a rule along each row, through the middle of its dots.

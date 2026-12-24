@@ -10,4 +10,5 @@ import data from '../_data/owngoals.json';
 
 renderSvelteComponent(OwnGoals, document.getElementById('scatter-plot'), {
   data: data.owngoals.slice(0, 15),
+  latestGw: data.latest_gw, // the axis runs to the season's latest gameweek
 });
