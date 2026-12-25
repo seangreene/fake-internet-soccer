@@ -4,7 +4,12 @@
 export const positions = ['G', 'D', 'M', 'F'];
 
 // one color per position
-export const colors = { G: '#61CD85', D: '#CCB760', M: '#DB9290', F: '#9093DB' };
+export const colors = {
+  G: '#DB9290',
+  D: '#CCB760',
+  M: '#9093DB',
+  F: '#61CD85'
+};
 
 export const positionNames = {
   G: 'Goalkeeper',
